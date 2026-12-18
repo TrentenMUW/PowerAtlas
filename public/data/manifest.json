@@ -1,15 +1,16 @@
 {
     "schemaVersion": "1.0.0",
     "snapshotDate": "2026-12-18",
-    "builtAt": "2026-12-18T22:24:10.544Z",
+    "builtAt": "2026-12-18T22:33:30.691Z",
     "coveragePeriod": {
         "from": "1965-01-01",
         "to": "2026-12-18"
     },
-    "selectionMethod": "Pilot roster: the sitting U.S. president; the 7 richest Americans on Forbes' real-time ranking as of December 1, 2026; and the sitting governors of the 7 most populous states (Census Vintage 2025).",
+    "selectionMethod": "The sitting U.S. president; the 10 richest Americans on Forbes' real-time ranking as of December 1, 2026; and, for the 7 most populous states (Census Vintage 2025), the sitting governors and U.S. senators plus those elected in November 2026 who take office in January 2027.",
     "rosterSourceIds": [
         "src-census-2025-states",
-        "src-kff-governors"
+        "src-kff-governors",
+        "src-cbs-senate-2026"
     ],
     "rankingSourceIds": [
         "src-forbes-top10-2026-12"
@@ -22,8 +23,9 @@
         "citations": 0
     },
     "knownGaps": [
-        "Pilot drafts only: every claim needs human review against a primary source before publication.",
-        "Governors-elect taking office in January 2027 (Becerra, Hinojosa, Donalds, Acton) are noted as facts, not yet as people.",
-        "U.S. senators for these states are scheduled for the scale-up phase."
+        "Drafts only: every claim needs human review before publication.",
+        "Officials-elect are drafted with January 2027 start dates; confirm exact swearing-in dates when they occur.",
+        "Ohio special-election timing (when Sherrod Brown replaces Jon Husted) is a guess.",
+        "Other states' governors and senators, and billionaires beyond Forbes #10, are not yet included."
     ]
 }

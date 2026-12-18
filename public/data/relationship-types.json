@@ -127,5 +127,44 @@
             ]
         ],
         "definition": "Immediate family relationship. Evidence: public record or reputable biography."
+    },
+    {
+        "id": "represents",
+        "label": "represents",
+        "inverseLabel": "represented by",
+        "directed": true,
+        "allowedEndpointKinds": [
+            [
+                "person",
+                "organization"
+            ]
+        ],
+        "definition": "Elected to represent a state or district (senators). Evidence: official roster or certified result."
+    },
+    {
+        "id": "appointed",
+        "label": "appointed",
+        "inverseLabel": "appointed by",
+        "directed": true,
+        "allowedEndpointKinds": [
+            [
+                "person",
+                "person"
+            ]
+        ],
+        "definition": "One person appointed the other to an office. Evidence: official announcement or order."
+    },
+    {
+        "id": "running_mate",
+        "label": "ran with",
+        "inverseLabel": "ran with",
+        "directed": false,
+        "allowedEndpointKinds": [
+            [
+                "person",
+                "person"
+            ]
+        ],
+        "definition": "Joint ticket (e.g. governor and lieutenant governor). Evidence: ballot listing or certified result."
     }
 ]
