@@ -17,6 +17,11 @@
         "familyName": "Acton"
     },
     {
+        "entityId": "person-andy-jassy",
+        "givenName": "Andrew",
+        "familyName": "Jassy"
+    },
+    {
         "entityId": "person-ashley-moody",
         "givenName": "Ashley",
         "familyName": "Moody",
@@ -27,6 +32,11 @@
         "givenName": "Bernie",
         "familyName": "Moreno",
         "birthDate": "1967-02-14"
+    },
+    {
+        "entityId": "person-brian-tyler",
+        "givenName": "Brian",
+        "familyName": "Tyler"
     },
     {
         "entityId": "person-byron-donalds",
@@ -41,10 +51,25 @@
         "birthDate": "1950-11-23"
     },
     {
+        "entityId": "person-darren-woods",
+        "givenName": "Darren",
+        "familyName": "Woods"
+    },
+    {
         "entityId": "person-dave-mccormick",
         "givenName": "Dave",
         "familyName": "McCormick",
         "birthDate": "1965-08-17"
+    },
+    {
+        "entityId": "person-david-cordani",
+        "givenName": "David",
+        "familyName": "Cordani"
+    },
+    {
+        "entityId": "person-david-joyner",
+        "givenName": "David",
+        "familyName": "Joyner"
     },
     {
         "entityId": "person-dick-durbin",
@@ -82,9 +107,24 @@
         "birthDate": "1957-11-13"
     },
     {
+        "entityId": "person-greg-abel",
+        "givenName": "Greg",
+        "familyName": "Abel"
+    },
+    {
         "entityId": "person-james-talarico",
         "givenName": "James",
         "familyName": "Talarico"
+    },
+    {
+        "entityId": "person-jamie-dimon",
+        "givenName": "James",
+        "familyName": "Dimon"
+    },
+    {
+        "entityId": "person-jason-hollar",
+        "givenName": "Jason",
+        "familyName": "Hollar"
     },
     {
         "entityId": "person-jb-pritzker",
@@ -109,6 +149,16 @@
         "givenName": "John",
         "familyName": "Fetterman",
         "birthDate": "1969-08-15"
+    },
+    {
+        "entityId": "person-john-furner",
+        "givenName": "John",
+        "familyName": "Furner"
+    },
+    {
+        "entityId": "person-john-ternus",
+        "givenName": "John",
+        "familyName": "Ternus"
     },
     {
         "entityId": "person-jon-husted",
@@ -182,10 +232,25 @@
         "birthDate": "1944-10-28"
     },
     {
+        "entityId": "person-robert-mauch",
+        "givenName": "Robert",
+        "familyName": "Mauch"
+    },
+    {
         "entityId": "person-ron-desantis",
         "givenName": "Ron",
         "familyName": "DeSantis",
         "birthDate": "1978-09-14"
+    },
+    {
+        "entityId": "person-ron-vachris",
+        "givenName": "Ron",
+        "familyName": "Vachris"
+    },
+    {
+        "entityId": "person-satya-nadella",
+        "givenName": "Satya",
+        "familyName": "Nadella"
     },
     {
         "entityId": "person-sergey-brin",
@@ -200,10 +265,20 @@
         "birthDate": "1952-11-09"
     },
     {
+        "entityId": "person-stephen-hemsley",
+        "givenName": "Stephen",
+        "familyName": "Hemsley"
+    },
+    {
         "entityId": "person-steve-ballmer",
         "givenName": "Steve",
         "familyName": "Ballmer",
         "birthDate": "1956-03-24"
+    },
+    {
+        "entityId": "person-sundar-pichai",
+        "givenName": "Sundar",
+        "familyName": "Pichai"
     },
     {
         "entityId": "person-tammy-duckworth",

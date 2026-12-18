@@ -18,6 +18,12 @@
         "basis": "Entity kind."
     },
     {
+        "id": "org-apple:category:organization",
+        "entityId": "org-apple",
+        "categoryId": "organization",
+        "basis": "Entity kind."
+    },
+    {
         "id": "org-berkshire:category:organization",
         "entityId": "org-berkshire",
         "categoryId": "organization",
@@ -26,6 +32,36 @@
     {
         "id": "org-blue-origin:category:organization",
         "entityId": "org-blue-origin",
+        "categoryId": "organization",
+        "basis": "Entity kind."
+    },
+    {
+        "id": "org-cardinal-health:category:organization",
+        "entityId": "org-cardinal-health",
+        "categoryId": "organization",
+        "basis": "Entity kind."
+    },
+    {
+        "id": "org-cencora:category:organization",
+        "entityId": "org-cencora",
+        "categoryId": "organization",
+        "basis": "Entity kind."
+    },
+    {
+        "id": "org-cigna:category:organization",
+        "entityId": "org-cigna",
+        "categoryId": "organization",
+        "basis": "Entity kind."
+    },
+    {
+        "id": "org-costco:category:organization",
+        "entityId": "org-costco",
+        "categoryId": "organization",
+        "basis": "Entity kind."
+    },
+    {
+        "id": "org-cvs-health:category:organization",
+        "entityId": "org-cvs-health",
         "categoryId": "organization",
         "basis": "Entity kind."
     },
@@ -54,8 +90,26 @@
         "basis": "Entity kind."
     },
     {
+        "id": "org-exxonmobil:category:organization",
+        "entityId": "org-exxonmobil",
+        "categoryId": "organization",
+        "basis": "Entity kind."
+    },
+    {
+        "id": "org-jpmorgan:category:organization",
+        "entityId": "org-jpmorgan",
+        "categoryId": "organization",
+        "basis": "Entity kind."
+    },
+    {
         "id": "org-la-clippers:category:organization",
         "entityId": "org-la-clippers",
+        "categoryId": "organization",
+        "basis": "Entity kind."
+    },
+    {
+        "id": "org-mckesson:category:organization",
+        "entityId": "org-mckesson",
         "categoryId": "organization",
         "basis": "Entity kind."
     },
@@ -162,6 +216,12 @@
         "basis": "Entity kind."
     },
     {
+        "id": "org-unitedhealth:category:organization",
+        "entityId": "org-unitedhealth",
+        "categoryId": "organization",
+        "basis": "Entity kind."
+    },
+    {
         "id": "org-us-executive-office:category:organization",
         "entityId": "org-us-executive-office",
         "categoryId": "organization",
@@ -237,6 +297,19 @@
         "basis": "Incoming state chief executive."
     },
     {
+        "id": "person-andy-jassy:category:ceo",
+        "entityId": "person-andy-jassy",
+        "categoryId": "ceo",
+        "validFrom": "2021-07-05",
+        "basis": "CEO of Amazon, #1 on the 2026 Fortune 500."
+    },
+    {
+        "id": "person-andy-jassy:category:financial",
+        "entityId": "person-andy-jassy",
+        "categoryId": "financial",
+        "basis": "Runs one of the largest U.S. companies by revenue."
+    },
+    {
         "id": "person-ashley-moody:category:positional",
         "entityId": "person-ashley-moody",
         "categoryId": "positional",
@@ -261,6 +334,19 @@
         "categoryId": "senator",
         "validFrom": "2025-01-03",
         "basis": "U.S. senator from Ohio."
+    },
+    {
+        "id": "person-brian-tyler:category:ceo",
+        "entityId": "person-brian-tyler",
+        "categoryId": "ceo",
+        "validFrom": "2019-04-01",
+        "basis": "CEO of McKesson, #8 on the 2026 Fortune 500."
+    },
+    {
+        "id": "person-brian-tyler:category:financial",
+        "entityId": "person-brian-tyler",
+        "categoryId": "financial",
+        "basis": "Runs one of the largest U.S. companies by revenue."
     },
     {
         "id": "person-byron-donalds:category:governor",
@@ -289,6 +375,19 @@
         "basis": "U.S. senator from New York."
     },
     {
+        "id": "person-darren-woods:category:ceo",
+        "entityId": "person-darren-woods",
+        "categoryId": "ceo",
+        "validFrom": "2017-01-01",
+        "basis": "CEO of ExxonMobil, #9 on the 2026 Fortune 500."
+    },
+    {
+        "id": "person-darren-woods:category:financial",
+        "entityId": "person-darren-woods",
+        "categoryId": "financial",
+        "basis": "Runs one of the largest U.S. companies by revenue."
+    },
+    {
         "id": "person-dave-mccormick:category:positional",
         "entityId": "person-dave-mccormick",
         "categoryId": "positional",
@@ -300,6 +399,32 @@
         "categoryId": "senator",
         "validFrom": "2025-01-03",
         "basis": "U.S. senator from Pennsylvania."
+    },
+    {
+        "id": "person-david-cordani:category:ceo",
+        "entityId": "person-david-cordani",
+        "categoryId": "ceo",
+        "validFrom": "2009-12-31",
+        "basis": "CEO of The Cigna Group, #14 on the 2026 Fortune 500."
+    },
+    {
+        "id": "person-david-cordani:category:financial",
+        "entityId": "person-david-cordani",
+        "categoryId": "financial",
+        "basis": "Runs one of the largest U.S. companies by revenue."
+    },
+    {
+        "id": "person-david-joyner:category:ceo",
+        "entityId": "person-david-joyner",
+        "categoryId": "ceo",
+        "validFrom": "2024-10-17",
+        "basis": "CEO of CVS Health, #6 on the 2026 Fortune 500."
+    },
+    {
+        "id": "person-david-joyner:category:financial",
+        "entityId": "person-david-joyner",
+        "categoryId": "financial",
+        "basis": "Runs one of the largest U.S. companies by revenue."
     },
     {
         "id": "person-dick-durbin:category:positional",
@@ -382,6 +507,19 @@
         "basis": "State chief executive."
     },
     {
+        "id": "person-greg-abel:category:ceo",
+        "entityId": "person-greg-abel",
+        "categoryId": "ceo",
+        "validFrom": "2026-01-01",
+        "basis": "CEO of Berkshire Hathaway, #7 on the 2026 Fortune 500."
+    },
+    {
+        "id": "person-greg-abel:category:financial",
+        "entityId": "person-greg-abel",
+        "categoryId": "financial",
+        "basis": "Runs one of the largest U.S. companies by revenue."
+    },
+    {
         "id": "person-james-talarico:category:positional",
         "entityId": "person-james-talarico",
         "categoryId": "positional",
@@ -393,6 +531,32 @@
         "categoryId": "senator",
         "validFrom": "2027-01-03",
         "basis": "U.S. senator-elect from Texas."
+    },
+    {
+        "id": "person-jamie-dimon:category:ceo",
+        "entityId": "person-jamie-dimon",
+        "categoryId": "ceo",
+        "validFrom": "2006-01-01",
+        "basis": "CEO of JPMorgan Chase, #12 on the 2026 Fortune 500."
+    },
+    {
+        "id": "person-jamie-dimon:category:financial",
+        "entityId": "person-jamie-dimon",
+        "categoryId": "financial",
+        "basis": "Runs one of the largest U.S. companies by revenue."
+    },
+    {
+        "id": "person-jason-hollar:category:ceo",
+        "entityId": "person-jason-hollar",
+        "categoryId": "ceo",
+        "validFrom": "2022-09-01",
+        "basis": "CEO of Cardinal Health, #15 on the 2026 Fortune 500."
+    },
+    {
+        "id": "person-jason-hollar:category:financial",
+        "entityId": "person-jason-hollar",
+        "categoryId": "financial",
+        "basis": "Runs one of the largest U.S. companies by revenue."
     },
     {
         "id": "person-jb-pritzker:category:governor",
@@ -445,6 +609,32 @@
         "categoryId": "senator",
         "validFrom": "2023-01-03",
         "basis": "U.S. senator from Pennsylvania."
+    },
+    {
+        "id": "person-john-furner:category:ceo",
+        "entityId": "person-john-furner",
+        "categoryId": "ceo",
+        "validFrom": "2026-02-01",
+        "basis": "CEO of Walmart, #2 on the 2026 Fortune 500."
+    },
+    {
+        "id": "person-john-furner:category:financial",
+        "entityId": "person-john-furner",
+        "categoryId": "financial",
+        "basis": "Runs one of the largest U.S. companies by revenue."
+    },
+    {
+        "id": "person-john-ternus:category:ceo",
+        "entityId": "person-john-ternus",
+        "categoryId": "ceo",
+        "validFrom": "2026-09-01",
+        "basis": "CEO of Apple, #4 on the 2026 Fortune 500."
+    },
+    {
+        "id": "person-john-ternus:category:financial",
+        "entityId": "person-john-ternus",
+        "categoryId": "financial",
+        "basis": "Runs one of the largest U.S. companies by revenue."
     },
     {
         "id": "person-jon-husted:category:positional",
@@ -600,6 +790,19 @@
         "basis": "Net worth."
     },
     {
+        "id": "person-robert-mauch:category:ceo",
+        "entityId": "person-robert-mauch",
+        "categoryId": "ceo",
+        "validFrom": "2024-10-01",
+        "basis": "CEO of Cencora, #10 on the 2026 Fortune 500."
+    },
+    {
+        "id": "person-robert-mauch:category:financial",
+        "entityId": "person-robert-mauch",
+        "categoryId": "financial",
+        "basis": "Runs one of the largest U.S. companies by revenue."
+    },
+    {
         "id": "person-ron-desantis:category:governor",
         "entityId": "person-ron-desantis",
         "categoryId": "governor",
@@ -612,6 +815,32 @@
         "entityId": "person-ron-desantis",
         "categoryId": "positional",
         "basis": "State chief executive."
+    },
+    {
+        "id": "person-ron-vachris:category:ceo",
+        "entityId": "person-ron-vachris",
+        "categoryId": "ceo",
+        "validFrom": "2024-01-01",
+        "basis": "CEO of Costco, #13 on the 2026 Fortune 500."
+    },
+    {
+        "id": "person-ron-vachris:category:financial",
+        "entityId": "person-ron-vachris",
+        "categoryId": "financial",
+        "basis": "Runs one of the largest U.S. companies by revenue."
+    },
+    {
+        "id": "person-satya-nadella:category:ceo",
+        "entityId": "person-satya-nadella",
+        "categoryId": "ceo",
+        "validFrom": "2014-02-04",
+        "basis": "CEO of Microsoft, #11 on the 2026 Fortune 500."
+    },
+    {
+        "id": "person-satya-nadella:category:financial",
+        "entityId": "person-satya-nadella",
+        "categoryId": "financial",
+        "basis": "Runs one of the largest U.S. companies by revenue."
     },
     {
         "id": "person-sergey-brin:category:billionaire",
@@ -639,6 +868,19 @@
         "basis": "U.S. senator-elect from Ohio."
     },
     {
+        "id": "person-stephen-hemsley:category:ceo",
+        "entityId": "person-stephen-hemsley",
+        "categoryId": "ceo",
+        "validFrom": "2025-05-13",
+        "basis": "CEO of UnitedHealth Group, #3 on the 2026 Fortune 500."
+    },
+    {
+        "id": "person-stephen-hemsley:category:financial",
+        "entityId": "person-stephen-hemsley",
+        "categoryId": "financial",
+        "basis": "Runs one of the largest U.S. companies by revenue."
+    },
+    {
         "id": "person-steve-ballmer:category:billionaire",
         "entityId": "person-steve-ballmer",
         "categoryId": "billionaire",
@@ -649,6 +891,19 @@
         "entityId": "person-steve-ballmer",
         "categoryId": "financial",
         "basis": "Net worth."
+    },
+    {
+        "id": "person-sundar-pichai:category:ceo",
+        "entityId": "person-sundar-pichai",
+        "categoryId": "ceo",
+        "validFrom": "2019-12-03",
+        "basis": "CEO of Alphabet, #5 on the 2026 Fortune 500."
+    },
+    {
+        "id": "person-sundar-pichai:category:financial",
+        "entityId": "person-sundar-pichai",
+        "categoryId": "financial",
+        "basis": "Runs one of the largest U.S. companies by revenue."
     },
     {
         "id": "person-tammy-duckworth:category:positional",

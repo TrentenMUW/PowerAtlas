@@ -1,10 +1,45 @@
 [
     {
+        "id": "fact-alphabet-fortune500-2026",
+        "entityId": "org-alphabet",
+        "field": "Fortune 500 rank (2026)",
+        "value": "#5 · $402,836 million revenue",
+        "asOf": "2026-06"
+    },
+    {
+        "id": "fact-amazon-fortune500-2026",
+        "entityId": "org-amazon",
+        "field": "Fortune 500 rank (2026)",
+        "value": "#1 · $716,924 million revenue",
+        "asOf": "2026-06"
+    },
+    {
+        "id": "fact-apple-executive-chairman",
+        "entityId": "org-apple",
+        "field": "Executive chairman",
+        "value": "Tim Cook (CEO 2011–2026)",
+        "asOf": "2026-09-01"
+    },
+    {
+        "id": "fact-apple-fortune500-2026",
+        "entityId": "org-apple",
+        "field": "Fortune 500 rank (2026)",
+        "value": "#4 · $416,161 million revenue",
+        "asOf": "2026-06"
+    },
+    {
         "id": "fact-ballmer-forbes-rank",
         "entityId": "person-steve-ballmer",
         "field": "Forbes real-time rank",
         "value": "#8 worldwide",
         "asOf": "2026-12-01"
+    },
+    {
+        "id": "fact-berkshire-fortune500-2026",
+        "entityId": "org-berkshire",
+        "field": "Fortune 500 rank (2026)",
+        "value": "#7 · $371,444 million revenue",
+        "asOf": "2026-06"
     },
     {
         "id": "fact-bezos-forbes-rank",
@@ -35,6 +70,41 @@
         "asOf": "2026-11-04"
     },
     {
+        "id": "fact-cardinal-health-fortune500-2026",
+        "entityId": "org-cardinal-health",
+        "field": "Fortune 500 rank (2026)",
+        "value": "#15 · $222,578 million revenue",
+        "asOf": "2026-06"
+    },
+    {
+        "id": "fact-cencora-fortune500-2026",
+        "entityId": "org-cencora",
+        "field": "Fortune 500 rank (2026)",
+        "value": "#10 · $321,333 million revenue",
+        "asOf": "2026-06"
+    },
+    {
+        "id": "fact-cigna-fortune500-2026",
+        "entityId": "org-cigna",
+        "field": "Fortune 500 rank (2026)",
+        "value": "#14 · $274,900 million revenue",
+        "asOf": "2026-06"
+    },
+    {
+        "id": "fact-costco-fortune500-2026",
+        "entityId": "org-costco",
+        "field": "Fortune 500 rank (2026)",
+        "value": "#13 · $275,235 million revenue",
+        "asOf": "2026-06"
+    },
+    {
+        "id": "fact-cvs-health-fortune500-2026",
+        "entityId": "org-cvs-health",
+        "field": "Fortune 500 rank (2026)",
+        "value": "#6 · $402,067 million revenue",
+        "asOf": "2026-06"
+    },
+    {
         "id": "fact-dell-forbes-rank",
         "entityId": "person-michael-dell",
         "field": "Forbes real-time rank",
@@ -49,6 +119,13 @@
         "asOf": "2026-12-01"
     },
     {
+        "id": "fact-exxonmobil-fortune500-2026",
+        "entityId": "org-exxonmobil",
+        "field": "Fortune 500 rank (2026)",
+        "value": "#9 · $332,238 million revenue",
+        "asOf": "2026-06"
+    },
+    {
         "id": "fact-fl-governor-elect",
         "entityId": "org-state-fl",
         "field": "Governor-elect",
@@ -61,6 +138,27 @@
         "field": "Governor-elect",
         "value": "JB Pritzker (D), re-elected November 2026 to a third term",
         "asOf": "2026-11-04"
+    },
+    {
+        "id": "fact-jpmorgan-fortune500-2026",
+        "entityId": "org-jpmorgan",
+        "field": "Fortune 500 rank (2026)",
+        "value": "#12 · $280,345 million revenue",
+        "asOf": "2026-06"
+    },
+    {
+        "id": "fact-mckesson-fortune500-2026",
+        "entityId": "org-mckesson",
+        "field": "Fortune 500 rank (2026)",
+        "value": "#8 · $359,051 million revenue",
+        "asOf": "2026-06"
+    },
+    {
+        "id": "fact-microsoft-fortune500-2026",
+        "entityId": "org-microsoft",
+        "field": "Fortune 500 rank (2026)",
+        "value": "#11 · $281,724 million revenue",
+        "asOf": "2026-06"
     },
     {
         "id": "fact-musk-forbes-rank",
@@ -112,6 +210,20 @@
         "field": "Governor-elect",
         "value": "Gina Hinojosa (D), elected November 2026; takes office January 2027",
         "asOf": "2026-11-04"
+    },
+    {
+        "id": "fact-unitedhealth-fortune500-2026",
+        "entityId": "org-unitedhealth",
+        "field": "Fortune 500 rank (2026)",
+        "value": "#3 · $447,567 million revenue",
+        "asOf": "2026-06"
+    },
+    {
+        "id": "fact-walmart-fortune500-2026",
+        "entityId": "org-walmart",
+        "field": "Fortune 500 rank (2026)",
+        "value": "#2 · $713,163 million revenue",
+        "asOf": "2026-06"
     },
     {
         "id": "fact-walton-forbes-rank",

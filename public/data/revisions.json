@@ -3,11 +3,11 @@
         "id": "rev:entity:org-alphabet:1",
         "recordKind": "entity",
         "recordId": "org-alphabet",
-        "recordedAt": "2026-12-18T22:37:06Z",
+        "recordedAt": "2026-12-18 22:37:06+00:00",
         "sequence": 1,
         "status": "verified",
-        "verifiedAt": "2026-12-18T22:37:06Z",
-        "lastCheckedAt": "2026-12-18T22:37:06Z",
+        "verifiedAt": "2026-12-18 22:37:06+00:00",
+        "lastCheckedAt": "2026-12-18 22:37:06+00:00",
         "payload": {
             "id": "org-alphabet",
             "kind": "organization",
@@ -22,11 +22,11 @@
         "id": "rev:organization:org-alphabet:1",
         "recordKind": "organization",
         "recordId": "org-alphabet",
-        "recordedAt": "2026-12-18T22:37:06Z",
+        "recordedAt": "2026-12-18 22:37:06+00:00",
         "sequence": 1,
         "status": "verified",
-        "verifiedAt": "2026-12-18T22:37:06Z",
-        "lastCheckedAt": "2026-12-18T22:37:06Z",
+        "verifiedAt": "2026-12-18 22:37:06+00:00",
+        "lastCheckedAt": "2026-12-18 22:37:06+00:00",
         "payload": {
             "entityId": "org-alphabet",
             "organizationType": "company"
@@ -36,11 +36,11 @@
         "id": "rev:entityCategory:org-alphabet:category:organization:1",
         "recordKind": "entityCategory",
         "recordId": "org-alphabet:category:organization",
-        "recordedAt": "2026-12-18T22:37:06Z",
+        "recordedAt": "2026-12-18 22:37:06+00:00",
         "sequence": 1,
         "status": "verified",
-        "verifiedAt": "2026-12-18T22:37:06Z",
-        "lastCheckedAt": "2026-12-18T22:37:06Z",
+        "verifiedAt": "2026-12-18 22:37:06+00:00",
+        "lastCheckedAt": "2026-12-18 22:37:06+00:00",
         "payload": {
             "id": "org-alphabet:category:organization",
             "entityId": "org-alphabet",
@@ -49,14 +49,31 @@
         }
     },
     {
+        "id": "rev:fact:fact-alphabet-fortune500-2026:1",
+        "recordKind": "fact",
+        "recordId": "fact-alphabet-fortune500-2026",
+        "recordedAt": "2026-12-18T22:55:04Z",
+        "sequence": 1,
+        "status": "verified",
+        "verifiedAt": "2026-12-18T22:55:04Z",
+        "lastCheckedAt": "2026-12-18T22:55:04Z",
+        "payload": {
+            "id": "fact-alphabet-fortune500-2026",
+            "entityId": "org-alphabet",
+            "field": "Fortune 500 rank (2026)",
+            "value": "#5 · $402,836 million revenue",
+            "asOf": "2026-06"
+        }
+    },
+    {
         "id": "rev:entity:org-amazon:1",
         "recordKind": "entity",
         "recordId": "org-amazon",
-        "recordedAt": "2026-12-18T22:37:06Z",
+        "recordedAt": "2026-12-18 22:37:06+00:00",
         "sequence": 1,
         "status": "verified",
-        "verifiedAt": "2026-12-18T22:37:06Z",
-        "lastCheckedAt": "2026-12-18T22:37:06Z",
+        "verifiedAt": "2026-12-18 22:37:06+00:00",
+        "lastCheckedAt": "2026-12-18 22:37:06+00:00",
         "payload": {
             "id": "org-amazon",
             "kind": "organization",
@@ -70,11 +87,11 @@
         "id": "rev:organization:org-amazon:1",
         "recordKind": "organization",
         "recordId": "org-amazon",
-        "recordedAt": "2026-12-18T22:37:06Z",
+        "recordedAt": "2026-12-18 22:37:06+00:00",
         "sequence": 1,
         "status": "verified",
-        "verifiedAt": "2026-12-18T22:37:06Z",
-        "lastCheckedAt": "2026-12-18T22:37:06Z",
+        "verifiedAt": "2026-12-18 22:37:06+00:00",
+        "lastCheckedAt": "2026-12-18 22:37:06+00:00",
         "payload": {
             "entityId": "org-amazon",
             "organizationType": "company",
@@ -85,11 +102,11 @@
         "id": "rev:entityCategory:org-amazon:category:organization:1",
         "recordKind": "entityCategory",
         "recordId": "org-amazon:category:organization",
-        "recordedAt": "2026-12-18T22:37:06Z",
+        "recordedAt": "2026-12-18 22:37:06+00:00",
         "sequence": 1,
         "status": "verified",
-        "verifiedAt": "2026-12-18T22:37:06Z",
-        "lastCheckedAt": "2026-12-18T22:37:06Z",
+        "verifiedAt": "2026-12-18 22:37:06+00:00",
+        "lastCheckedAt": "2026-12-18 22:37:06+00:00",
         "payload": {
             "id": "org-amazon:category:organization",
             "entityId": "org-amazon",
@@ -98,14 +115,31 @@
         }
     },
     {
+        "id": "rev:fact:fact-amazon-fortune500-2026:1",
+        "recordKind": "fact",
+        "recordId": "fact-amazon-fortune500-2026",
+        "recordedAt": "2026-12-18T22:55:04Z",
+        "sequence": 1,
+        "status": "verified",
+        "verifiedAt": "2026-12-18T22:55:04Z",
+        "lastCheckedAt": "2026-12-18T22:55:04Z",
+        "payload": {
+            "id": "fact-amazon-fortune500-2026",
+            "entityId": "org-amazon",
+            "field": "Fortune 500 rank (2026)",
+            "value": "#1 · $716,924 million revenue",
+            "asOf": "2026-06"
+        }
+    },
+    {
         "id": "rev:relationship:rel-amazon-donated-inaugural:1",
         "recordKind": "relationship",
         "recordId": "rel-amazon-donated-inaugural",
-        "recordedAt": "2026-12-18T22:37:06Z",
+        "recordedAt": "2026-12-18 22:37:06+00:00",
         "sequence": 1,
         "status": "verified",
-        "verifiedAt": "2026-12-18T22:37:06Z",
-        "lastCheckedAt": "2026-12-18T22:37:06Z",
+        "verifiedAt": "2026-12-18 22:37:06+00:00",
+        "lastCheckedAt": "2026-12-18 22:37:06+00:00",
         "payload": {
             "id": "rel-amazon-donated-inaugural",
             "typeId": "donated_to",
@@ -121,11 +155,11 @@
         "id": "rev:topicJunction:rel-amazon-donated-inaugural:topic:elections:1",
         "recordKind": "topicJunction",
         "recordId": "rel-amazon-donated-inaugural:topic:elections",
-        "recordedAt": "2026-12-18T22:37:06Z",
+        "recordedAt": "2026-12-18 22:37:06+00:00",
         "sequence": 1,
         "status": "verified",
-        "verifiedAt": "2026-12-18T22:37:06Z",
-        "lastCheckedAt": "2026-12-18T22:37:06Z",
+        "verifiedAt": "2026-12-18 22:37:06+00:00",
+        "lastCheckedAt": "2026-12-18 22:37:06+00:00",
         "payload": {
             "id": "rel-amazon-donated-inaugural:topic:elections",
             "topicId": "elections",
@@ -180,14 +214,94 @@
         }
     },
     {
+        "id": "rev:entity:org-apple:1",
+        "recordKind": "entity",
+        "recordId": "org-apple",
+        "recordedAt": "2026-12-18T22:55:04Z",
+        "sequence": 1,
+        "status": "verified",
+        "verifiedAt": "2026-12-18T22:55:04Z",
+        "lastCheckedAt": "2026-12-18T22:55:04Z",
+        "payload": {
+            "id": "org-apple",
+            "kind": "organization",
+            "displayName": "Apple",
+            "aliases": []
+        }
+    },
+    {
+        "id": "rev:organization:org-apple:1",
+        "recordKind": "organization",
+        "recordId": "org-apple",
+        "recordedAt": "2026-12-18T22:55:04Z",
+        "sequence": 1,
+        "status": "verified",
+        "verifiedAt": "2026-12-18T22:55:04Z",
+        "lastCheckedAt": "2026-12-18T22:55:04Z",
+        "payload": {
+            "entityId": "org-apple",
+            "organizationType": "company"
+        }
+    },
+    {
+        "id": "rev:entityCategory:org-apple:category:organization:1",
+        "recordKind": "entityCategory",
+        "recordId": "org-apple:category:organization",
+        "recordedAt": "2026-12-18T22:55:04Z",
+        "sequence": 1,
+        "status": "verified",
+        "verifiedAt": "2026-12-18T22:55:04Z",
+        "lastCheckedAt": "2026-12-18T22:55:04Z",
+        "payload": {
+            "id": "org-apple:category:organization",
+            "entityId": "org-apple",
+            "categoryId": "organization",
+            "basis": "Entity kind."
+        }
+    },
+    {
+        "id": "rev:fact:fact-apple-fortune500-2026:1",
+        "recordKind": "fact",
+        "recordId": "fact-apple-fortune500-2026",
+        "recordedAt": "2026-12-18T22:55:04Z",
+        "sequence": 1,
+        "status": "verified",
+        "verifiedAt": "2026-12-18T22:55:04Z",
+        "lastCheckedAt": "2026-12-18T22:55:04Z",
+        "payload": {
+            "id": "fact-apple-fortune500-2026",
+            "entityId": "org-apple",
+            "field": "Fortune 500 rank (2026)",
+            "value": "#4 · $416,161 million revenue",
+            "asOf": "2026-06"
+        }
+    },
+    {
+        "id": "rev:fact:fact-apple-executive-chairman:1",
+        "recordKind": "fact",
+        "recordId": "fact-apple-executive-chairman",
+        "recordedAt": "2026-12-18T22:55:04Z",
+        "sequence": 1,
+        "status": "verified",
+        "verifiedAt": "2026-12-18T22:55:04Z",
+        "lastCheckedAt": "2026-12-18T22:55:04Z",
+        "payload": {
+            "id": "fact-apple-executive-chairman",
+            "entityId": "org-apple",
+            "field": "Executive chairman",
+            "value": "Tim Cook (CEO 2011–2026)",
+            "asOf": "2026-09-01"
+        }
+    },
+    {
         "id": "rev:entity:org-berkshire:1",
         "recordKind": "entity",
         "recordId": "org-berkshire",
-        "recordedAt": "2026-12-18T22:37:06Z",
+        "recordedAt": "2026-12-18 22:37:06+00:00",
         "sequence": 1,
         "status": "verified",
-        "verifiedAt": "2026-12-18T22:37:06Z",
-        "lastCheckedAt": "2026-12-18T22:37:06Z",
+        "verifiedAt": "2026-12-18 22:37:06+00:00",
+        "lastCheckedAt": "2026-12-18 22:37:06+00:00",
         "payload": {
             "id": "org-berkshire",
             "kind": "organization",
@@ -199,11 +313,11 @@
         "id": "rev:organization:org-berkshire:1",
         "recordKind": "organization",
         "recordId": "org-berkshire",
-        "recordedAt": "2026-12-18T22:37:06Z",
+        "recordedAt": "2026-12-18 22:37:06+00:00",
         "sequence": 1,
         "status": "verified",
-        "verifiedAt": "2026-12-18T22:37:06Z",
-        "lastCheckedAt": "2026-12-18T22:37:06Z",
+        "verifiedAt": "2026-12-18 22:37:06+00:00",
+        "lastCheckedAt": "2026-12-18 22:37:06+00:00",
         "payload": {
             "entityId": "org-berkshire",
             "organizationType": "company"
@@ -213,16 +327,33 @@
         "id": "rev:entityCategory:org-berkshire:category:organization:1",
         "recordKind": "entityCategory",
         "recordId": "org-berkshire:category:organization",
-        "recordedAt": "2026-12-18T22:37:06Z",
+        "recordedAt": "2026-12-18 22:37:06+00:00",
         "sequence": 1,
         "status": "verified",
-        "verifiedAt": "2026-12-18T22:37:06Z",
-        "lastCheckedAt": "2026-12-18T22:37:06Z",
+        "verifiedAt": "2026-12-18 22:37:06+00:00",
+        "lastCheckedAt": "2026-12-18 22:37:06+00:00",
         "payload": {
             "id": "org-berkshire:category:organization",
             "entityId": "org-berkshire",
             "categoryId": "organization",
             "basis": "Entity kind."
+        }
+    },
+    {
+        "id": "rev:fact:fact-berkshire-fortune500-2026:1",
+        "recordKind": "fact",
+        "recordId": "fact-berkshire-fortune500-2026",
+        "recordedAt": "2026-12-18T22:55:04Z",
+        "sequence": 1,
+        "status": "verified",
+        "verifiedAt": "2026-12-18T22:55:04Z",
+        "lastCheckedAt": "2026-12-18T22:55:04Z",
+        "payload": {
+            "id": "fact-berkshire-fortune500-2026",
+            "entityId": "org-berkshire",
+            "field": "Fortune 500 rank (2026)",
+            "value": "#7 · $371,444 million revenue",
+            "asOf": "2026-06"
         }
     },
     {
@@ -270,6 +401,321 @@
             "entityId": "org-blue-origin",
             "categoryId": "organization",
             "basis": "Entity kind."
+        }
+    },
+    {
+        "id": "rev:entity:org-cardinal-health:1",
+        "recordKind": "entity",
+        "recordId": "org-cardinal-health",
+        "recordedAt": "2026-12-18T22:55:04Z",
+        "sequence": 1,
+        "status": "verified",
+        "verifiedAt": "2026-12-18T22:55:04Z",
+        "lastCheckedAt": "2026-12-18T22:55:04Z",
+        "payload": {
+            "id": "org-cardinal-health",
+            "kind": "organization",
+            "displayName": "Cardinal Health",
+            "aliases": []
+        }
+    },
+    {
+        "id": "rev:organization:org-cardinal-health:1",
+        "recordKind": "organization",
+        "recordId": "org-cardinal-health",
+        "recordedAt": "2026-12-18T22:55:04Z",
+        "sequence": 1,
+        "status": "verified",
+        "verifiedAt": "2026-12-18T22:55:04Z",
+        "lastCheckedAt": "2026-12-18T22:55:04Z",
+        "payload": {
+            "entityId": "org-cardinal-health",
+            "organizationType": "company"
+        }
+    },
+    {
+        "id": "rev:entityCategory:org-cardinal-health:category:organization:1",
+        "recordKind": "entityCategory",
+        "recordId": "org-cardinal-health:category:organization",
+        "recordedAt": "2026-12-18T22:55:04Z",
+        "sequence": 1,
+        "status": "verified",
+        "verifiedAt": "2026-12-18T22:55:04Z",
+        "lastCheckedAt": "2026-12-18T22:55:04Z",
+        "payload": {
+            "id": "org-cardinal-health:category:organization",
+            "entityId": "org-cardinal-health",
+            "categoryId": "organization",
+            "basis": "Entity kind."
+        }
+    },
+    {
+        "id": "rev:fact:fact-cardinal-health-fortune500-2026:1",
+        "recordKind": "fact",
+        "recordId": "fact-cardinal-health-fortune500-2026",
+        "recordedAt": "2026-12-18T22:55:04Z",
+        "sequence": 1,
+        "status": "verified",
+        "verifiedAt": "2026-12-18T22:55:04Z",
+        "lastCheckedAt": "2026-12-18T22:55:04Z",
+        "payload": {
+            "id": "fact-cardinal-health-fortune500-2026",
+            "entityId": "org-cardinal-health",
+            "field": "Fortune 500 rank (2026)",
+            "value": "#15 · $222,578 million revenue",
+            "asOf": "2026-06"
+        }
+    },
+    {
+        "id": "rev:entity:org-cencora:1",
+        "recordKind": "entity",
+        "recordId": "org-cencora",
+        "recordedAt": "2026-12-18T22:55:04Z",
+        "sequence": 1,
+        "status": "verified",
+        "verifiedAt": "2026-12-18T22:55:04Z",
+        "lastCheckedAt": "2026-12-18T22:55:04Z",
+        "payload": {
+            "id": "org-cencora",
+            "kind": "organization",
+            "displayName": "Cencora",
+            "aliases": []
+        }
+    },
+    {
+        "id": "rev:organization:org-cencora:1",
+        "recordKind": "organization",
+        "recordId": "org-cencora",
+        "recordedAt": "2026-12-18T22:55:04Z",
+        "sequence": 1,
+        "status": "verified",
+        "verifiedAt": "2026-12-18T22:55:04Z",
+        "lastCheckedAt": "2026-12-18T22:55:04Z",
+        "payload": {
+            "entityId": "org-cencora",
+            "organizationType": "company"
+        }
+    },
+    {
+        "id": "rev:entityCategory:org-cencora:category:organization:1",
+        "recordKind": "entityCategory",
+        "recordId": "org-cencora:category:organization",
+        "recordedAt": "2026-12-18T22:55:04Z",
+        "sequence": 1,
+        "status": "verified",
+        "verifiedAt": "2026-12-18T22:55:04Z",
+        "lastCheckedAt": "2026-12-18T22:55:04Z",
+        "payload": {
+            "id": "org-cencora:category:organization",
+            "entityId": "org-cencora",
+            "categoryId": "organization",
+            "basis": "Entity kind."
+        }
+    },
+    {
+        "id": "rev:fact:fact-cencora-fortune500-2026:1",
+        "recordKind": "fact",
+        "recordId": "fact-cencora-fortune500-2026",
+        "recordedAt": "2026-12-18T22:55:04Z",
+        "sequence": 1,
+        "status": "verified",
+        "verifiedAt": "2026-12-18T22:55:04Z",
+        "lastCheckedAt": "2026-12-18T22:55:04Z",
+        "payload": {
+            "id": "fact-cencora-fortune500-2026",
+            "entityId": "org-cencora",
+            "field": "Fortune 500 rank (2026)",
+            "value": "#10 · $321,333 million revenue",
+            "asOf": "2026-06"
+        }
+    },
+    {
+        "id": "rev:entity:org-cigna:1",
+        "recordKind": "entity",
+        "recordId": "org-cigna",
+        "recordedAt": "2026-12-18T22:55:04Z",
+        "sequence": 1,
+        "status": "verified",
+        "verifiedAt": "2026-12-18T22:55:04Z",
+        "lastCheckedAt": "2026-12-18T22:55:04Z",
+        "payload": {
+            "id": "org-cigna",
+            "kind": "organization",
+            "displayName": "The Cigna Group",
+            "aliases": []
+        }
+    },
+    {
+        "id": "rev:organization:org-cigna:1",
+        "recordKind": "organization",
+        "recordId": "org-cigna",
+        "recordedAt": "2026-12-18T22:55:04Z",
+        "sequence": 1,
+        "status": "verified",
+        "verifiedAt": "2026-12-18T22:55:04Z",
+        "lastCheckedAt": "2026-12-18T22:55:04Z",
+        "payload": {
+            "entityId": "org-cigna",
+            "organizationType": "company"
+        }
+    },
+    {
+        "id": "rev:entityCategory:org-cigna:category:organization:1",
+        "recordKind": "entityCategory",
+        "recordId": "org-cigna:category:organization",
+        "recordedAt": "2026-12-18T22:55:04Z",
+        "sequence": 1,
+        "status": "verified",
+        "verifiedAt": "2026-12-18T22:55:04Z",
+        "lastCheckedAt": "2026-12-18T22:55:04Z",
+        "payload": {
+            "id": "org-cigna:category:organization",
+            "entityId": "org-cigna",
+            "categoryId": "organization",
+            "basis": "Entity kind."
+        }
+    },
+    {
+        "id": "rev:fact:fact-cigna-fortune500-2026:1",
+        "recordKind": "fact",
+        "recordId": "fact-cigna-fortune500-2026",
+        "recordedAt": "2026-12-18T22:55:04Z",
+        "sequence": 1,
+        "status": "verified",
+        "verifiedAt": "2026-12-18T22:55:04Z",
+        "lastCheckedAt": "2026-12-18T22:55:04Z",
+        "payload": {
+            "id": "fact-cigna-fortune500-2026",
+            "entityId": "org-cigna",
+            "field": "Fortune 500 rank (2026)",
+            "value": "#14 · $274,900 million revenue",
+            "asOf": "2026-06"
+        }
+    },
+    {
+        "id": "rev:entity:org-costco:1",
+        "recordKind": "entity",
+        "recordId": "org-costco",
+        "recordedAt": "2026-12-18T22:55:04Z",
+        "sequence": 1,
+        "status": "verified",
+        "verifiedAt": "2026-12-18T22:55:04Z",
+        "lastCheckedAt": "2026-12-18T22:55:04Z",
+        "payload": {
+            "id": "org-costco",
+            "kind": "organization",
+            "displayName": "Costco",
+            "aliases": []
+        }
+    },
+    {
+        "id": "rev:organization:org-costco:1",
+        "recordKind": "organization",
+        "recordId": "org-costco",
+        "recordedAt": "2026-12-18T22:55:04Z",
+        "sequence": 1,
+        "status": "verified",
+        "verifiedAt": "2026-12-18T22:55:04Z",
+        "lastCheckedAt": "2026-12-18T22:55:04Z",
+        "payload": {
+            "entityId": "org-costco",
+            "organizationType": "company"
+        }
+    },
+    {
+        "id": "rev:entityCategory:org-costco:category:organization:1",
+        "recordKind": "entityCategory",
+        "recordId": "org-costco:category:organization",
+        "recordedAt": "2026-12-18T22:55:04Z",
+        "sequence": 1,
+        "status": "verified",
+        "verifiedAt": "2026-12-18T22:55:04Z",
+        "lastCheckedAt": "2026-12-18T22:55:04Z",
+        "payload": {
+            "id": "org-costco:category:organization",
+            "entityId": "org-costco",
+            "categoryId": "organization",
+            "basis": "Entity kind."
+        }
+    },
+    {
+        "id": "rev:fact:fact-costco-fortune500-2026:1",
+        "recordKind": "fact",
+        "recordId": "fact-costco-fortune500-2026",
+        "recordedAt": "2026-12-18T22:55:04Z",
+        "sequence": 1,
+        "status": "verified",
+        "verifiedAt": "2026-12-18T22:55:04Z",
+        "lastCheckedAt": "2026-12-18T22:55:04Z",
+        "payload": {
+            "id": "fact-costco-fortune500-2026",
+            "entityId": "org-costco",
+            "field": "Fortune 500 rank (2026)",
+            "value": "#13 · $275,235 million revenue",
+            "asOf": "2026-06"
+        }
+    },
+    {
+        "id": "rev:entity:org-cvs-health:1",
+        "recordKind": "entity",
+        "recordId": "org-cvs-health",
+        "recordedAt": "2026-12-18T22:55:04Z",
+        "sequence": 1,
+        "status": "verified",
+        "verifiedAt": "2026-12-18T22:55:04Z",
+        "lastCheckedAt": "2026-12-18T22:55:04Z",
+        "payload": {
+            "id": "org-cvs-health",
+            "kind": "organization",
+            "displayName": "CVS Health",
+            "aliases": []
+        }
+    },
+    {
+        "id": "rev:organization:org-cvs-health:1",
+        "recordKind": "organization",
+        "recordId": "org-cvs-health",
+        "recordedAt": "2026-12-18T22:55:04Z",
+        "sequence": 1,
+        "status": "verified",
+        "verifiedAt": "2026-12-18T22:55:04Z",
+        "lastCheckedAt": "2026-12-18T22:55:04Z",
+        "payload": {
+            "entityId": "org-cvs-health",
+            "organizationType": "company"
+        }
+    },
+    {
+        "id": "rev:entityCategory:org-cvs-health:category:organization:1",
+        "recordKind": "entityCategory",
+        "recordId": "org-cvs-health:category:organization",
+        "recordedAt": "2026-12-18T22:55:04Z",
+        "sequence": 1,
+        "status": "verified",
+        "verifiedAt": "2026-12-18T22:55:04Z",
+        "lastCheckedAt": "2026-12-18T22:55:04Z",
+        "payload": {
+            "id": "org-cvs-health:category:organization",
+            "entityId": "org-cvs-health",
+            "categoryId": "organization",
+            "basis": "Entity kind."
+        }
+    },
+    {
+        "id": "rev:fact:fact-cvs-health-fortune500-2026:1",
+        "recordKind": "fact",
+        "recordId": "fact-cvs-health-fortune500-2026",
+        "recordedAt": "2026-12-18T22:55:04Z",
+        "sequence": 1,
+        "status": "verified",
+        "verifiedAt": "2026-12-18T22:55:04Z",
+        "lastCheckedAt": "2026-12-18T22:55:04Z",
+        "payload": {
+            "id": "fact-cvs-health-fortune500-2026",
+            "entityId": "org-cvs-health",
+            "field": "Fortune 500 rank (2026)",
+            "value": "#6 · $402,067 million revenue",
+            "asOf": "2026-06"
         }
     },
     {
@@ -465,6 +911,132 @@
         }
     },
     {
+        "id": "rev:entity:org-exxonmobil:1",
+        "recordKind": "entity",
+        "recordId": "org-exxonmobil",
+        "recordedAt": "2026-12-18T22:55:04Z",
+        "sequence": 1,
+        "status": "verified",
+        "verifiedAt": "2026-12-18T22:55:04Z",
+        "lastCheckedAt": "2026-12-18T22:55:04Z",
+        "payload": {
+            "id": "org-exxonmobil",
+            "kind": "organization",
+            "displayName": "ExxonMobil",
+            "aliases": []
+        }
+    },
+    {
+        "id": "rev:organization:org-exxonmobil:1",
+        "recordKind": "organization",
+        "recordId": "org-exxonmobil",
+        "recordedAt": "2026-12-18T22:55:04Z",
+        "sequence": 1,
+        "status": "verified",
+        "verifiedAt": "2026-12-18T22:55:04Z",
+        "lastCheckedAt": "2026-12-18T22:55:04Z",
+        "payload": {
+            "entityId": "org-exxonmobil",
+            "organizationType": "company"
+        }
+    },
+    {
+        "id": "rev:entityCategory:org-exxonmobil:category:organization:1",
+        "recordKind": "entityCategory",
+        "recordId": "org-exxonmobil:category:organization",
+        "recordedAt": "2026-12-18T22:55:04Z",
+        "sequence": 1,
+        "status": "verified",
+        "verifiedAt": "2026-12-18T22:55:04Z",
+        "lastCheckedAt": "2026-12-18T22:55:04Z",
+        "payload": {
+            "id": "org-exxonmobil:category:organization",
+            "entityId": "org-exxonmobil",
+            "categoryId": "organization",
+            "basis": "Entity kind."
+        }
+    },
+    {
+        "id": "rev:fact:fact-exxonmobil-fortune500-2026:1",
+        "recordKind": "fact",
+        "recordId": "fact-exxonmobil-fortune500-2026",
+        "recordedAt": "2026-12-18T22:55:04Z",
+        "sequence": 1,
+        "status": "verified",
+        "verifiedAt": "2026-12-18T22:55:04Z",
+        "lastCheckedAt": "2026-12-18T22:55:04Z",
+        "payload": {
+            "id": "fact-exxonmobil-fortune500-2026",
+            "entityId": "org-exxonmobil",
+            "field": "Fortune 500 rank (2026)",
+            "value": "#9 · $332,238 million revenue",
+            "asOf": "2026-06"
+        }
+    },
+    {
+        "id": "rev:entity:org-jpmorgan:1",
+        "recordKind": "entity",
+        "recordId": "org-jpmorgan",
+        "recordedAt": "2026-12-18T22:55:04Z",
+        "sequence": 1,
+        "status": "verified",
+        "verifiedAt": "2026-12-18T22:55:04Z",
+        "lastCheckedAt": "2026-12-18T22:55:04Z",
+        "payload": {
+            "id": "org-jpmorgan",
+            "kind": "organization",
+            "displayName": "JPMorgan Chase",
+            "aliases": []
+        }
+    },
+    {
+        "id": "rev:organization:org-jpmorgan:1",
+        "recordKind": "organization",
+        "recordId": "org-jpmorgan",
+        "recordedAt": "2026-12-18T22:55:04Z",
+        "sequence": 1,
+        "status": "verified",
+        "verifiedAt": "2026-12-18T22:55:04Z",
+        "lastCheckedAt": "2026-12-18T22:55:04Z",
+        "payload": {
+            "entityId": "org-jpmorgan",
+            "organizationType": "company"
+        }
+    },
+    {
+        "id": "rev:entityCategory:org-jpmorgan:category:organization:1",
+        "recordKind": "entityCategory",
+        "recordId": "org-jpmorgan:category:organization",
+        "recordedAt": "2026-12-18T22:55:04Z",
+        "sequence": 1,
+        "status": "verified",
+        "verifiedAt": "2026-12-18T22:55:04Z",
+        "lastCheckedAt": "2026-12-18T22:55:04Z",
+        "payload": {
+            "id": "org-jpmorgan:category:organization",
+            "entityId": "org-jpmorgan",
+            "categoryId": "organization",
+            "basis": "Entity kind."
+        }
+    },
+    {
+        "id": "rev:fact:fact-jpmorgan-fortune500-2026:1",
+        "recordKind": "fact",
+        "recordId": "fact-jpmorgan-fortune500-2026",
+        "recordedAt": "2026-12-18T22:55:04Z",
+        "sequence": 1,
+        "status": "verified",
+        "verifiedAt": "2026-12-18T22:55:04Z",
+        "lastCheckedAt": "2026-12-18T22:55:04Z",
+        "payload": {
+            "id": "fact-jpmorgan-fortune500-2026",
+            "entityId": "org-jpmorgan",
+            "field": "Fortune 500 rank (2026)",
+            "value": "#12 · $280,345 million revenue",
+            "asOf": "2026-06"
+        }
+    },
+    {
         "id": "rev:entity:org-la-clippers:1",
         "recordKind": "entity",
         "recordId": "org-la-clippers",
@@ -510,6 +1082,69 @@
             "entityId": "org-la-clippers",
             "categoryId": "organization",
             "basis": "Entity kind."
+        }
+    },
+    {
+        "id": "rev:entity:org-mckesson:1",
+        "recordKind": "entity",
+        "recordId": "org-mckesson",
+        "recordedAt": "2026-12-18T22:55:04Z",
+        "sequence": 1,
+        "status": "verified",
+        "verifiedAt": "2026-12-18T22:55:04Z",
+        "lastCheckedAt": "2026-12-18T22:55:04Z",
+        "payload": {
+            "id": "org-mckesson",
+            "kind": "organization",
+            "displayName": "McKesson",
+            "aliases": []
+        }
+    },
+    {
+        "id": "rev:organization:org-mckesson:1",
+        "recordKind": "organization",
+        "recordId": "org-mckesson",
+        "recordedAt": "2026-12-18T22:55:04Z",
+        "sequence": 1,
+        "status": "verified",
+        "verifiedAt": "2026-12-18T22:55:04Z",
+        "lastCheckedAt": "2026-12-18T22:55:04Z",
+        "payload": {
+            "entityId": "org-mckesson",
+            "organizationType": "company"
+        }
+    },
+    {
+        "id": "rev:entityCategory:org-mckesson:category:organization:1",
+        "recordKind": "entityCategory",
+        "recordId": "org-mckesson:category:organization",
+        "recordedAt": "2026-12-18T22:55:04Z",
+        "sequence": 1,
+        "status": "verified",
+        "verifiedAt": "2026-12-18T22:55:04Z",
+        "lastCheckedAt": "2026-12-18T22:55:04Z",
+        "payload": {
+            "id": "org-mckesson:category:organization",
+            "entityId": "org-mckesson",
+            "categoryId": "organization",
+            "basis": "Entity kind."
+        }
+    },
+    {
+        "id": "rev:fact:fact-mckesson-fortune500-2026:1",
+        "recordKind": "fact",
+        "recordId": "fact-mckesson-fortune500-2026",
+        "recordedAt": "2026-12-18T22:55:04Z",
+        "sequence": 1,
+        "status": "verified",
+        "verifiedAt": "2026-12-18T22:55:04Z",
+        "lastCheckedAt": "2026-12-18T22:55:04Z",
+        "payload": {
+            "id": "fact-mckesson-fortune500-2026",
+            "entityId": "org-mckesson",
+            "field": "Fortune 500 rank (2026)",
+            "value": "#8 · $359,051 million revenue",
+            "asOf": "2026-06"
         }
     },
     {
@@ -601,11 +1236,11 @@
         "id": "rev:entity:org-microsoft:1",
         "recordKind": "entity",
         "recordId": "org-microsoft",
-        "recordedAt": "2026-12-18T22:37:06Z",
+        "recordedAt": "2026-12-18 22:37:06+00:00",
         "sequence": 1,
         "status": "verified",
-        "verifiedAt": "2026-12-18T22:37:06Z",
-        "lastCheckedAt": "2026-12-18T22:37:06Z",
+        "verifiedAt": "2026-12-18 22:37:06+00:00",
+        "lastCheckedAt": "2026-12-18 22:37:06+00:00",
         "payload": {
             "id": "org-microsoft",
             "kind": "organization",
@@ -617,11 +1252,11 @@
         "id": "rev:organization:org-microsoft:1",
         "recordKind": "organization",
         "recordId": "org-microsoft",
-        "recordedAt": "2026-12-18T22:37:06Z",
+        "recordedAt": "2026-12-18 22:37:06+00:00",
         "sequence": 1,
         "status": "verified",
-        "verifiedAt": "2026-12-18T22:37:06Z",
-        "lastCheckedAt": "2026-12-18T22:37:06Z",
+        "verifiedAt": "2026-12-18 22:37:06+00:00",
+        "lastCheckedAt": "2026-12-18 22:37:06+00:00",
         "payload": {
             "entityId": "org-microsoft",
             "organizationType": "company",
@@ -632,16 +1267,33 @@
         "id": "rev:entityCategory:org-microsoft:category:organization:1",
         "recordKind": "entityCategory",
         "recordId": "org-microsoft:category:organization",
-        "recordedAt": "2026-12-18T22:37:06Z",
+        "recordedAt": "2026-12-18 22:37:06+00:00",
         "sequence": 1,
         "status": "verified",
-        "verifiedAt": "2026-12-18T22:37:06Z",
-        "lastCheckedAt": "2026-12-18T22:37:06Z",
+        "verifiedAt": "2026-12-18 22:37:06+00:00",
+        "lastCheckedAt": "2026-12-18 22:37:06+00:00",
         "payload": {
             "id": "org-microsoft:category:organization",
             "entityId": "org-microsoft",
             "categoryId": "organization",
             "basis": "Entity kind."
+        }
+    },
+    {
+        "id": "rev:fact:fact-microsoft-fortune500-2026:1",
+        "recordKind": "fact",
+        "recordId": "fact-microsoft-fortune500-2026",
+        "recordedAt": "2026-12-18T22:55:04Z",
+        "sequence": 1,
+        "status": "verified",
+        "verifiedAt": "2026-12-18T22:55:04Z",
+        "lastCheckedAt": "2026-12-18T22:55:04Z",
+        "payload": {
+            "id": "fact-microsoft-fortune500-2026",
+            "entityId": "org-microsoft",
+            "field": "Fortune 500 rank (2026)",
+            "value": "#11 · $281,724 million revenue",
+            "asOf": "2026-06"
         }
     },
     {
@@ -1594,6 +2246,69 @@
         }
     },
     {
+        "id": "rev:entity:org-unitedhealth:1",
+        "recordKind": "entity",
+        "recordId": "org-unitedhealth",
+        "recordedAt": "2026-12-18T22:55:04Z",
+        "sequence": 1,
+        "status": "verified",
+        "verifiedAt": "2026-12-18T22:55:04Z",
+        "lastCheckedAt": "2026-12-18T22:55:04Z",
+        "payload": {
+            "id": "org-unitedhealth",
+            "kind": "organization",
+            "displayName": "UnitedHealth Group",
+            "aliases": []
+        }
+    },
+    {
+        "id": "rev:organization:org-unitedhealth:1",
+        "recordKind": "organization",
+        "recordId": "org-unitedhealth",
+        "recordedAt": "2026-12-18T22:55:04Z",
+        "sequence": 1,
+        "status": "verified",
+        "verifiedAt": "2026-12-18T22:55:04Z",
+        "lastCheckedAt": "2026-12-18T22:55:04Z",
+        "payload": {
+            "entityId": "org-unitedhealth",
+            "organizationType": "company"
+        }
+    },
+    {
+        "id": "rev:entityCategory:org-unitedhealth:category:organization:1",
+        "recordKind": "entityCategory",
+        "recordId": "org-unitedhealth:category:organization",
+        "recordedAt": "2026-12-18T22:55:04Z",
+        "sequence": 1,
+        "status": "verified",
+        "verifiedAt": "2026-12-18T22:55:04Z",
+        "lastCheckedAt": "2026-12-18T22:55:04Z",
+        "payload": {
+            "id": "org-unitedhealth:category:organization",
+            "entityId": "org-unitedhealth",
+            "categoryId": "organization",
+            "basis": "Entity kind."
+        }
+    },
+    {
+        "id": "rev:fact:fact-unitedhealth-fortune500-2026:1",
+        "recordKind": "fact",
+        "recordId": "fact-unitedhealth-fortune500-2026",
+        "recordedAt": "2026-12-18T22:55:04Z",
+        "sequence": 1,
+        "status": "verified",
+        "verifiedAt": "2026-12-18T22:55:04Z",
+        "lastCheckedAt": "2026-12-18T22:55:04Z",
+        "payload": {
+            "id": "fact-unitedhealth-fortune500-2026",
+            "entityId": "org-unitedhealth",
+            "field": "Fortune 500 rank (2026)",
+            "value": "#3 · $447,567 million revenue",
+            "asOf": "2026-06"
+        }
+    },
+    {
         "id": "rev:entity:org-us-executive-office:1",
         "recordKind": "entity",
         "recordId": "org-us-executive-office",
@@ -1695,11 +2410,11 @@
         "id": "rev:entity:org-walmart:1",
         "recordKind": "entity",
         "recordId": "org-walmart",
-        "recordedAt": "2026-12-18T22:37:06Z",
+        "recordedAt": "2026-12-18 22:37:06+00:00",
         "sequence": 1,
         "status": "verified",
-        "verifiedAt": "2026-12-18T22:37:06Z",
-        "lastCheckedAt": "2026-12-18T22:37:06Z",
+        "verifiedAt": "2026-12-18 22:37:06+00:00",
+        "lastCheckedAt": "2026-12-18 22:37:06+00:00",
         "payload": {
             "id": "org-walmart",
             "kind": "organization",
@@ -1711,11 +2426,11 @@
         "id": "rev:organization:org-walmart:1",
         "recordKind": "organization",
         "recordId": "org-walmart",
-        "recordedAt": "2026-12-18T22:37:06Z",
+        "recordedAt": "2026-12-18 22:37:06+00:00",
         "sequence": 1,
         "status": "verified",
-        "verifiedAt": "2026-12-18T22:37:06Z",
-        "lastCheckedAt": "2026-12-18T22:37:06Z",
+        "verifiedAt": "2026-12-18 22:37:06+00:00",
+        "lastCheckedAt": "2026-12-18 22:37:06+00:00",
         "payload": {
             "entityId": "org-walmart",
             "organizationType": "company",
@@ -1726,16 +2441,33 @@
         "id": "rev:entityCategory:org-walmart:category:organization:1",
         "recordKind": "entityCategory",
         "recordId": "org-walmart:category:organization",
-        "recordedAt": "2026-12-18T22:37:06Z",
+        "recordedAt": "2026-12-18 22:37:06+00:00",
         "sequence": 1,
         "status": "verified",
-        "verifiedAt": "2026-12-18T22:37:06Z",
-        "lastCheckedAt": "2026-12-18T22:37:06Z",
+        "verifiedAt": "2026-12-18 22:37:06+00:00",
+        "lastCheckedAt": "2026-12-18 22:37:06+00:00",
         "payload": {
             "id": "org-walmart:category:organization",
             "entityId": "org-walmart",
             "categoryId": "organization",
             "basis": "Entity kind."
+        }
+    },
+    {
+        "id": "rev:fact:fact-walmart-fortune500-2026:1",
+        "recordKind": "fact",
+        "recordId": "fact-walmart-fortune500-2026",
+        "recordedAt": "2026-12-18T22:55:04Z",
+        "sequence": 1,
+        "status": "verified",
+        "verifiedAt": "2026-12-18T22:55:04Z",
+        "lastCheckedAt": "2026-12-18T22:55:04Z",
+        "payload": {
+            "id": "fact-walmart-fortune500-2026",
+            "entityId": "org-walmart",
+            "field": "Fortune 500 rank (2026)",
+            "value": "#2 · $713,163 million revenue",
+            "asOf": "2026-06"
         }
     },
     {
@@ -2060,11 +2792,11 @@
         "id": "rev:entity:person-alex-padilla:1",
         "recordKind": "entity",
         "recordId": "person-alex-padilla",
-        "recordedAt": "2026-12-18T22:37:06Z",
+        "recordedAt": "2026-12-18 22:37:06+00:00",
         "sequence": 1,
         "status": "verified",
-        "verifiedAt": "2026-12-18T22:37:06Z",
-        "lastCheckedAt": "2026-12-18T22:37:06Z",
+        "verifiedAt": "2026-12-18 22:37:06+00:00",
+        "lastCheckedAt": "2026-12-18 22:37:06+00:00",
         "changeReason": "Identity recalled; confirm birth date against an official biography.",
         "payload": {
             "id": "person-alex-padilla",
@@ -2077,11 +2809,11 @@
         "id": "rev:person:person-alex-padilla:1",
         "recordKind": "person",
         "recordId": "person-alex-padilla",
-        "recordedAt": "2026-12-18T22:37:06Z",
+        "recordedAt": "2026-12-18 22:37:06+00:00",
         "sequence": 1,
         "status": "verified",
-        "verifiedAt": "2026-12-18T22:37:06Z",
-        "lastCheckedAt": "2026-12-18T22:37:06Z",
+        "verifiedAt": "2026-12-18 22:37:06+00:00",
+        "lastCheckedAt": "2026-12-18 22:37:06+00:00",
         "changeReason": "Identity recalled; confirm birth date against an official biography.",
         "payload": {
             "entityId": "person-alex-padilla",
@@ -2094,11 +2826,11 @@
         "id": "rev:entityCategory:person-alex-padilla:category:senator:1",
         "recordKind": "entityCategory",
         "recordId": "person-alex-padilla:category:senator",
-        "recordedAt": "2026-12-18T22:37:06Z",
+        "recordedAt": "2026-12-18 22:37:06+00:00",
         "sequence": 1,
         "status": "verified",
-        "verifiedAt": "2026-12-18T22:37:06Z",
-        "lastCheckedAt": "2026-12-18T22:37:06Z",
+        "verifiedAt": "2026-12-18 22:37:06+00:00",
+        "lastCheckedAt": "2026-12-18 22:37:06+00:00",
         "payload": {
             "id": "person-alex-padilla:category:senator",
             "entityId": "person-alex-padilla",
@@ -2111,11 +2843,11 @@
         "id": "rev:entityCategory:person-alex-padilla:category:positional:1",
         "recordKind": "entityCategory",
         "recordId": "person-alex-padilla:category:positional",
-        "recordedAt": "2026-12-18T22:37:06Z",
+        "recordedAt": "2026-12-18 22:37:06+00:00",
         "sequence": 1,
         "status": "verified",
-        "verifiedAt": "2026-12-18T22:37:06Z",
-        "lastCheckedAt": "2026-12-18T22:37:06Z",
+        "verifiedAt": "2026-12-18 22:37:06+00:00",
+        "lastCheckedAt": "2026-12-18 22:37:06+00:00",
         "payload": {
             "id": "person-alex-padilla:category:positional",
             "entityId": "person-alex-padilla",
@@ -2127,11 +2859,11 @@
         "id": "rev:relationship:rel-alex-padilla-senate:1",
         "recordKind": "relationship",
         "recordId": "rel-alex-padilla-senate",
-        "recordedAt": "2026-12-18T22:37:06Z",
+        "recordedAt": "2026-12-18 22:37:06+00:00",
         "sequence": 1,
         "status": "verified",
-        "verifiedAt": "2026-12-18T22:37:06Z",
-        "lastCheckedAt": "2026-12-18T22:37:06Z",
+        "verifiedAt": "2026-12-18 22:37:06+00:00",
+        "lastCheckedAt": "2026-12-18 22:37:06+00:00",
         "payload": {
             "id": "rel-alex-padilla-senate",
             "typeId": "holds_office",
@@ -2147,11 +2879,11 @@
         "id": "rev:relationship:rel-alex-padilla-represents:1",
         "recordKind": "relationship",
         "recordId": "rel-alex-padilla-represents",
-        "recordedAt": "2026-12-18T22:37:06Z",
+        "recordedAt": "2026-12-18 22:37:06+00:00",
         "sequence": 1,
         "status": "verified",
-        "verifiedAt": "2026-12-18T22:37:06Z",
-        "lastCheckedAt": "2026-12-18T22:37:06Z",
+        "verifiedAt": "2026-12-18 22:37:06+00:00",
+        "lastCheckedAt": "2026-12-18 22:37:06+00:00",
         "payload": {
             "id": "rel-alex-padilla-represents",
             "typeId": "represents",
@@ -2167,11 +2899,11 @@
         "id": "rev:relationship:rel-alex-padilla-party:1",
         "recordKind": "relationship",
         "recordId": "rel-alex-padilla-party",
-        "recordedAt": "2026-12-18T22:37:06Z",
+        "recordedAt": "2026-12-18 22:37:06+00:00",
         "sequence": 1,
         "status": "verified",
-        "verifiedAt": "2026-12-18T22:37:06Z",
-        "lastCheckedAt": "2026-12-18T22:37:06Z",
+        "verifiedAt": "2026-12-18 22:37:06+00:00",
+        "lastCheckedAt": "2026-12-18 22:37:06+00:00",
         "payload": {
             "id": "rel-alex-padilla-party",
             "typeId": "member_of",
@@ -2179,25 +2911,6 @@
             "targetEntityId": "org-democratic-party",
             "description": "Democratic Party member.",
             "endState": "ongoing"
-        }
-    },
-    {
-        "id": "rev:relationship:rel-padilla-appointed-by-newsom:1",
-        "recordKind": "relationship",
-        "recordId": "rel-padilla-appointed-by-newsom",
-        "recordedAt": "2026-12-18T22:37:06Z",
-        "sequence": 1,
-        "status": "verified",
-        "verifiedAt": "2026-12-18T22:37:06Z",
-        "lastCheckedAt": "2026-12-18T22:37:06Z",
-        "payload": {
-            "id": "rel-padilla-appointed-by-newsom",
-            "typeId": "appointed",
-            "sourceEntityId": "person-alex-padilla",
-            "targetEntityId": "person-gavin-newsom",
-            "description": "Appointed to the Senate by Governor Newsom to fill Kamala Harris's seat.",
-            "validFrom": "2021-01",
-            "endState": "unknown"
         }
     },
     {
@@ -2326,14 +3039,122 @@
         }
     },
     {
+        "id": "rev:entity:person-andy-jassy:1",
+        "recordKind": "entity",
+        "recordId": "person-andy-jassy",
+        "recordedAt": "2026-12-18T22:55:04Z",
+        "sequence": 1,
+        "status": "verified",
+        "verifiedAt": "2026-12-18T22:55:04Z",
+        "lastCheckedAt": "2026-12-18T22:55:04Z",
+        "changeReason": "Named as CEO in the 2026 Fortune 500 list.",
+        "payload": {
+            "id": "person-andy-jassy",
+            "kind": "person",
+            "displayName": "Andy Jassy",
+            "aliases": []
+        }
+    },
+    {
+        "id": "rev:person:person-andy-jassy:1",
+        "recordKind": "person",
+        "recordId": "person-andy-jassy",
+        "recordedAt": "2026-12-18T22:55:04Z",
+        "sequence": 1,
+        "status": "verified",
+        "verifiedAt": "2026-12-18T22:55:04Z",
+        "lastCheckedAt": "2026-12-18T22:55:04Z",
+        "changeReason": "Named as CEO in the 2026 Fortune 500 list.",
+        "payload": {
+            "entityId": "person-andy-jassy",
+            "givenName": "Andrew",
+            "familyName": "Jassy"
+        }
+    },
+    {
+        "id": "rev:entityCategory:person-andy-jassy:category:ceo:1",
+        "recordKind": "entityCategory",
+        "recordId": "person-andy-jassy:category:ceo",
+        "recordedAt": "2026-12-18T22:55:04Z",
+        "sequence": 1,
+        "status": "verified",
+        "verifiedAt": "2026-12-18T22:55:04Z",
+        "lastCheckedAt": "2026-12-18T22:55:04Z",
+        "payload": {
+            "id": "person-andy-jassy:category:ceo",
+            "entityId": "person-andy-jassy",
+            "categoryId": "ceo",
+            "validFrom": "2021-07-05",
+            "basis": "CEO of Amazon, #1 on the 2026 Fortune 500."
+        }
+    },
+    {
+        "id": "rev:entityCategory:person-andy-jassy:category:financial:1",
+        "recordKind": "entityCategory",
+        "recordId": "person-andy-jassy:category:financial",
+        "recordedAt": "2026-12-18T22:55:04Z",
+        "sequence": 1,
+        "status": "verified",
+        "verifiedAt": "2026-12-18T22:55:04Z",
+        "lastCheckedAt": "2026-12-18T22:55:04Z",
+        "payload": {
+            "id": "person-andy-jassy:category:financial",
+            "entityId": "person-andy-jassy",
+            "categoryId": "financial",
+            "basis": "Runs one of the largest U.S. companies by revenue."
+        }
+    },
+    {
+        "id": "rev:relationship:rel-andy-jassy-leads:1",
+        "recordKind": "relationship",
+        "recordId": "rel-andy-jassy-leads",
+        "recordedAt": "2026-12-18T22:55:04Z",
+        "sequence": 1,
+        "status": "verified",
+        "verifiedAt": "2026-12-18T22:55:04Z",
+        "lastCheckedAt": "2026-12-18T22:55:04Z",
+        "changeReason": "Start date recalled; confirm against the company's announcement.",
+        "payload": {
+            "id": "rel-andy-jassy-leads",
+            "typeId": "leads",
+            "sourceEntityId": "person-andy-jassy",
+            "targetEntityId": "org-amazon",
+            "roleTitle": "CEO",
+            "description": "Chief executive of Amazon.",
+            "validFrom": "2021-07-05",
+            "endState": "ongoing"
+        }
+    },
+    {
+        "id": "rev:relationship:rel-andy-jassy-aws:1",
+        "recordKind": "relationship",
+        "recordId": "rel-andy-jassy-aws",
+        "recordedAt": "2026-12-18T22:55:04Z",
+        "sequence": 1,
+        "status": "verified",
+        "verifiedAt": "2026-12-18T22:55:04Z",
+        "lastCheckedAt": "2026-12-18T22:55:04Z",
+        "payload": {
+            "id": "rel-andy-jassy-aws",
+            "typeId": "leads",
+            "sourceEntityId": "person-andy-jassy",
+            "targetEntityId": "org-amazon",
+            "roleTitle": "CEO of Amazon Web Services",
+            "description": "Led Amazon Web Services before becoming Amazon's CEO.",
+            "validFrom": "2016-04",
+            "validTo": "2021-07-05",
+            "endState": "ended"
+        }
+    },
+    {
         "id": "rev:entity:person-ashley-moody:1",
         "recordKind": "entity",
         "recordId": "person-ashley-moody",
-        "recordedAt": "2026-12-18T22:37:06Z",
+        "recordedAt": "2026-12-18 22:37:06+00:00",
         "sequence": 1,
         "status": "verified",
-        "verifiedAt": "2026-12-18T22:37:06Z",
-        "lastCheckedAt": "2026-12-18T22:37:06Z",
+        "verifiedAt": "2026-12-18 22:37:06+00:00",
+        "lastCheckedAt": "2026-12-18 22:37:06+00:00",
         "changeReason": "Identity recalled; confirm birth date against an official biography.",
         "payload": {
             "id": "person-ashley-moody",
@@ -2346,11 +3167,11 @@
         "id": "rev:person:person-ashley-moody:1",
         "recordKind": "person",
         "recordId": "person-ashley-moody",
-        "recordedAt": "2026-12-18T22:37:06Z",
+        "recordedAt": "2026-12-18 22:37:06+00:00",
         "sequence": 1,
         "status": "verified",
-        "verifiedAt": "2026-12-18T22:37:06Z",
-        "lastCheckedAt": "2026-12-18T22:37:06Z",
+        "verifiedAt": "2026-12-18 22:37:06+00:00",
+        "lastCheckedAt": "2026-12-18 22:37:06+00:00",
         "changeReason": "Identity recalled; confirm birth date against an official biography.",
         "payload": {
             "entityId": "person-ashley-moody",
@@ -2363,11 +3184,11 @@
         "id": "rev:entityCategory:person-ashley-moody:category:senator:1",
         "recordKind": "entityCategory",
         "recordId": "person-ashley-moody:category:senator",
-        "recordedAt": "2026-12-18T22:37:06Z",
+        "recordedAt": "2026-12-18 22:37:06+00:00",
         "sequence": 1,
         "status": "verified",
-        "verifiedAt": "2026-12-18T22:37:06Z",
-        "lastCheckedAt": "2026-12-18T22:37:06Z",
+        "verifiedAt": "2026-12-18 22:37:06+00:00",
+        "lastCheckedAt": "2026-12-18 22:37:06+00:00",
         "payload": {
             "id": "person-ashley-moody:category:senator",
             "entityId": "person-ashley-moody",
@@ -2380,11 +3201,11 @@
         "id": "rev:entityCategory:person-ashley-moody:category:positional:1",
         "recordKind": "entityCategory",
         "recordId": "person-ashley-moody:category:positional",
-        "recordedAt": "2026-12-18T22:37:06Z",
+        "recordedAt": "2026-12-18 22:37:06+00:00",
         "sequence": 1,
         "status": "verified",
-        "verifiedAt": "2026-12-18T22:37:06Z",
-        "lastCheckedAt": "2026-12-18T22:37:06Z",
+        "verifiedAt": "2026-12-18 22:37:06+00:00",
+        "lastCheckedAt": "2026-12-18 22:37:06+00:00",
         "payload": {
             "id": "person-ashley-moody:category:positional",
             "entityId": "person-ashley-moody",
@@ -2396,11 +3217,11 @@
         "id": "rev:relationship:rel-ashley-moody-senate:1",
         "recordKind": "relationship",
         "recordId": "rel-ashley-moody-senate",
-        "recordedAt": "2026-12-18T22:37:06Z",
+        "recordedAt": "2026-12-18 22:37:06+00:00",
         "sequence": 1,
         "status": "verified",
-        "verifiedAt": "2026-12-18T22:37:06Z",
-        "lastCheckedAt": "2026-12-18T22:37:06Z",
+        "verifiedAt": "2026-12-18 22:37:06+00:00",
+        "lastCheckedAt": "2026-12-18 22:37:06+00:00",
         "payload": {
             "id": "rel-ashley-moody-senate",
             "typeId": "holds_office",
@@ -2416,11 +3237,11 @@
         "id": "rev:relationship:rel-ashley-moody-represents:1",
         "recordKind": "relationship",
         "recordId": "rel-ashley-moody-represents",
-        "recordedAt": "2026-12-18T22:37:06Z",
+        "recordedAt": "2026-12-18 22:37:06+00:00",
         "sequence": 1,
         "status": "verified",
-        "verifiedAt": "2026-12-18T22:37:06Z",
-        "lastCheckedAt": "2026-12-18T22:37:06Z",
+        "verifiedAt": "2026-12-18 22:37:06+00:00",
+        "lastCheckedAt": "2026-12-18 22:37:06+00:00",
         "payload": {
             "id": "rel-ashley-moody-represents",
             "typeId": "represents",
@@ -2436,11 +3257,11 @@
         "id": "rev:relationship:rel-ashley-moody-party:1",
         "recordKind": "relationship",
         "recordId": "rel-ashley-moody-party",
-        "recordedAt": "2026-12-18T22:37:06Z",
+        "recordedAt": "2026-12-18 22:37:06+00:00",
         "sequence": 1,
         "status": "verified",
-        "verifiedAt": "2026-12-18T22:37:06Z",
-        "lastCheckedAt": "2026-12-18T22:37:06Z",
+        "verifiedAt": "2026-12-18 22:37:06+00:00",
+        "lastCheckedAt": "2026-12-18 22:37:06+00:00",
         "payload": {
             "id": "rel-ashley-moody-party",
             "typeId": "member_of",
@@ -2448,25 +3269,6 @@
             "targetEntityId": "org-republican-party",
             "description": "Republican Party member.",
             "endState": "ongoing"
-        }
-    },
-    {
-        "id": "rev:relationship:rel-moody-appointed-by-desantis:1",
-        "recordKind": "relationship",
-        "recordId": "rel-moody-appointed-by-desantis",
-        "recordedAt": "2026-12-18T22:37:06Z",
-        "sequence": 1,
-        "status": "verified",
-        "verifiedAt": "2026-12-18T22:37:06Z",
-        "lastCheckedAt": "2026-12-18T22:37:06Z",
-        "payload": {
-            "id": "rel-moody-appointed-by-desantis",
-            "typeId": "appointed",
-            "sourceEntityId": "person-ashley-moody",
-            "targetEntityId": "person-ron-desantis",
-            "description": "Appointed by Governor DeSantis to fill Marco Rubio's seat; won the 2026 special election.",
-            "validFrom": "2025-01",
-            "endState": "unknown"
         }
     },
     {
@@ -2591,6 +3393,93 @@
             "sourceEntityId": "person-bernie-moreno",
             "targetEntityId": "org-republican-party",
             "description": "Republican Party member.",
+            "endState": "ongoing"
+        }
+    },
+    {
+        "id": "rev:entity:person-brian-tyler:1",
+        "recordKind": "entity",
+        "recordId": "person-brian-tyler",
+        "recordedAt": "2026-12-18T22:55:04Z",
+        "sequence": 1,
+        "status": "verified",
+        "verifiedAt": "2026-12-18T22:55:04Z",
+        "lastCheckedAt": "2026-12-18T22:55:04Z",
+        "changeReason": "Named as CEO in the 2026 Fortune 500 list.",
+        "payload": {
+            "id": "person-brian-tyler",
+            "kind": "person",
+            "displayName": "Brian Tyler",
+            "aliases": []
+        }
+    },
+    {
+        "id": "rev:person:person-brian-tyler:1",
+        "recordKind": "person",
+        "recordId": "person-brian-tyler",
+        "recordedAt": "2026-12-18T22:55:04Z",
+        "sequence": 1,
+        "status": "verified",
+        "verifiedAt": "2026-12-18T22:55:04Z",
+        "lastCheckedAt": "2026-12-18T22:55:04Z",
+        "changeReason": "Named as CEO in the 2026 Fortune 500 list.",
+        "payload": {
+            "entityId": "person-brian-tyler",
+            "givenName": "Brian",
+            "familyName": "Tyler"
+        }
+    },
+    {
+        "id": "rev:entityCategory:person-brian-tyler:category:ceo:1",
+        "recordKind": "entityCategory",
+        "recordId": "person-brian-tyler:category:ceo",
+        "recordedAt": "2026-12-18T22:55:04Z",
+        "sequence": 1,
+        "status": "verified",
+        "verifiedAt": "2026-12-18T22:55:04Z",
+        "lastCheckedAt": "2026-12-18T22:55:04Z",
+        "payload": {
+            "id": "person-brian-tyler:category:ceo",
+            "entityId": "person-brian-tyler",
+            "categoryId": "ceo",
+            "validFrom": "2019-04-01",
+            "basis": "CEO of McKesson, #8 on the 2026 Fortune 500."
+        }
+    },
+    {
+        "id": "rev:entityCategory:person-brian-tyler:category:financial:1",
+        "recordKind": "entityCategory",
+        "recordId": "person-brian-tyler:category:financial",
+        "recordedAt": "2026-12-18T22:55:04Z",
+        "sequence": 1,
+        "status": "verified",
+        "verifiedAt": "2026-12-18T22:55:04Z",
+        "lastCheckedAt": "2026-12-18T22:55:04Z",
+        "payload": {
+            "id": "person-brian-tyler:category:financial",
+            "entityId": "person-brian-tyler",
+            "categoryId": "financial",
+            "basis": "Runs one of the largest U.S. companies by revenue."
+        }
+    },
+    {
+        "id": "rev:relationship:rel-brian-tyler-leads:1",
+        "recordKind": "relationship",
+        "recordId": "rel-brian-tyler-leads",
+        "recordedAt": "2026-12-18T22:55:04Z",
+        "sequence": 1,
+        "status": "verified",
+        "verifiedAt": "2026-12-18T22:55:04Z",
+        "lastCheckedAt": "2026-12-18T22:55:04Z",
+        "changeReason": "Start date recalled; confirm against the company's announcement.",
+        "payload": {
+            "id": "rel-brian-tyler-leads",
+            "typeId": "leads",
+            "sourceEntityId": "person-brian-tyler",
+            "targetEntityId": "org-mckesson",
+            "roleTitle": "CEO",
+            "description": "Chief executive of McKesson.",
+            "validFrom": "2019-04-01",
             "endState": "ongoing"
         }
     },
@@ -2858,6 +3747,93 @@
         }
     },
     {
+        "id": "rev:entity:person-darren-woods:1",
+        "recordKind": "entity",
+        "recordId": "person-darren-woods",
+        "recordedAt": "2026-12-18T22:55:04Z",
+        "sequence": 1,
+        "status": "verified",
+        "verifiedAt": "2026-12-18T22:55:04Z",
+        "lastCheckedAt": "2026-12-18T22:55:04Z",
+        "changeReason": "Named as CEO in the 2026 Fortune 500 list.",
+        "payload": {
+            "id": "person-darren-woods",
+            "kind": "person",
+            "displayName": "Darren Woods",
+            "aliases": []
+        }
+    },
+    {
+        "id": "rev:person:person-darren-woods:1",
+        "recordKind": "person",
+        "recordId": "person-darren-woods",
+        "recordedAt": "2026-12-18T22:55:04Z",
+        "sequence": 1,
+        "status": "verified",
+        "verifiedAt": "2026-12-18T22:55:04Z",
+        "lastCheckedAt": "2026-12-18T22:55:04Z",
+        "changeReason": "Named as CEO in the 2026 Fortune 500 list.",
+        "payload": {
+            "entityId": "person-darren-woods",
+            "givenName": "Darren",
+            "familyName": "Woods"
+        }
+    },
+    {
+        "id": "rev:entityCategory:person-darren-woods:category:ceo:1",
+        "recordKind": "entityCategory",
+        "recordId": "person-darren-woods:category:ceo",
+        "recordedAt": "2026-12-18T22:55:04Z",
+        "sequence": 1,
+        "status": "verified",
+        "verifiedAt": "2026-12-18T22:55:04Z",
+        "lastCheckedAt": "2026-12-18T22:55:04Z",
+        "payload": {
+            "id": "person-darren-woods:category:ceo",
+            "entityId": "person-darren-woods",
+            "categoryId": "ceo",
+            "validFrom": "2017-01-01",
+            "basis": "CEO of ExxonMobil, #9 on the 2026 Fortune 500."
+        }
+    },
+    {
+        "id": "rev:entityCategory:person-darren-woods:category:financial:1",
+        "recordKind": "entityCategory",
+        "recordId": "person-darren-woods:category:financial",
+        "recordedAt": "2026-12-18T22:55:04Z",
+        "sequence": 1,
+        "status": "verified",
+        "verifiedAt": "2026-12-18T22:55:04Z",
+        "lastCheckedAt": "2026-12-18T22:55:04Z",
+        "payload": {
+            "id": "person-darren-woods:category:financial",
+            "entityId": "person-darren-woods",
+            "categoryId": "financial",
+            "basis": "Runs one of the largest U.S. companies by revenue."
+        }
+    },
+    {
+        "id": "rev:relationship:rel-darren-woods-leads:1",
+        "recordKind": "relationship",
+        "recordId": "rel-darren-woods-leads",
+        "recordedAt": "2026-12-18T22:55:04Z",
+        "sequence": 1,
+        "status": "verified",
+        "verifiedAt": "2026-12-18T22:55:04Z",
+        "lastCheckedAt": "2026-12-18T22:55:04Z",
+        "changeReason": "Start date recalled; confirm against the company's announcement.",
+        "payload": {
+            "id": "rel-darren-woods-leads",
+            "typeId": "leads",
+            "sourceEntityId": "person-darren-woods",
+            "targetEntityId": "org-exxonmobil",
+            "roleTitle": "CEO",
+            "description": "Chief executive of ExxonMobil.",
+            "validFrom": "2017-01-01",
+            "endState": "ongoing"
+        }
+    },
+    {
         "id": "rev:entity:person-dave-mccormick:1",
         "recordKind": "entity",
         "recordId": "person-dave-mccormick",
@@ -2979,6 +3955,180 @@
             "sourceEntityId": "person-dave-mccormick",
             "targetEntityId": "org-republican-party",
             "description": "Republican Party member.",
+            "endState": "ongoing"
+        }
+    },
+    {
+        "id": "rev:entity:person-david-cordani:1",
+        "recordKind": "entity",
+        "recordId": "person-david-cordani",
+        "recordedAt": "2026-12-18T22:55:04Z",
+        "sequence": 1,
+        "status": "verified",
+        "verifiedAt": "2026-12-18T22:55:04Z",
+        "lastCheckedAt": "2026-12-18T22:55:04Z",
+        "changeReason": "Named as CEO in the 2026 Fortune 500 list.",
+        "payload": {
+            "id": "person-david-cordani",
+            "kind": "person",
+            "displayName": "David Cordani",
+            "aliases": []
+        }
+    },
+    {
+        "id": "rev:person:person-david-cordani:1",
+        "recordKind": "person",
+        "recordId": "person-david-cordani",
+        "recordedAt": "2026-12-18T22:55:04Z",
+        "sequence": 1,
+        "status": "verified",
+        "verifiedAt": "2026-12-18T22:55:04Z",
+        "lastCheckedAt": "2026-12-18T22:55:04Z",
+        "changeReason": "Named as CEO in the 2026 Fortune 500 list.",
+        "payload": {
+            "entityId": "person-david-cordani",
+            "givenName": "David",
+            "familyName": "Cordani"
+        }
+    },
+    {
+        "id": "rev:entityCategory:person-david-cordani:category:ceo:1",
+        "recordKind": "entityCategory",
+        "recordId": "person-david-cordani:category:ceo",
+        "recordedAt": "2026-12-18T22:55:04Z",
+        "sequence": 1,
+        "status": "verified",
+        "verifiedAt": "2026-12-18T22:55:04Z",
+        "lastCheckedAt": "2026-12-18T22:55:04Z",
+        "payload": {
+            "id": "person-david-cordani:category:ceo",
+            "entityId": "person-david-cordani",
+            "categoryId": "ceo",
+            "validFrom": "2009-12-31",
+            "basis": "CEO of The Cigna Group, #14 on the 2026 Fortune 500."
+        }
+    },
+    {
+        "id": "rev:entityCategory:person-david-cordani:category:financial:1",
+        "recordKind": "entityCategory",
+        "recordId": "person-david-cordani:category:financial",
+        "recordedAt": "2026-12-18T22:55:04Z",
+        "sequence": 1,
+        "status": "verified",
+        "verifiedAt": "2026-12-18T22:55:04Z",
+        "lastCheckedAt": "2026-12-18T22:55:04Z",
+        "payload": {
+            "id": "person-david-cordani:category:financial",
+            "entityId": "person-david-cordani",
+            "categoryId": "financial",
+            "basis": "Runs one of the largest U.S. companies by revenue."
+        }
+    },
+    {
+        "id": "rev:relationship:rel-david-cordani-leads:1",
+        "recordKind": "relationship",
+        "recordId": "rel-david-cordani-leads",
+        "recordedAt": "2026-12-18T22:55:04Z",
+        "sequence": 1,
+        "status": "verified",
+        "verifiedAt": "2026-12-18T22:55:04Z",
+        "lastCheckedAt": "2026-12-18T22:55:04Z",
+        "changeReason": "Start date recalled; confirm against the company's announcement.",
+        "payload": {
+            "id": "rel-david-cordani-leads",
+            "typeId": "leads",
+            "sourceEntityId": "person-david-cordani",
+            "targetEntityId": "org-cigna",
+            "roleTitle": "CEO",
+            "description": "Chief executive of The Cigna Group.",
+            "validFrom": "2009-12-31",
+            "endState": "ongoing"
+        }
+    },
+    {
+        "id": "rev:entity:person-david-joyner:1",
+        "recordKind": "entity",
+        "recordId": "person-david-joyner",
+        "recordedAt": "2026-12-18T22:55:04Z",
+        "sequence": 1,
+        "status": "verified",
+        "verifiedAt": "2026-12-18T22:55:04Z",
+        "lastCheckedAt": "2026-12-18T22:55:04Z",
+        "changeReason": "Named as CEO in the 2026 Fortune 500 list.",
+        "payload": {
+            "id": "person-david-joyner",
+            "kind": "person",
+            "displayName": "David Joyner",
+            "aliases": []
+        }
+    },
+    {
+        "id": "rev:person:person-david-joyner:1",
+        "recordKind": "person",
+        "recordId": "person-david-joyner",
+        "recordedAt": "2026-12-18T22:55:04Z",
+        "sequence": 1,
+        "status": "verified",
+        "verifiedAt": "2026-12-18T22:55:04Z",
+        "lastCheckedAt": "2026-12-18T22:55:04Z",
+        "changeReason": "Named as CEO in the 2026 Fortune 500 list.",
+        "payload": {
+            "entityId": "person-david-joyner",
+            "givenName": "David",
+            "familyName": "Joyner"
+        }
+    },
+    {
+        "id": "rev:entityCategory:person-david-joyner:category:ceo:1",
+        "recordKind": "entityCategory",
+        "recordId": "person-david-joyner:category:ceo",
+        "recordedAt": "2026-12-18T22:55:04Z",
+        "sequence": 1,
+        "status": "verified",
+        "verifiedAt": "2026-12-18T22:55:04Z",
+        "lastCheckedAt": "2026-12-18T22:55:04Z",
+        "payload": {
+            "id": "person-david-joyner:category:ceo",
+            "entityId": "person-david-joyner",
+            "categoryId": "ceo",
+            "validFrom": "2024-10-17",
+            "basis": "CEO of CVS Health, #6 on the 2026 Fortune 500."
+        }
+    },
+    {
+        "id": "rev:entityCategory:person-david-joyner:category:financial:1",
+        "recordKind": "entityCategory",
+        "recordId": "person-david-joyner:category:financial",
+        "recordedAt": "2026-12-18T22:55:04Z",
+        "sequence": 1,
+        "status": "verified",
+        "verifiedAt": "2026-12-18T22:55:04Z",
+        "lastCheckedAt": "2026-12-18T22:55:04Z",
+        "payload": {
+            "id": "person-david-joyner:category:financial",
+            "entityId": "person-david-joyner",
+            "categoryId": "financial",
+            "basis": "Runs one of the largest U.S. companies by revenue."
+        }
+    },
+    {
+        "id": "rev:relationship:rel-david-joyner-leads:1",
+        "recordKind": "relationship",
+        "recordId": "rel-david-joyner-leads",
+        "recordedAt": "2026-12-18T22:55:04Z",
+        "sequence": 1,
+        "status": "verified",
+        "verifiedAt": "2026-12-18T22:55:04Z",
+        "lastCheckedAt": "2026-12-18T22:55:04Z",
+        "changeReason": "Start date recalled; confirm against the company's announcement.",
+        "payload": {
+            "id": "rel-david-joyner-leads",
+            "typeId": "leads",
+            "sourceEntityId": "person-david-joyner",
+            "targetEntityId": "org-cvs-health",
+            "roleTitle": "CEO",
+            "description": "Chief executive of CVS Health.",
+            "validFrom": "2024-10-17",
             "endState": "ongoing"
         }
     },
@@ -3808,11 +4958,11 @@
         "id": "rev:entity:person-gavin-newsom:1",
         "recordKind": "entity",
         "recordId": "person-gavin-newsom",
-        "recordedAt": "2026-12-18T22:37:06Z",
+        "recordedAt": "2026-12-18 22:37:06+00:00",
         "sequence": 1,
         "status": "verified",
-        "verifiedAt": "2026-12-18T22:37:06Z",
-        "lastCheckedAt": "2026-12-18T22:37:06Z",
+        "verifiedAt": "2026-12-18 22:37:06+00:00",
+        "lastCheckedAt": "2026-12-18 22:37:06+00:00",
         "changeReason": "Identity and birth date recalled; confirm against an official biography.",
         "payload": {
             "id": "person-gavin-newsom",
@@ -3825,11 +4975,11 @@
         "id": "rev:person:person-gavin-newsom:1",
         "recordKind": "person",
         "recordId": "person-gavin-newsom",
-        "recordedAt": "2026-12-18T22:37:06Z",
+        "recordedAt": "2026-12-18 22:37:06+00:00",
         "sequence": 1,
         "status": "verified",
-        "verifiedAt": "2026-12-18T22:37:06Z",
-        "lastCheckedAt": "2026-12-18T22:37:06Z",
+        "verifiedAt": "2026-12-18 22:37:06+00:00",
+        "lastCheckedAt": "2026-12-18 22:37:06+00:00",
         "changeReason": "Identity and birth date recalled; confirm against an official biography.",
         "payload": {
             "entityId": "person-gavin-newsom",
@@ -3842,11 +4992,11 @@
         "id": "rev:entityCategory:person-gavin-newsom:category:governor:1",
         "recordKind": "entityCategory",
         "recordId": "person-gavin-newsom:category:governor",
-        "recordedAt": "2026-12-18T22:37:06Z",
+        "recordedAt": "2026-12-18 22:37:06+00:00",
         "sequence": 1,
         "status": "verified",
-        "verifiedAt": "2026-12-18T22:37:06Z",
-        "lastCheckedAt": "2026-12-18T22:37:06Z",
+        "verifiedAt": "2026-12-18 22:37:06+00:00",
+        "lastCheckedAt": "2026-12-18 22:37:06+00:00",
         "payload": {
             "id": "person-gavin-newsom:category:governor",
             "entityId": "person-gavin-newsom",
@@ -3860,11 +5010,11 @@
         "id": "rev:entityCategory:person-gavin-newsom:category:positional:1",
         "recordKind": "entityCategory",
         "recordId": "person-gavin-newsom:category:positional",
-        "recordedAt": "2026-12-18T22:37:06Z",
+        "recordedAt": "2026-12-18 22:37:06+00:00",
         "sequence": 1,
         "status": "verified",
-        "verifiedAt": "2026-12-18T22:37:06Z",
-        "lastCheckedAt": "2026-12-18T22:37:06Z",
+        "verifiedAt": "2026-12-18 22:37:06+00:00",
+        "lastCheckedAt": "2026-12-18 22:37:06+00:00",
         "payload": {
             "id": "person-gavin-newsom:category:positional",
             "entityId": "person-gavin-newsom",
@@ -3876,11 +5026,11 @@
         "id": "rev:relationship:rel-gavin-newsom-governor:1",
         "recordKind": "relationship",
         "recordId": "rel-gavin-newsom-governor",
-        "recordedAt": "2026-12-18T22:37:06Z",
+        "recordedAt": "2026-12-18 22:37:06+00:00",
         "sequence": 1,
         "status": "verified",
-        "verifiedAt": "2026-12-18T22:37:06Z",
-        "lastCheckedAt": "2026-12-18T22:37:06Z",
+        "verifiedAt": "2026-12-18 22:37:06+00:00",
+        "lastCheckedAt": "2026-12-18 22:37:06+00:00",
         "payload": {
             "id": "rel-gavin-newsom-governor",
             "typeId": "holds_office",
@@ -3897,11 +5047,11 @@
         "id": "rev:relationship:rel-gavin-newsom-party:1",
         "recordKind": "relationship",
         "recordId": "rel-gavin-newsom-party",
-        "recordedAt": "2026-12-18T22:37:06Z",
+        "recordedAt": "2026-12-18 22:37:06+00:00",
         "sequence": 1,
         "status": "verified",
-        "verifiedAt": "2026-12-18T22:37:06Z",
-        "lastCheckedAt": "2026-12-18T22:37:06Z",
+        "verifiedAt": "2026-12-18 22:37:06+00:00",
+        "lastCheckedAt": "2026-12-18 22:37:06+00:00",
         "payload": {
             "id": "rel-gavin-newsom-party",
             "typeId": "member_of",
@@ -3909,6 +5059,25 @@
             "targetEntityId": "org-democratic-party",
             "description": "Democratic Party member.",
             "endState": "ongoing"
+        }
+    },
+    {
+        "id": "rev:relationship:rel-newsom-appointed-padilla:1",
+        "recordKind": "relationship",
+        "recordId": "rel-newsom-appointed-padilla",
+        "recordedAt": "2026-12-18 22:37:06+00:00",
+        "sequence": 1,
+        "status": "verified",
+        "verifiedAt": "2026-12-18 22:37:06+00:00",
+        "lastCheckedAt": "2026-12-18 22:37:06+00:00",
+        "payload": {
+            "id": "rel-newsom-appointed-padilla",
+            "typeId": "appointed",
+            "sourceEntityId": "person-gavin-newsom",
+            "targetEntityId": "person-alex-padilla",
+            "description": "Appointed Alex Padilla to the Senate to fill Kamala Harris's seat.",
+            "validFrom": "2021-01",
+            "endState": "unknown"
         }
     },
     {
@@ -4123,6 +5292,93 @@
         }
     },
     {
+        "id": "rev:entity:person-greg-abel:1",
+        "recordKind": "entity",
+        "recordId": "person-greg-abel",
+        "recordedAt": "2026-12-18T22:55:04Z",
+        "sequence": 1,
+        "status": "verified",
+        "verifiedAt": "2026-12-18T22:55:04Z",
+        "lastCheckedAt": "2026-12-18T22:55:04Z",
+        "changeReason": "Named as CEO in the 2026 Fortune 500 list.",
+        "payload": {
+            "id": "person-greg-abel",
+            "kind": "person",
+            "displayName": "Greg Abel",
+            "aliases": []
+        }
+    },
+    {
+        "id": "rev:person:person-greg-abel:1",
+        "recordKind": "person",
+        "recordId": "person-greg-abel",
+        "recordedAt": "2026-12-18T22:55:04Z",
+        "sequence": 1,
+        "status": "verified",
+        "verifiedAt": "2026-12-18T22:55:04Z",
+        "lastCheckedAt": "2026-12-18T22:55:04Z",
+        "changeReason": "Named as CEO in the 2026 Fortune 500 list.",
+        "payload": {
+            "entityId": "person-greg-abel",
+            "givenName": "Greg",
+            "familyName": "Abel"
+        }
+    },
+    {
+        "id": "rev:entityCategory:person-greg-abel:category:ceo:1",
+        "recordKind": "entityCategory",
+        "recordId": "person-greg-abel:category:ceo",
+        "recordedAt": "2026-12-18T22:55:04Z",
+        "sequence": 1,
+        "status": "verified",
+        "verifiedAt": "2026-12-18T22:55:04Z",
+        "lastCheckedAt": "2026-12-18T22:55:04Z",
+        "payload": {
+            "id": "person-greg-abel:category:ceo",
+            "entityId": "person-greg-abel",
+            "categoryId": "ceo",
+            "validFrom": "2026-01-01",
+            "basis": "CEO of Berkshire Hathaway, #7 on the 2026 Fortune 500."
+        }
+    },
+    {
+        "id": "rev:entityCategory:person-greg-abel:category:financial:1",
+        "recordKind": "entityCategory",
+        "recordId": "person-greg-abel:category:financial",
+        "recordedAt": "2026-12-18T22:55:04Z",
+        "sequence": 1,
+        "status": "verified",
+        "verifiedAt": "2026-12-18T22:55:04Z",
+        "lastCheckedAt": "2026-12-18T22:55:04Z",
+        "payload": {
+            "id": "person-greg-abel:category:financial",
+            "entityId": "person-greg-abel",
+            "categoryId": "financial",
+            "basis": "Runs one of the largest U.S. companies by revenue."
+        }
+    },
+    {
+        "id": "rev:relationship:rel-greg-abel-leads:1",
+        "recordKind": "relationship",
+        "recordId": "rel-greg-abel-leads",
+        "recordedAt": "2026-12-18T22:55:04Z",
+        "sequence": 1,
+        "status": "verified",
+        "verifiedAt": "2026-12-18T22:55:04Z",
+        "lastCheckedAt": "2026-12-18T22:55:04Z",
+        "changeReason": "Start date recalled; confirm against the company's announcement.",
+        "payload": {
+            "id": "rel-greg-abel-leads",
+            "typeId": "leads",
+            "sourceEntityId": "person-greg-abel",
+            "targetEntityId": "org-berkshire",
+            "roleTitle": "CEO",
+            "description": "Chief executive of Berkshire Hathaway.",
+            "validFrom": "2026-01-01",
+            "endState": "ongoing"
+        }
+    },
+    {
         "id": "rev:entity:person-james-talarico:1",
         "recordKind": "entity",
         "recordId": "person-james-talarico",
@@ -4243,6 +5499,180 @@
             "sourceEntityId": "person-james-talarico",
             "targetEntityId": "org-democratic-party",
             "description": "Democratic Party member.",
+            "endState": "ongoing"
+        }
+    },
+    {
+        "id": "rev:entity:person-jamie-dimon:1",
+        "recordKind": "entity",
+        "recordId": "person-jamie-dimon",
+        "recordedAt": "2026-12-18T22:55:04Z",
+        "sequence": 1,
+        "status": "verified",
+        "verifiedAt": "2026-12-18T22:55:04Z",
+        "lastCheckedAt": "2026-12-18T22:55:04Z",
+        "changeReason": "Named as CEO in the 2026 Fortune 500 list.",
+        "payload": {
+            "id": "person-jamie-dimon",
+            "kind": "person",
+            "displayName": "Jamie Dimon",
+            "aliases": []
+        }
+    },
+    {
+        "id": "rev:person:person-jamie-dimon:1",
+        "recordKind": "person",
+        "recordId": "person-jamie-dimon",
+        "recordedAt": "2026-12-18T22:55:04Z",
+        "sequence": 1,
+        "status": "verified",
+        "verifiedAt": "2026-12-18T22:55:04Z",
+        "lastCheckedAt": "2026-12-18T22:55:04Z",
+        "changeReason": "Named as CEO in the 2026 Fortune 500 list.",
+        "payload": {
+            "entityId": "person-jamie-dimon",
+            "givenName": "James",
+            "familyName": "Dimon"
+        }
+    },
+    {
+        "id": "rev:entityCategory:person-jamie-dimon:category:ceo:1",
+        "recordKind": "entityCategory",
+        "recordId": "person-jamie-dimon:category:ceo",
+        "recordedAt": "2026-12-18T22:55:04Z",
+        "sequence": 1,
+        "status": "verified",
+        "verifiedAt": "2026-12-18T22:55:04Z",
+        "lastCheckedAt": "2026-12-18T22:55:04Z",
+        "payload": {
+            "id": "person-jamie-dimon:category:ceo",
+            "entityId": "person-jamie-dimon",
+            "categoryId": "ceo",
+            "validFrom": "2006-01-01",
+            "basis": "CEO of JPMorgan Chase, #12 on the 2026 Fortune 500."
+        }
+    },
+    {
+        "id": "rev:entityCategory:person-jamie-dimon:category:financial:1",
+        "recordKind": "entityCategory",
+        "recordId": "person-jamie-dimon:category:financial",
+        "recordedAt": "2026-12-18T22:55:04Z",
+        "sequence": 1,
+        "status": "verified",
+        "verifiedAt": "2026-12-18T22:55:04Z",
+        "lastCheckedAt": "2026-12-18T22:55:04Z",
+        "payload": {
+            "id": "person-jamie-dimon:category:financial",
+            "entityId": "person-jamie-dimon",
+            "categoryId": "financial",
+            "basis": "Runs one of the largest U.S. companies by revenue."
+        }
+    },
+    {
+        "id": "rev:relationship:rel-jamie-dimon-leads:1",
+        "recordKind": "relationship",
+        "recordId": "rel-jamie-dimon-leads",
+        "recordedAt": "2026-12-18T22:55:04Z",
+        "sequence": 1,
+        "status": "verified",
+        "verifiedAt": "2026-12-18T22:55:04Z",
+        "lastCheckedAt": "2026-12-18T22:55:04Z",
+        "changeReason": "Start date recalled; confirm against the company's announcement.",
+        "payload": {
+            "id": "rel-jamie-dimon-leads",
+            "typeId": "leads",
+            "sourceEntityId": "person-jamie-dimon",
+            "targetEntityId": "org-jpmorgan",
+            "roleTitle": "CEO",
+            "description": "Chief executive of JPMorgan Chase.",
+            "validFrom": "2006-01-01",
+            "endState": "ongoing"
+        }
+    },
+    {
+        "id": "rev:entity:person-jason-hollar:1",
+        "recordKind": "entity",
+        "recordId": "person-jason-hollar",
+        "recordedAt": "2026-12-18T22:55:04Z",
+        "sequence": 1,
+        "status": "verified",
+        "verifiedAt": "2026-12-18T22:55:04Z",
+        "lastCheckedAt": "2026-12-18T22:55:04Z",
+        "changeReason": "Named as CEO in the 2026 Fortune 500 list.",
+        "payload": {
+            "id": "person-jason-hollar",
+            "kind": "person",
+            "displayName": "Jason Hollar",
+            "aliases": []
+        }
+    },
+    {
+        "id": "rev:person:person-jason-hollar:1",
+        "recordKind": "person",
+        "recordId": "person-jason-hollar",
+        "recordedAt": "2026-12-18T22:55:04Z",
+        "sequence": 1,
+        "status": "verified",
+        "verifiedAt": "2026-12-18T22:55:04Z",
+        "lastCheckedAt": "2026-12-18T22:55:04Z",
+        "changeReason": "Named as CEO in the 2026 Fortune 500 list.",
+        "payload": {
+            "entityId": "person-jason-hollar",
+            "givenName": "Jason",
+            "familyName": "Hollar"
+        }
+    },
+    {
+        "id": "rev:entityCategory:person-jason-hollar:category:ceo:1",
+        "recordKind": "entityCategory",
+        "recordId": "person-jason-hollar:category:ceo",
+        "recordedAt": "2026-12-18T22:55:04Z",
+        "sequence": 1,
+        "status": "verified",
+        "verifiedAt": "2026-12-18T22:55:04Z",
+        "lastCheckedAt": "2026-12-18T22:55:04Z",
+        "payload": {
+            "id": "person-jason-hollar:category:ceo",
+            "entityId": "person-jason-hollar",
+            "categoryId": "ceo",
+            "validFrom": "2022-09-01",
+            "basis": "CEO of Cardinal Health, #15 on the 2026 Fortune 500."
+        }
+    },
+    {
+        "id": "rev:entityCategory:person-jason-hollar:category:financial:1",
+        "recordKind": "entityCategory",
+        "recordId": "person-jason-hollar:category:financial",
+        "recordedAt": "2026-12-18T22:55:04Z",
+        "sequence": 1,
+        "status": "verified",
+        "verifiedAt": "2026-12-18T22:55:04Z",
+        "lastCheckedAt": "2026-12-18T22:55:04Z",
+        "payload": {
+            "id": "person-jason-hollar:category:financial",
+            "entityId": "person-jason-hollar",
+            "categoryId": "financial",
+            "basis": "Runs one of the largest U.S. companies by revenue."
+        }
+    },
+    {
+        "id": "rev:relationship:rel-jason-hollar-leads:1",
+        "recordKind": "relationship",
+        "recordId": "rel-jason-hollar-leads",
+        "recordedAt": "2026-12-18T22:55:04Z",
+        "sequence": 1,
+        "status": "verified",
+        "verifiedAt": "2026-12-18T22:55:04Z",
+        "lastCheckedAt": "2026-12-18T22:55:04Z",
+        "changeReason": "Start date recalled; confirm against the company's announcement.",
+        "payload": {
+            "id": "rel-jason-hollar-leads",
+            "typeId": "leads",
+            "sourceEntityId": "person-jason-hollar",
+            "targetEntityId": "org-cardinal-health",
+            "roleTitle": "CEO",
+            "description": "Chief executive of Cardinal Health.",
+            "validFrom": "2022-09-01",
             "endState": "ongoing"
         }
     },
@@ -4829,14 +6259,187 @@
         }
     },
     {
+        "id": "rev:entity:person-john-furner:1",
+        "recordKind": "entity",
+        "recordId": "person-john-furner",
+        "recordedAt": "2026-12-18T22:55:04Z",
+        "sequence": 1,
+        "status": "verified",
+        "verifiedAt": "2026-12-18T22:55:04Z",
+        "lastCheckedAt": "2026-12-18T22:55:04Z",
+        "changeReason": "Named as CEO in the 2026 Fortune 500 list.",
+        "payload": {
+            "id": "person-john-furner",
+            "kind": "person",
+            "displayName": "John Furner",
+            "aliases": []
+        }
+    },
+    {
+        "id": "rev:person:person-john-furner:1",
+        "recordKind": "person",
+        "recordId": "person-john-furner",
+        "recordedAt": "2026-12-18T22:55:04Z",
+        "sequence": 1,
+        "status": "verified",
+        "verifiedAt": "2026-12-18T22:55:04Z",
+        "lastCheckedAt": "2026-12-18T22:55:04Z",
+        "changeReason": "Named as CEO in the 2026 Fortune 500 list.",
+        "payload": {
+            "entityId": "person-john-furner",
+            "givenName": "John",
+            "familyName": "Furner"
+        }
+    },
+    {
+        "id": "rev:entityCategory:person-john-furner:category:ceo:1",
+        "recordKind": "entityCategory",
+        "recordId": "person-john-furner:category:ceo",
+        "recordedAt": "2026-12-18T22:55:04Z",
+        "sequence": 1,
+        "status": "verified",
+        "verifiedAt": "2026-12-18T22:55:04Z",
+        "lastCheckedAt": "2026-12-18T22:55:04Z",
+        "payload": {
+            "id": "person-john-furner:category:ceo",
+            "entityId": "person-john-furner",
+            "categoryId": "ceo",
+            "validFrom": "2026-02-01",
+            "basis": "CEO of Walmart, #2 on the 2026 Fortune 500."
+        }
+    },
+    {
+        "id": "rev:entityCategory:person-john-furner:category:financial:1",
+        "recordKind": "entityCategory",
+        "recordId": "person-john-furner:category:financial",
+        "recordedAt": "2026-12-18T22:55:04Z",
+        "sequence": 1,
+        "status": "verified",
+        "verifiedAt": "2026-12-18T22:55:04Z",
+        "lastCheckedAt": "2026-12-18T22:55:04Z",
+        "payload": {
+            "id": "person-john-furner:category:financial",
+            "entityId": "person-john-furner",
+            "categoryId": "financial",
+            "basis": "Runs one of the largest U.S. companies by revenue."
+        }
+    },
+    {
+        "id": "rev:relationship:rel-john-furner-leads:1",
+        "recordKind": "relationship",
+        "recordId": "rel-john-furner-leads",
+        "recordedAt": "2026-12-18T22:55:04Z",
+        "sequence": 1,
+        "status": "verified",
+        "verifiedAt": "2026-12-18T22:55:04Z",
+        "lastCheckedAt": "2026-12-18T22:55:04Z",
+        "changeReason": "Start date recalled; confirm against the company's announcement.",
+        "payload": {
+            "id": "rel-john-furner-leads",
+            "typeId": "leads",
+            "sourceEntityId": "person-john-furner",
+            "targetEntityId": "org-walmart",
+            "roleTitle": "CEO",
+            "description": "Chief executive of Walmart.",
+            "validFrom": "2026-02-01",
+            "endState": "ongoing"
+        }
+    },
+    {
+        "id": "rev:entity:person-john-ternus:1",
+        "recordKind": "entity",
+        "recordId": "person-john-ternus",
+        "recordedAt": "2026-12-18T22:55:04Z",
+        "sequence": 1,
+        "status": "verified",
+        "verifiedAt": "2026-12-18T22:55:04Z",
+        "lastCheckedAt": "2026-12-18T22:55:04Z",
+        "changeReason": "Named as CEO in the 2026 Fortune 500 list (Apple's list entry predates the September 2026 handover).",
+        "payload": {
+            "id": "person-john-ternus",
+            "kind": "person",
+            "displayName": "John Ternus",
+            "aliases": []
+        }
+    },
+    {
+        "id": "rev:person:person-john-ternus:1",
+        "recordKind": "person",
+        "recordId": "person-john-ternus",
+        "recordedAt": "2026-12-18T22:55:04Z",
+        "sequence": 1,
+        "status": "verified",
+        "verifiedAt": "2026-12-18T22:55:04Z",
+        "lastCheckedAt": "2026-12-18T22:55:04Z",
+        "changeReason": "Named as CEO in the 2026 Fortune 500 list (Apple's list entry predates the September 2026 handover).",
+        "payload": {
+            "entityId": "person-john-ternus",
+            "givenName": "John",
+            "familyName": "Ternus"
+        }
+    },
+    {
+        "id": "rev:entityCategory:person-john-ternus:category:ceo:1",
+        "recordKind": "entityCategory",
+        "recordId": "person-john-ternus:category:ceo",
+        "recordedAt": "2026-12-18T22:55:04Z",
+        "sequence": 1,
+        "status": "verified",
+        "verifiedAt": "2026-12-18T22:55:04Z",
+        "lastCheckedAt": "2026-12-18T22:55:04Z",
+        "payload": {
+            "id": "person-john-ternus:category:ceo",
+            "entityId": "person-john-ternus",
+            "categoryId": "ceo",
+            "validFrom": "2026-09-01",
+            "basis": "CEO of Apple, #4 on the 2026 Fortune 500."
+        }
+    },
+    {
+        "id": "rev:entityCategory:person-john-ternus:category:financial:1",
+        "recordKind": "entityCategory",
+        "recordId": "person-john-ternus:category:financial",
+        "recordedAt": "2026-12-18T22:55:04Z",
+        "sequence": 1,
+        "status": "verified",
+        "verifiedAt": "2026-12-18T22:55:04Z",
+        "lastCheckedAt": "2026-12-18T22:55:04Z",
+        "payload": {
+            "id": "person-john-ternus:category:financial",
+            "entityId": "person-john-ternus",
+            "categoryId": "financial",
+            "basis": "Runs one of the largest U.S. companies by revenue."
+        }
+    },
+    {
+        "id": "rev:relationship:rel-john-ternus-leads:1",
+        "recordKind": "relationship",
+        "recordId": "rel-john-ternus-leads",
+        "recordedAt": "2026-12-18T22:55:04Z",
+        "sequence": 1,
+        "status": "verified",
+        "verifiedAt": "2026-12-18T22:55:04Z",
+        "lastCheckedAt": "2026-12-18T22:55:04Z",
+        "payload": {
+            "id": "rel-john-ternus-leads",
+            "typeId": "leads",
+            "sourceEntityId": "person-john-ternus",
+            "targetEntityId": "org-apple",
+            "roleTitle": "CEO",
+            "description": "Chief executive of Apple.",
+            "validFrom": "2026-09-01",
+            "endState": "ongoing"
+        }
+    },
+    {
         "id": "rev:entity:person-jon-husted:1",
         "recordKind": "entity",
         "recordId": "person-jon-husted",
-        "recordedAt": "2026-12-18T22:37:06Z",
+        "recordedAt": "2026-12-18 22:37:06+00:00",
         "sequence": 1,
         "status": "verified",
-        "verifiedAt": "2026-12-18T22:37:06Z",
-        "lastCheckedAt": "2026-12-18T22:37:06Z",
+        "verifiedAt": "2026-12-18 22:37:06+00:00",
+        "lastCheckedAt": "2026-12-18 22:37:06+00:00",
         "changeReason": "Identity recalled; confirm birth date against an official biography.",
         "payload": {
             "id": "person-jon-husted",
@@ -4849,11 +6452,11 @@
         "id": "rev:person:person-jon-husted:1",
         "recordKind": "person",
         "recordId": "person-jon-husted",
-        "recordedAt": "2026-12-18T22:37:06Z",
+        "recordedAt": "2026-12-18 22:37:06+00:00",
         "sequence": 1,
         "status": "verified",
-        "verifiedAt": "2026-12-18T22:37:06Z",
-        "lastCheckedAt": "2026-12-18T22:37:06Z",
+        "verifiedAt": "2026-12-18 22:37:06+00:00",
+        "lastCheckedAt": "2026-12-18 22:37:06+00:00",
         "changeReason": "Identity recalled; confirm birth date against an official biography.",
         "payload": {
             "entityId": "person-jon-husted",
@@ -4866,11 +6469,11 @@
         "id": "rev:entityCategory:person-jon-husted:category:senator:1",
         "recordKind": "entityCategory",
         "recordId": "person-jon-husted:category:senator",
-        "recordedAt": "2026-12-18T22:37:06Z",
+        "recordedAt": "2026-12-18 22:37:06+00:00",
         "sequence": 1,
         "status": "verified",
-        "verifiedAt": "2026-12-18T22:37:06Z",
-        "lastCheckedAt": "2026-12-18T22:37:06Z",
+        "verifiedAt": "2026-12-18 22:37:06+00:00",
+        "lastCheckedAt": "2026-12-18 22:37:06+00:00",
         "payload": {
             "id": "person-jon-husted:category:senator",
             "entityId": "person-jon-husted",
@@ -4884,11 +6487,11 @@
         "id": "rev:entityCategory:person-jon-husted:category:positional:1",
         "recordKind": "entityCategory",
         "recordId": "person-jon-husted:category:positional",
-        "recordedAt": "2026-12-18T22:37:06Z",
+        "recordedAt": "2026-12-18 22:37:06+00:00",
         "sequence": 1,
         "status": "verified",
-        "verifiedAt": "2026-12-18T22:37:06Z",
-        "lastCheckedAt": "2026-12-18T22:37:06Z",
+        "verifiedAt": "2026-12-18 22:37:06+00:00",
+        "lastCheckedAt": "2026-12-18 22:37:06+00:00",
         "payload": {
             "id": "person-jon-husted:category:positional",
             "entityId": "person-jon-husted",
@@ -4900,11 +6503,11 @@
         "id": "rev:relationship:rel-jon-husted-senate:1",
         "recordKind": "relationship",
         "recordId": "rel-jon-husted-senate",
-        "recordedAt": "2026-12-18T22:37:06Z",
+        "recordedAt": "2026-12-18 22:37:06+00:00",
         "sequence": 1,
         "status": "verified",
-        "verifiedAt": "2026-12-18T22:37:06Z",
-        "lastCheckedAt": "2026-12-18T22:37:06Z",
+        "verifiedAt": "2026-12-18 22:37:06+00:00",
+        "lastCheckedAt": "2026-12-18 22:37:06+00:00",
         "payload": {
             "id": "rel-jon-husted-senate",
             "typeId": "holds_office",
@@ -4921,11 +6524,11 @@
         "id": "rev:relationship:rel-jon-husted-represents:1",
         "recordKind": "relationship",
         "recordId": "rel-jon-husted-represents",
-        "recordedAt": "2026-12-18T22:37:06Z",
+        "recordedAt": "2026-12-18 22:37:06+00:00",
         "sequence": 1,
         "status": "verified",
-        "verifiedAt": "2026-12-18T22:37:06Z",
-        "lastCheckedAt": "2026-12-18T22:37:06Z",
+        "verifiedAt": "2026-12-18 22:37:06+00:00",
+        "lastCheckedAt": "2026-12-18 22:37:06+00:00",
         "payload": {
             "id": "rel-jon-husted-represents",
             "typeId": "represents",
@@ -4942,11 +6545,11 @@
         "id": "rev:relationship:rel-jon-husted-party:1",
         "recordKind": "relationship",
         "recordId": "rel-jon-husted-party",
-        "recordedAt": "2026-12-18T22:37:06Z",
+        "recordedAt": "2026-12-18 22:37:06+00:00",
         "sequence": 1,
         "status": "verified",
-        "verifiedAt": "2026-12-18T22:37:06Z",
-        "lastCheckedAt": "2026-12-18T22:37:06Z",
+        "verifiedAt": "2026-12-18 22:37:06+00:00",
+        "lastCheckedAt": "2026-12-18 22:37:06+00:00",
         "payload": {
             "id": "rel-jon-husted-party",
             "typeId": "member_of",
@@ -4954,25 +6557,6 @@
             "targetEntityId": "org-republican-party",
             "description": "Republican Party member.",
             "endState": "ongoing"
-        }
-    },
-    {
-        "id": "rev:relationship:rel-husted-appointed-by-dewine:1",
-        "recordKind": "relationship",
-        "recordId": "rel-husted-appointed-by-dewine",
-        "recordedAt": "2026-12-18T22:37:06Z",
-        "sequence": 1,
-        "status": "verified",
-        "verifiedAt": "2026-12-18T22:37:06Z",
-        "lastCheckedAt": "2026-12-18T22:37:06Z",
-        "payload": {
-            "id": "rel-husted-appointed-by-dewine",
-            "typeId": "appointed",
-            "sourceEntityId": "person-jon-husted",
-            "targetEntityId": "person-mike-dewine",
-            "description": "Appointed by Governor DeWine to fill JD Vance's seat; lost the 2026 special election to Sherrod Brown.",
-            "validFrom": "2025-01",
-            "endState": "unknown"
         }
     },
     {
@@ -5966,11 +7550,11 @@
         "id": "rev:entity:person-mike-dewine:1",
         "recordKind": "entity",
         "recordId": "person-mike-dewine",
-        "recordedAt": "2026-12-18T22:37:06Z",
+        "recordedAt": "2026-12-18 22:37:06+00:00",
         "sequence": 1,
         "status": "verified",
-        "verifiedAt": "2026-12-18T22:37:06Z",
-        "lastCheckedAt": "2026-12-18T22:37:06Z",
+        "verifiedAt": "2026-12-18 22:37:06+00:00",
+        "lastCheckedAt": "2026-12-18 22:37:06+00:00",
         "changeReason": "Identity and birth date recalled; confirm against an official biography.",
         "payload": {
             "id": "person-mike-dewine",
@@ -5983,11 +7567,11 @@
         "id": "rev:person:person-mike-dewine:1",
         "recordKind": "person",
         "recordId": "person-mike-dewine",
-        "recordedAt": "2026-12-18T22:37:06Z",
+        "recordedAt": "2026-12-18 22:37:06+00:00",
         "sequence": 1,
         "status": "verified",
-        "verifiedAt": "2026-12-18T22:37:06Z",
-        "lastCheckedAt": "2026-12-18T22:37:06Z",
+        "verifiedAt": "2026-12-18 22:37:06+00:00",
+        "lastCheckedAt": "2026-12-18 22:37:06+00:00",
         "changeReason": "Identity and birth date recalled; confirm against an official biography.",
         "payload": {
             "entityId": "person-mike-dewine",
@@ -6000,11 +7584,11 @@
         "id": "rev:entityCategory:person-mike-dewine:category:governor:1",
         "recordKind": "entityCategory",
         "recordId": "person-mike-dewine:category:governor",
-        "recordedAt": "2026-12-18T22:37:06Z",
+        "recordedAt": "2026-12-18 22:37:06+00:00",
         "sequence": 1,
         "status": "verified",
-        "verifiedAt": "2026-12-18T22:37:06Z",
-        "lastCheckedAt": "2026-12-18T22:37:06Z",
+        "verifiedAt": "2026-12-18 22:37:06+00:00",
+        "lastCheckedAt": "2026-12-18 22:37:06+00:00",
         "payload": {
             "id": "person-mike-dewine:category:governor",
             "entityId": "person-mike-dewine",
@@ -6018,11 +7602,11 @@
         "id": "rev:entityCategory:person-mike-dewine:category:positional:1",
         "recordKind": "entityCategory",
         "recordId": "person-mike-dewine:category:positional",
-        "recordedAt": "2026-12-18T22:37:06Z",
+        "recordedAt": "2026-12-18 22:37:06+00:00",
         "sequence": 1,
         "status": "verified",
-        "verifiedAt": "2026-12-18T22:37:06Z",
-        "lastCheckedAt": "2026-12-18T22:37:06Z",
+        "verifiedAt": "2026-12-18 22:37:06+00:00",
+        "lastCheckedAt": "2026-12-18 22:37:06+00:00",
         "payload": {
             "id": "person-mike-dewine:category:positional",
             "entityId": "person-mike-dewine",
@@ -6034,11 +7618,11 @@
         "id": "rev:relationship:rel-mike-dewine-governor:1",
         "recordKind": "relationship",
         "recordId": "rel-mike-dewine-governor",
-        "recordedAt": "2026-12-18T22:37:06Z",
+        "recordedAt": "2026-12-18 22:37:06+00:00",
         "sequence": 1,
         "status": "verified",
-        "verifiedAt": "2026-12-18T22:37:06Z",
-        "lastCheckedAt": "2026-12-18T22:37:06Z",
+        "verifiedAt": "2026-12-18 22:37:06+00:00",
+        "lastCheckedAt": "2026-12-18 22:37:06+00:00",
         "payload": {
             "id": "rel-mike-dewine-governor",
             "typeId": "holds_office",
@@ -6055,11 +7639,11 @@
         "id": "rev:relationship:rel-mike-dewine-party:1",
         "recordKind": "relationship",
         "recordId": "rel-mike-dewine-party",
-        "recordedAt": "2026-12-18T22:37:06Z",
+        "recordedAt": "2026-12-18 22:37:06+00:00",
         "sequence": 1,
         "status": "verified",
-        "verifiedAt": "2026-12-18T22:37:06Z",
-        "lastCheckedAt": "2026-12-18T22:37:06Z",
+        "verifiedAt": "2026-12-18 22:37:06+00:00",
+        "lastCheckedAt": "2026-12-18 22:37:06+00:00",
         "payload": {
             "id": "rel-mike-dewine-party",
             "typeId": "member_of",
@@ -6073,11 +7657,11 @@
         "id": "rev:relationship:rel-dewine-senate:1",
         "recordKind": "relationship",
         "recordId": "rel-dewine-senate",
-        "recordedAt": "2026-12-18T22:37:06Z",
+        "recordedAt": "2026-12-18 22:37:06+00:00",
         "sequence": 1,
         "status": "verified",
-        "verifiedAt": "2026-12-18T22:37:06Z",
-        "lastCheckedAt": "2026-12-18T22:37:06Z",
+        "verifiedAt": "2026-12-18 22:37:06+00:00",
+        "lastCheckedAt": "2026-12-18 22:37:06+00:00",
         "payload": {
             "id": "rel-dewine-senate",
             "typeId": "holds_office",
@@ -6088,6 +7672,25 @@
             "validFrom": "1995-01-03",
             "validTo": "2007-01-03",
             "endState": "ended"
+        }
+    },
+    {
+        "id": "rev:relationship:rel-dewine-appointed-husted:1",
+        "recordKind": "relationship",
+        "recordId": "rel-dewine-appointed-husted",
+        "recordedAt": "2026-12-18 22:37:06+00:00",
+        "sequence": 1,
+        "status": "verified",
+        "verifiedAt": "2026-12-18 22:37:06+00:00",
+        "lastCheckedAt": "2026-12-18 22:37:06+00:00",
+        "payload": {
+            "id": "rel-dewine-appointed-husted",
+            "typeId": "appointed",
+            "sourceEntityId": "person-mike-dewine",
+            "targetEntityId": "person-jon-husted",
+            "description": "Appointed Jon Husted to fill JD Vance's Senate seat; Husted lost the 2026 special election to Sherrod Brown.",
+            "validFrom": "2025-01",
+            "endState": "unknown"
         }
     },
     {
@@ -6360,14 +7963,101 @@
         }
     },
     {
+        "id": "rev:entity:person-robert-mauch:1",
+        "recordKind": "entity",
+        "recordId": "person-robert-mauch",
+        "recordedAt": "2026-12-18T22:55:04Z",
+        "sequence": 1,
+        "status": "verified",
+        "verifiedAt": "2026-12-18T22:55:04Z",
+        "lastCheckedAt": "2026-12-18T22:55:04Z",
+        "changeReason": "Named as CEO in the 2026 Fortune 500 list.",
+        "payload": {
+            "id": "person-robert-mauch",
+            "kind": "person",
+            "displayName": "Robert Mauch",
+            "aliases": []
+        }
+    },
+    {
+        "id": "rev:person:person-robert-mauch:1",
+        "recordKind": "person",
+        "recordId": "person-robert-mauch",
+        "recordedAt": "2026-12-18T22:55:04Z",
+        "sequence": 1,
+        "status": "verified",
+        "verifiedAt": "2026-12-18T22:55:04Z",
+        "lastCheckedAt": "2026-12-18T22:55:04Z",
+        "changeReason": "Named as CEO in the 2026 Fortune 500 list.",
+        "payload": {
+            "entityId": "person-robert-mauch",
+            "givenName": "Robert",
+            "familyName": "Mauch"
+        }
+    },
+    {
+        "id": "rev:entityCategory:person-robert-mauch:category:ceo:1",
+        "recordKind": "entityCategory",
+        "recordId": "person-robert-mauch:category:ceo",
+        "recordedAt": "2026-12-18T22:55:04Z",
+        "sequence": 1,
+        "status": "verified",
+        "verifiedAt": "2026-12-18T22:55:04Z",
+        "lastCheckedAt": "2026-12-18T22:55:04Z",
+        "payload": {
+            "id": "person-robert-mauch:category:ceo",
+            "entityId": "person-robert-mauch",
+            "categoryId": "ceo",
+            "validFrom": "2024-10-01",
+            "basis": "CEO of Cencora, #10 on the 2026 Fortune 500."
+        }
+    },
+    {
+        "id": "rev:entityCategory:person-robert-mauch:category:financial:1",
+        "recordKind": "entityCategory",
+        "recordId": "person-robert-mauch:category:financial",
+        "recordedAt": "2026-12-18T22:55:04Z",
+        "sequence": 1,
+        "status": "verified",
+        "verifiedAt": "2026-12-18T22:55:04Z",
+        "lastCheckedAt": "2026-12-18T22:55:04Z",
+        "payload": {
+            "id": "person-robert-mauch:category:financial",
+            "entityId": "person-robert-mauch",
+            "categoryId": "financial",
+            "basis": "Runs one of the largest U.S. companies by revenue."
+        }
+    },
+    {
+        "id": "rev:relationship:rel-robert-mauch-leads:1",
+        "recordKind": "relationship",
+        "recordId": "rel-robert-mauch-leads",
+        "recordedAt": "2026-12-18T22:55:04Z",
+        "sequence": 1,
+        "status": "verified",
+        "verifiedAt": "2026-12-18T22:55:04Z",
+        "lastCheckedAt": "2026-12-18T22:55:04Z",
+        "changeReason": "Start date recalled; confirm against the company's announcement.",
+        "payload": {
+            "id": "rel-robert-mauch-leads",
+            "typeId": "leads",
+            "sourceEntityId": "person-robert-mauch",
+            "targetEntityId": "org-cencora",
+            "roleTitle": "CEO",
+            "description": "Chief executive of Cencora.",
+            "validFrom": "2024-10-01",
+            "endState": "ongoing"
+        }
+    },
+    {
         "id": "rev:entity:person-ron-desantis:1",
         "recordKind": "entity",
         "recordId": "person-ron-desantis",
-        "recordedAt": "2026-12-18T22:37:06Z",
+        "recordedAt": "2026-12-18 22:37:06+00:00",
         "sequence": 1,
         "status": "verified",
-        "verifiedAt": "2026-12-18T22:37:06Z",
-        "lastCheckedAt": "2026-12-18T22:37:06Z",
+        "verifiedAt": "2026-12-18 22:37:06+00:00",
+        "lastCheckedAt": "2026-12-18 22:37:06+00:00",
         "changeReason": "Identity and birth date recalled; confirm against an official biography.",
         "payload": {
             "id": "person-ron-desantis",
@@ -6380,11 +8070,11 @@
         "id": "rev:person:person-ron-desantis:1",
         "recordKind": "person",
         "recordId": "person-ron-desantis",
-        "recordedAt": "2026-12-18T22:37:06Z",
+        "recordedAt": "2026-12-18 22:37:06+00:00",
         "sequence": 1,
         "status": "verified",
-        "verifiedAt": "2026-12-18T22:37:06Z",
-        "lastCheckedAt": "2026-12-18T22:37:06Z",
+        "verifiedAt": "2026-12-18 22:37:06+00:00",
+        "lastCheckedAt": "2026-12-18 22:37:06+00:00",
         "changeReason": "Identity and birth date recalled; confirm against an official biography.",
         "payload": {
             "entityId": "person-ron-desantis",
@@ -6397,11 +8087,11 @@
         "id": "rev:entityCategory:person-ron-desantis:category:governor:1",
         "recordKind": "entityCategory",
         "recordId": "person-ron-desantis:category:governor",
-        "recordedAt": "2026-12-18T22:37:06Z",
+        "recordedAt": "2026-12-18 22:37:06+00:00",
         "sequence": 1,
         "status": "verified",
-        "verifiedAt": "2026-12-18T22:37:06Z",
-        "lastCheckedAt": "2026-12-18T22:37:06Z",
+        "verifiedAt": "2026-12-18 22:37:06+00:00",
+        "lastCheckedAt": "2026-12-18 22:37:06+00:00",
         "payload": {
             "id": "person-ron-desantis:category:governor",
             "entityId": "person-ron-desantis",
@@ -6415,11 +8105,11 @@
         "id": "rev:entityCategory:person-ron-desantis:category:positional:1",
         "recordKind": "entityCategory",
         "recordId": "person-ron-desantis:category:positional",
-        "recordedAt": "2026-12-18T22:37:06Z",
+        "recordedAt": "2026-12-18 22:37:06+00:00",
         "sequence": 1,
         "status": "verified",
-        "verifiedAt": "2026-12-18T22:37:06Z",
-        "lastCheckedAt": "2026-12-18T22:37:06Z",
+        "verifiedAt": "2026-12-18 22:37:06+00:00",
+        "lastCheckedAt": "2026-12-18 22:37:06+00:00",
         "payload": {
             "id": "person-ron-desantis:category:positional",
             "entityId": "person-ron-desantis",
@@ -6431,11 +8121,11 @@
         "id": "rev:relationship:rel-ron-desantis-governor:1",
         "recordKind": "relationship",
         "recordId": "rel-ron-desantis-governor",
-        "recordedAt": "2026-12-18T22:37:06Z",
+        "recordedAt": "2026-12-18 22:37:06+00:00",
         "sequence": 1,
         "status": "verified",
-        "verifiedAt": "2026-12-18T22:37:06Z",
-        "lastCheckedAt": "2026-12-18T22:37:06Z",
+        "verifiedAt": "2026-12-18 22:37:06+00:00",
+        "lastCheckedAt": "2026-12-18 22:37:06+00:00",
         "payload": {
             "id": "rel-ron-desantis-governor",
             "typeId": "holds_office",
@@ -6452,11 +8142,11 @@
         "id": "rev:relationship:rel-ron-desantis-party:1",
         "recordKind": "relationship",
         "recordId": "rel-ron-desantis-party",
-        "recordedAt": "2026-12-18T22:37:06Z",
+        "recordedAt": "2026-12-18 22:37:06+00:00",
         "sequence": 1,
         "status": "verified",
-        "verifiedAt": "2026-12-18T22:37:06Z",
-        "lastCheckedAt": "2026-12-18T22:37:06Z",
+        "verifiedAt": "2026-12-18 22:37:06+00:00",
+        "lastCheckedAt": "2026-12-18 22:37:06+00:00",
         "payload": {
             "id": "rel-ron-desantis-party",
             "typeId": "member_of",
@@ -6467,14 +8157,33 @@
         }
     },
     {
+        "id": "rev:relationship:rel-desantis-appointed-moody:1",
+        "recordKind": "relationship",
+        "recordId": "rel-desantis-appointed-moody",
+        "recordedAt": "2026-12-18 22:37:06+00:00",
+        "sequence": 1,
+        "status": "verified",
+        "verifiedAt": "2026-12-18 22:37:06+00:00",
+        "lastCheckedAt": "2026-12-18 22:37:06+00:00",
+        "payload": {
+            "id": "rel-desantis-appointed-moody",
+            "typeId": "appointed",
+            "sourceEntityId": "person-ron-desantis",
+            "targetEntityId": "person-ashley-moody",
+            "description": "Appointed Ashley Moody to fill Marco Rubio's Senate seat; she won the 2026 special election.",
+            "validFrom": "2025-01",
+            "endState": "unknown"
+        }
+    },
+    {
         "id": "rev:statement:stmt-desantis-endorses-trump-2024:1",
         "recordKind": "statement",
         "recordId": "stmt-desantis-endorses-trump-2024",
-        "recordedAt": "2026-12-18T22:37:06Z",
+        "recordedAt": "2026-12-18 22:37:06+00:00",
         "sequence": 1,
         "status": "verified",
-        "verifiedAt": "2026-12-18T22:37:06Z",
-        "lastCheckedAt": "2026-12-18T22:37:06Z",
+        "verifiedAt": "2026-12-18 22:37:06+00:00",
+        "lastCheckedAt": "2026-12-18 22:37:06+00:00",
         "payload": {
             "id": "stmt-desantis-endorses-trump-2024",
             "speakerEntityId": "person-ron-desantis",
@@ -6488,15 +8197,189 @@
         "id": "rev:topicJunction:stmt-desantis-endorses-trump-2024:topic:elections:1",
         "recordKind": "topicJunction",
         "recordId": "stmt-desantis-endorses-trump-2024:topic:elections",
-        "recordedAt": "2026-12-18T22:37:06Z",
+        "recordedAt": "2026-12-18 22:37:06+00:00",
         "sequence": 1,
         "status": "verified",
-        "verifiedAt": "2026-12-18T22:37:06Z",
-        "lastCheckedAt": "2026-12-18T22:37:06Z",
+        "verifiedAt": "2026-12-18 22:37:06+00:00",
+        "lastCheckedAt": "2026-12-18 22:37:06+00:00",
         "payload": {
             "id": "stmt-desantis-endorses-trump-2024:topic:elections",
             "topicId": "elections",
             "statementId": "stmt-desantis-endorses-trump-2024"
+        }
+    },
+    {
+        "id": "rev:entity:person-ron-vachris:1",
+        "recordKind": "entity",
+        "recordId": "person-ron-vachris",
+        "recordedAt": "2026-12-18T22:55:04Z",
+        "sequence": 1,
+        "status": "verified",
+        "verifiedAt": "2026-12-18T22:55:04Z",
+        "lastCheckedAt": "2026-12-18T22:55:04Z",
+        "changeReason": "Named as CEO in the 2026 Fortune 500 list.",
+        "payload": {
+            "id": "person-ron-vachris",
+            "kind": "person",
+            "displayName": "Ron Vachris",
+            "aliases": []
+        }
+    },
+    {
+        "id": "rev:person:person-ron-vachris:1",
+        "recordKind": "person",
+        "recordId": "person-ron-vachris",
+        "recordedAt": "2026-12-18T22:55:04Z",
+        "sequence": 1,
+        "status": "verified",
+        "verifiedAt": "2026-12-18T22:55:04Z",
+        "lastCheckedAt": "2026-12-18T22:55:04Z",
+        "changeReason": "Named as CEO in the 2026 Fortune 500 list.",
+        "payload": {
+            "entityId": "person-ron-vachris",
+            "givenName": "Ron",
+            "familyName": "Vachris"
+        }
+    },
+    {
+        "id": "rev:entityCategory:person-ron-vachris:category:ceo:1",
+        "recordKind": "entityCategory",
+        "recordId": "person-ron-vachris:category:ceo",
+        "recordedAt": "2026-12-18T22:55:04Z",
+        "sequence": 1,
+        "status": "verified",
+        "verifiedAt": "2026-12-18T22:55:04Z",
+        "lastCheckedAt": "2026-12-18T22:55:04Z",
+        "payload": {
+            "id": "person-ron-vachris:category:ceo",
+            "entityId": "person-ron-vachris",
+            "categoryId": "ceo",
+            "validFrom": "2024-01-01",
+            "basis": "CEO of Costco, #13 on the 2026 Fortune 500."
+        }
+    },
+    {
+        "id": "rev:entityCategory:person-ron-vachris:category:financial:1",
+        "recordKind": "entityCategory",
+        "recordId": "person-ron-vachris:category:financial",
+        "recordedAt": "2026-12-18T22:55:04Z",
+        "sequence": 1,
+        "status": "verified",
+        "verifiedAt": "2026-12-18T22:55:04Z",
+        "lastCheckedAt": "2026-12-18T22:55:04Z",
+        "payload": {
+            "id": "person-ron-vachris:category:financial",
+            "entityId": "person-ron-vachris",
+            "categoryId": "financial",
+            "basis": "Runs one of the largest U.S. companies by revenue."
+        }
+    },
+    {
+        "id": "rev:relationship:rel-ron-vachris-leads:1",
+        "recordKind": "relationship",
+        "recordId": "rel-ron-vachris-leads",
+        "recordedAt": "2026-12-18T22:55:04Z",
+        "sequence": 1,
+        "status": "verified",
+        "verifiedAt": "2026-12-18T22:55:04Z",
+        "lastCheckedAt": "2026-12-18T22:55:04Z",
+        "changeReason": "Start date recalled; confirm against the company's announcement.",
+        "payload": {
+            "id": "rel-ron-vachris-leads",
+            "typeId": "leads",
+            "sourceEntityId": "person-ron-vachris",
+            "targetEntityId": "org-costco",
+            "roleTitle": "CEO",
+            "description": "Chief executive of Costco.",
+            "validFrom": "2024-01-01",
+            "endState": "ongoing"
+        }
+    },
+    {
+        "id": "rev:entity:person-satya-nadella:1",
+        "recordKind": "entity",
+        "recordId": "person-satya-nadella",
+        "recordedAt": "2026-12-18T22:55:04Z",
+        "sequence": 1,
+        "status": "verified",
+        "verifiedAt": "2026-12-18T22:55:04Z",
+        "lastCheckedAt": "2026-12-18T22:55:04Z",
+        "changeReason": "Named as CEO in the 2026 Fortune 500 list.",
+        "payload": {
+            "id": "person-satya-nadella",
+            "kind": "person",
+            "displayName": "Satya Nadella",
+            "aliases": []
+        }
+    },
+    {
+        "id": "rev:person:person-satya-nadella:1",
+        "recordKind": "person",
+        "recordId": "person-satya-nadella",
+        "recordedAt": "2026-12-18T22:55:04Z",
+        "sequence": 1,
+        "status": "verified",
+        "verifiedAt": "2026-12-18T22:55:04Z",
+        "lastCheckedAt": "2026-12-18T22:55:04Z",
+        "changeReason": "Named as CEO in the 2026 Fortune 500 list.",
+        "payload": {
+            "entityId": "person-satya-nadella",
+            "givenName": "Satya",
+            "familyName": "Nadella"
+        }
+    },
+    {
+        "id": "rev:entityCategory:person-satya-nadella:category:ceo:1",
+        "recordKind": "entityCategory",
+        "recordId": "person-satya-nadella:category:ceo",
+        "recordedAt": "2026-12-18T22:55:04Z",
+        "sequence": 1,
+        "status": "verified",
+        "verifiedAt": "2026-12-18T22:55:04Z",
+        "lastCheckedAt": "2026-12-18T22:55:04Z",
+        "payload": {
+            "id": "person-satya-nadella:category:ceo",
+            "entityId": "person-satya-nadella",
+            "categoryId": "ceo",
+            "validFrom": "2014-02-04",
+            "basis": "CEO of Microsoft, #11 on the 2026 Fortune 500."
+        }
+    },
+    {
+        "id": "rev:entityCategory:person-satya-nadella:category:financial:1",
+        "recordKind": "entityCategory",
+        "recordId": "person-satya-nadella:category:financial",
+        "recordedAt": "2026-12-18T22:55:04Z",
+        "sequence": 1,
+        "status": "verified",
+        "verifiedAt": "2026-12-18T22:55:04Z",
+        "lastCheckedAt": "2026-12-18T22:55:04Z",
+        "payload": {
+            "id": "person-satya-nadella:category:financial",
+            "entityId": "person-satya-nadella",
+            "categoryId": "financial",
+            "basis": "Runs one of the largest U.S. companies by revenue."
+        }
+    },
+    {
+        "id": "rev:relationship:rel-satya-nadella-leads:1",
+        "recordKind": "relationship",
+        "recordId": "rel-satya-nadella-leads",
+        "recordedAt": "2026-12-18T22:55:04Z",
+        "sequence": 1,
+        "status": "verified",
+        "verifiedAt": "2026-12-18T22:55:04Z",
+        "lastCheckedAt": "2026-12-18T22:55:04Z",
+        "changeReason": "Start date recalled; confirm against the company's announcement.",
+        "payload": {
+            "id": "rel-satya-nadella-leads",
+            "typeId": "leads",
+            "sourceEntityId": "person-satya-nadella",
+            "targetEntityId": "org-microsoft",
+            "roleTitle": "CEO",
+            "description": "Chief executive of Microsoft.",
+            "validFrom": "2014-02-04",
+            "endState": "ongoing"
         }
     },
     {
@@ -6782,6 +8665,93 @@
         }
     },
     {
+        "id": "rev:entity:person-stephen-hemsley:1",
+        "recordKind": "entity",
+        "recordId": "person-stephen-hemsley",
+        "recordedAt": "2026-12-18T22:55:04Z",
+        "sequence": 1,
+        "status": "verified",
+        "verifiedAt": "2026-12-18T22:55:04Z",
+        "lastCheckedAt": "2026-12-18T22:55:04Z",
+        "changeReason": "Named as CEO in the 2026 Fortune 500 list.",
+        "payload": {
+            "id": "person-stephen-hemsley",
+            "kind": "person",
+            "displayName": "Stephen Hemsley",
+            "aliases": []
+        }
+    },
+    {
+        "id": "rev:person:person-stephen-hemsley:1",
+        "recordKind": "person",
+        "recordId": "person-stephen-hemsley",
+        "recordedAt": "2026-12-18T22:55:04Z",
+        "sequence": 1,
+        "status": "verified",
+        "verifiedAt": "2026-12-18T22:55:04Z",
+        "lastCheckedAt": "2026-12-18T22:55:04Z",
+        "changeReason": "Named as CEO in the 2026 Fortune 500 list.",
+        "payload": {
+            "entityId": "person-stephen-hemsley",
+            "givenName": "Stephen",
+            "familyName": "Hemsley"
+        }
+    },
+    {
+        "id": "rev:entityCategory:person-stephen-hemsley:category:ceo:1",
+        "recordKind": "entityCategory",
+        "recordId": "person-stephen-hemsley:category:ceo",
+        "recordedAt": "2026-12-18T22:55:04Z",
+        "sequence": 1,
+        "status": "verified",
+        "verifiedAt": "2026-12-18T22:55:04Z",
+        "lastCheckedAt": "2026-12-18T22:55:04Z",
+        "payload": {
+            "id": "person-stephen-hemsley:category:ceo",
+            "entityId": "person-stephen-hemsley",
+            "categoryId": "ceo",
+            "validFrom": "2025-05-13",
+            "basis": "CEO of UnitedHealth Group, #3 on the 2026 Fortune 500."
+        }
+    },
+    {
+        "id": "rev:entityCategory:person-stephen-hemsley:category:financial:1",
+        "recordKind": "entityCategory",
+        "recordId": "person-stephen-hemsley:category:financial",
+        "recordedAt": "2026-12-18T22:55:04Z",
+        "sequence": 1,
+        "status": "verified",
+        "verifiedAt": "2026-12-18T22:55:04Z",
+        "lastCheckedAt": "2026-12-18T22:55:04Z",
+        "payload": {
+            "id": "person-stephen-hemsley:category:financial",
+            "entityId": "person-stephen-hemsley",
+            "categoryId": "financial",
+            "basis": "Runs one of the largest U.S. companies by revenue."
+        }
+    },
+    {
+        "id": "rev:relationship:rel-stephen-hemsley-leads:1",
+        "recordKind": "relationship",
+        "recordId": "rel-stephen-hemsley-leads",
+        "recordedAt": "2026-12-18T22:55:04Z",
+        "sequence": 1,
+        "status": "verified",
+        "verifiedAt": "2026-12-18T22:55:04Z",
+        "lastCheckedAt": "2026-12-18T22:55:04Z",
+        "changeReason": "Start date recalled; confirm against the company's announcement.",
+        "payload": {
+            "id": "rel-stephen-hemsley-leads",
+            "typeId": "leads",
+            "sourceEntityId": "person-stephen-hemsley",
+            "targetEntityId": "org-unitedhealth",
+            "roleTitle": "CEO",
+            "description": "Chief executive of UnitedHealth Group.",
+            "validFrom": "2025-05-13",
+            "endState": "ongoing"
+        }
+    },
+    {
         "id": "rev:entity:person-steve-ballmer:1",
         "recordKind": "entity",
         "recordId": "person-steve-ballmer",
@@ -6901,6 +8871,93 @@
             "targetEntityId": "org-la-clippers",
             "description": "Bought the Los Angeles Clippers.",
             "validFrom": "2014-08",
+            "endState": "ongoing"
+        }
+    },
+    {
+        "id": "rev:entity:person-sundar-pichai:1",
+        "recordKind": "entity",
+        "recordId": "person-sundar-pichai",
+        "recordedAt": "2026-12-18T22:55:04Z",
+        "sequence": 1,
+        "status": "verified",
+        "verifiedAt": "2026-12-18T22:55:04Z",
+        "lastCheckedAt": "2026-12-18T22:55:04Z",
+        "changeReason": "Named as CEO in the 2026 Fortune 500 list.",
+        "payload": {
+            "id": "person-sundar-pichai",
+            "kind": "person",
+            "displayName": "Sundar Pichai",
+            "aliases": []
+        }
+    },
+    {
+        "id": "rev:person:person-sundar-pichai:1",
+        "recordKind": "person",
+        "recordId": "person-sundar-pichai",
+        "recordedAt": "2026-12-18T22:55:04Z",
+        "sequence": 1,
+        "status": "verified",
+        "verifiedAt": "2026-12-18T22:55:04Z",
+        "lastCheckedAt": "2026-12-18T22:55:04Z",
+        "changeReason": "Named as CEO in the 2026 Fortune 500 list.",
+        "payload": {
+            "entityId": "person-sundar-pichai",
+            "givenName": "Sundar",
+            "familyName": "Pichai"
+        }
+    },
+    {
+        "id": "rev:entityCategory:person-sundar-pichai:category:ceo:1",
+        "recordKind": "entityCategory",
+        "recordId": "person-sundar-pichai:category:ceo",
+        "recordedAt": "2026-12-18T22:55:04Z",
+        "sequence": 1,
+        "status": "verified",
+        "verifiedAt": "2026-12-18T22:55:04Z",
+        "lastCheckedAt": "2026-12-18T22:55:04Z",
+        "payload": {
+            "id": "person-sundar-pichai:category:ceo",
+            "entityId": "person-sundar-pichai",
+            "categoryId": "ceo",
+            "validFrom": "2019-12-03",
+            "basis": "CEO of Alphabet, #5 on the 2026 Fortune 500."
+        }
+    },
+    {
+        "id": "rev:entityCategory:person-sundar-pichai:category:financial:1",
+        "recordKind": "entityCategory",
+        "recordId": "person-sundar-pichai:category:financial",
+        "recordedAt": "2026-12-18T22:55:04Z",
+        "sequence": 1,
+        "status": "verified",
+        "verifiedAt": "2026-12-18T22:55:04Z",
+        "lastCheckedAt": "2026-12-18T22:55:04Z",
+        "payload": {
+            "id": "person-sundar-pichai:category:financial",
+            "entityId": "person-sundar-pichai",
+            "categoryId": "financial",
+            "basis": "Runs one of the largest U.S. companies by revenue."
+        }
+    },
+    {
+        "id": "rev:relationship:rel-sundar-pichai-leads:1",
+        "recordKind": "relationship",
+        "recordId": "rel-sundar-pichai-leads",
+        "recordedAt": "2026-12-18T22:55:04Z",
+        "sequence": 1,
+        "status": "verified",
+        "verifiedAt": "2026-12-18T22:55:04Z",
+        "lastCheckedAt": "2026-12-18T22:55:04Z",
+        "changeReason": "Start date recalled; confirm against the company's announcement.",
+        "payload": {
+            "id": "rel-sundar-pichai-leads",
+            "typeId": "leads",
+            "sourceEntityId": "person-sundar-pichai",
+            "targetEntityId": "org-alphabet",
+            "roleTitle": "CEO",
+            "description": "Chief executive of Alphabet.",
+            "validFrom": "2019-12-03",
             "endState": "ongoing"
         }
     },
@@ -7158,11 +9215,11 @@
         "id": "rev:entity:person-warren-buffett:1",
         "recordKind": "entity",
         "recordId": "person-warren-buffett",
-        "recordedAt": "2026-12-18T22:37:06Z",
+        "recordedAt": "2026-12-18 22:37:06+00:00",
         "sequence": 1,
         "status": "verified",
-        "verifiedAt": "2026-12-18T22:37:06Z",
-        "lastCheckedAt": "2026-12-18T22:37:06Z",
+        "verifiedAt": "2026-12-18 22:37:06+00:00",
+        "lastCheckedAt": "2026-12-18 22:37:06+00:00",
         "changeReason": "Identity and birth date recalled; confirm against an official biography.",
         "payload": {
             "id": "person-warren-buffett",
@@ -7175,11 +9232,11 @@
         "id": "rev:person:person-warren-buffett:1",
         "recordKind": "person",
         "recordId": "person-warren-buffett",
-        "recordedAt": "2026-12-18T22:37:06Z",
+        "recordedAt": "2026-12-18 22:37:06+00:00",
         "sequence": 1,
         "status": "verified",
-        "verifiedAt": "2026-12-18T22:37:06Z",
-        "lastCheckedAt": "2026-12-18T22:37:06Z",
+        "verifiedAt": "2026-12-18 22:37:06+00:00",
+        "lastCheckedAt": "2026-12-18 22:37:06+00:00",
         "changeReason": "Identity and birth date recalled; confirm against an official biography.",
         "payload": {
             "entityId": "person-warren-buffett",
@@ -7192,11 +9249,11 @@
         "id": "rev:entityCategory:person-warren-buffett:category:billionaire:1",
         "recordKind": "entityCategory",
         "recordId": "person-warren-buffett:category:billionaire",
-        "recordedAt": "2026-12-18T22:37:06Z",
+        "recordedAt": "2026-12-18 22:37:06+00:00",
         "sequence": 1,
         "status": "verified",
-        "verifiedAt": "2026-12-18T22:37:06Z",
-        "lastCheckedAt": "2026-12-18T22:37:06Z",
+        "verifiedAt": "2026-12-18 22:37:06+00:00",
+        "lastCheckedAt": "2026-12-18 22:37:06+00:00",
         "payload": {
             "id": "person-warren-buffett:category:billionaire",
             "entityId": "person-warren-buffett",
@@ -7208,11 +9265,11 @@
         "id": "rev:entityCategory:person-warren-buffett:category:financial:1",
         "recordKind": "entityCategory",
         "recordId": "person-warren-buffett:category:financial",
-        "recordedAt": "2026-12-18T22:37:06Z",
+        "recordedAt": "2026-12-18 22:37:06+00:00",
         "sequence": 1,
         "status": "verified",
-        "verifiedAt": "2026-12-18T22:37:06Z",
-        "lastCheckedAt": "2026-12-18T22:37:06Z",
+        "verifiedAt": "2026-12-18 22:37:06+00:00",
+        "lastCheckedAt": "2026-12-18 22:37:06+00:00",
         "payload": {
             "id": "person-warren-buffett:category:financial",
             "entityId": "person-warren-buffett",
@@ -7224,11 +9281,11 @@
         "id": "rev:fact:fact-buffett-forbes-rank:1",
         "recordKind": "fact",
         "recordId": "fact-buffett-forbes-rank",
-        "recordedAt": "2026-12-18T22:37:06Z",
+        "recordedAt": "2026-12-18 22:37:06+00:00",
         "sequence": 1,
         "status": "verified",
-        "verifiedAt": "2026-12-18T22:37:06Z",
-        "lastCheckedAt": "2026-12-18T22:37:06Z",
+        "verifiedAt": "2026-12-18 22:37:06+00:00",
+        "lastCheckedAt": "2026-12-18 22:37:06+00:00",
         "payload": {
             "id": "fact-buffett-forbes-rank",
             "entityId": "person-warren-buffett",
@@ -7241,11 +9298,11 @@
         "id": "rev:relationship:rel-buffett-leads-berkshire-ceo:1",
         "recordKind": "relationship",
         "recordId": "rel-buffett-leads-berkshire-ceo",
-        "recordedAt": "2026-12-18T22:37:06Z",
+        "recordedAt": "2026-12-18 22:37:06+00:00",
         "sequence": 1,
         "status": "verified",
-        "verifiedAt": "2026-12-18T22:37:06Z",
-        "lastCheckedAt": "2026-12-18T22:37:06Z",
+        "verifiedAt": "2026-12-18 22:37:06+00:00",
+        "lastCheckedAt": "2026-12-18 22:37:06+00:00",
         "payload": {
             "id": "rel-buffett-leads-berkshire-ceo",
             "typeId": "leads",
@@ -7262,11 +9319,11 @@
         "id": "rev:relationship:rel-buffett-leads-berkshire-chair:1",
         "recordKind": "relationship",
         "recordId": "rel-buffett-leads-berkshire-chair",
-        "recordedAt": "2026-12-18T22:37:06Z",
+        "recordedAt": "2026-12-18 22:37:06+00:00",
         "sequence": 1,
         "status": "verified",
-        "verifiedAt": "2026-12-18T22:37:06Z",
-        "lastCheckedAt": "2026-12-18T22:37:06Z",
+        "verifiedAt": "2026-12-18 22:37:06+00:00",
+        "lastCheckedAt": "2026-12-18 22:37:06+00:00",
         "payload": {
             "id": "rel-buffett-leads-berkshire-chair",
             "typeId": "leads",
@@ -7282,11 +9339,11 @@
         "id": "rev:relationship:rel-buffett-owns-berkshire:1",
         "recordKind": "relationship",
         "recordId": "rel-buffett-owns-berkshire",
-        "recordedAt": "2026-12-18T22:37:06Z",
+        "recordedAt": "2026-12-18 22:37:06+00:00",
         "sequence": 1,
         "status": "verified",
-        "verifiedAt": "2026-12-18T22:37:06Z",
-        "lastCheckedAt": "2026-12-18T22:37:06Z",
+        "verifiedAt": "2026-12-18 22:37:06+00:00",
+        "lastCheckedAt": "2026-12-18 22:37:06+00:00",
         "payload": {
             "id": "rel-buffett-owns-berkshire",
             "typeId": "owns",
@@ -7295,6 +9352,25 @@
             "description": "Largest individual shareholder of Berkshire Hathaway.",
             "validFrom": "1965",
             "endState": "ongoing"
+        }
+    },
+    {
+        "id": "rev:relationship:rel-buffett-appointed-abel:1",
+        "recordKind": "relationship",
+        "recordId": "rel-buffett-appointed-abel",
+        "recordedAt": "2026-12-18T22:54:54Z",
+        "sequence": 1,
+        "status": "verified",
+        "verifiedAt": "2026-12-18T22:54:54Z",
+        "lastCheckedAt": "2026-12-18T22:54:54Z",
+        "payload": {
+            "id": "rel-buffett-appointed-abel",
+            "typeId": "appointed",
+            "sourceEntityId": "person-warren-buffett",
+            "targetEntityId": "person-greg-abel",
+            "description": "Named Greg Abel as his successor as Berkshire Hathaway CEO.",
+            "validFrom": "2025-05",
+            "endState": "ended"
         }
     },
     {

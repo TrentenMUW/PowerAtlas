@@ -10,6 +10,11 @@
         "label": "Top billionaire"
     },
     {
+        "id": "ceo",
+        "axis": "display",
+        "label": "Fortune 500 CEO"
+    },
+    {
         "id": "governor",
         "axis": "display",
         "label": "Governor"

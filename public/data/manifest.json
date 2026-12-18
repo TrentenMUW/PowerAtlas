@@ -1,26 +1,27 @@
 {
     "schemaVersion": "1.0.0",
     "snapshotDate": "2026-12-18",
-    "builtAt": "2026-12-18T22:38:15.685Z",
+    "builtAt": "2026-12-18T22:56:11.027Z",
     "coveragePeriod": {
         "from": "1965-01-01",
         "to": "2026-12-18"
     },
-    "selectionMethod": "The sitting U.S. president; the 10 richest Americans on Forbes' real-time ranking as of December 1, 2026; and, for the 7 most populous states (Census Vintage 2025), the sitting governors and U.S. senators plus those elected in November 2026 who take office in January 2027.",
+    "selectionMethod": "The sitting U.S. president; the 10 richest Americans on Forbes' real-time ranking as of December 1, 2026; and, for the 7 most populous states (Census Vintage 2025), the sitting governors and U.S. senators plus those elected in November 2026 who take office in January 2027; and the CEOs of the 15 largest companies on the 2026 Fortune 500 (by revenue), as of December 2026; and the CEOs of the 15 largest companies on the 2026 Fortune 500 (by revenue), as of December 2026.",
     "rosterSourceIds": [
         "src-census-2025-states",
         "src-kff-governors",
         "src-cbs-senate-2026"
     ],
     "rankingSourceIds": [
-        "src-forbes-top10-2026-12"
+        "src-forbes-top10-2026-12",
+        "src-fortune500-2026-list"
     ],
     "approvedRecordCounts": {
-        "people": 39,
-        "organizations": 33,
+        "people": 54,
+        "organizations": 43,
         "events": 7,
-        "relationships": 122,
-        "citations": 481
+        "relationships": 139,
+        "citations": 694
     },
     "knownGaps": [
         "Drafts only: every claim needs human review before publication.",

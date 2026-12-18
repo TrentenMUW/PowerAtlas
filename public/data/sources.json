@@ -616,5 +616,199 @@
         "url": "https://en.wikipedia.org/wiki/Republican_Party_(United_States)",
         "accessedAt": "2026-12-18T22:40:00Z",
         "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-fortune500-2026-list",
+        "title": "Fortune 500 companies list 2026 (rank, revenue, CEO)",
+        "publisher": "DemandSage, citing Fortune",
+        "url": "https://www.demandsage.com/?p=15985",
+        "publishedAt": "2026-06",
+        "sourceType": "ranking",
+        "accessedAt": "2026-12-18T23:00:00Z"
+    },
+    {
+        "id": "src-apple-ceo-transition-2026",
+        "title": "Tim Cook to become Apple executive chairman; John Ternus to become Apple CEO",
+        "publisher": "Apple Newsroom",
+        "url": "https://apple.com/newsroom/2026/04/tim-cook-to-become-apple-executive-chairman-john-ternus-to-become-apple-ceo/",
+        "publishedAt": "2026-04-20",
+        "sourceType": "official",
+        "accessedAt": "2026-12-18T23:00:00Z"
+    },
+    {
+        "id": "src-wiki-unitedhealth-group",
+        "title": "UnitedHealth Group — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/UnitedHealth_Group",
+        "sourceType": "encyclopedia",
+        "accessedAt": "2026-12-18T23:00:00Z"
+    },
+    {
+        "id": "src-wiki-apple-inc",
+        "title": "Apple Inc. — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Apple_Inc.",
+        "sourceType": "encyclopedia",
+        "accessedAt": "2026-12-18T23:00:00Z"
+    },
+    {
+        "id": "src-wiki-cvs-health",
+        "title": "CVS Health — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/CVS_Health",
+        "sourceType": "encyclopedia",
+        "accessedAt": "2026-12-18T23:00:00Z"
+    },
+    {
+        "id": "src-wiki-mckesson-corporation",
+        "title": "McKesson Corporation — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/McKesson_Corporation",
+        "sourceType": "encyclopedia",
+        "accessedAt": "2026-12-18T23:00:00Z"
+    },
+    {
+        "id": "src-wiki-exxonmobil",
+        "title": "ExxonMobil — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/ExxonMobil",
+        "sourceType": "encyclopedia",
+        "accessedAt": "2026-12-18T23:00:00Z"
+    },
+    {
+        "id": "src-wiki-cencora",
+        "title": "Cencora — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Cencora",
+        "sourceType": "encyclopedia",
+        "accessedAt": "2026-12-18T23:00:00Z"
+    },
+    {
+        "id": "src-wiki-jpmorgan-chase",
+        "title": "JPMorgan Chase — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/JPMorgan_Chase",
+        "sourceType": "encyclopedia",
+        "accessedAt": "2026-12-18T23:00:00Z"
+    },
+    {
+        "id": "src-wiki-costco",
+        "title": "Costco — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Costco",
+        "sourceType": "encyclopedia",
+        "accessedAt": "2026-12-18T23:00:00Z"
+    },
+    {
+        "id": "src-wiki-cigna",
+        "title": "Cigna — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Cigna",
+        "sourceType": "encyclopedia",
+        "accessedAt": "2026-12-18T23:00:00Z"
+    },
+    {
+        "id": "src-wiki-cardinal-health",
+        "title": "Cardinal Health — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Cardinal_Health",
+        "sourceType": "encyclopedia",
+        "accessedAt": "2026-12-18T23:00:00Z"
+    },
+    {
+        "id": "src-wiki-andy-jassy",
+        "title": "Andy Jassy — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Andy_Jassy",
+        "sourceType": "encyclopedia",
+        "accessedAt": "2026-12-18T23:00:00Z"
+    },
+    {
+        "id": "src-wiki-john-furner",
+        "title": "John Furner — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/John_Furner",
+        "sourceType": "encyclopedia",
+        "accessedAt": "2026-12-18T23:00:00Z"
+    },
+    {
+        "id": "src-wiki-stephen-j-hemsley",
+        "title": "Stephen J. Hemsley — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Stephen_J._Hemsley",
+        "sourceType": "encyclopedia",
+        "accessedAt": "2026-12-18T23:00:00Z"
+    },
+    {
+        "id": "src-wiki-sundar-pichai",
+        "title": "Sundar Pichai — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sundar_Pichai",
+        "sourceType": "encyclopedia",
+        "accessedAt": "2026-12-18T23:00:00Z"
+    },
+    {
+        "id": "src-wiki-david-joyner-(businessman)",
+        "title": "David Joyner (businessman) — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/David_Joyner_(businessman)",
+        "sourceType": "encyclopedia",
+        "accessedAt": "2026-12-18T23:00:00Z"
+    },
+    {
+        "id": "src-wiki-greg-abel",
+        "title": "Greg Abel — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Greg_Abel",
+        "sourceType": "encyclopedia",
+        "accessedAt": "2026-12-18T23:00:00Z"
+    },
+    {
+        "id": "src-wiki-brian-tyler-(businessman)",
+        "title": "Brian Tyler (businessman) — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Brian_Tyler_(businessman)",
+        "sourceType": "encyclopedia",
+        "accessedAt": "2026-12-18T23:00:00Z"
+    },
+    {
+        "id": "src-wiki-darren-woods",
+        "title": "Darren Woods — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Darren_Woods",
+        "sourceType": "encyclopedia",
+        "accessedAt": "2026-12-18T23:00:00Z"
+    },
+    {
+        "id": "src-wiki-satya-nadella",
+        "title": "Satya Nadella — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Satya_Nadella",
+        "sourceType": "encyclopedia",
+        "accessedAt": "2026-12-18T23:00:00Z"
+    },
+    {
+        "id": "src-wiki-jamie-dimon",
+        "title": "Jamie Dimon — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jamie_Dimon",
+        "sourceType": "encyclopedia",
+        "accessedAt": "2026-12-18T23:00:00Z"
+    },
+    {
+        "id": "src-wiki-ron-vachris",
+        "title": "Ron Vachris — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ron_Vachris",
+        "sourceType": "encyclopedia",
+        "accessedAt": "2026-12-18T23:00:00Z"
+    },
+    {
+        "id": "src-wiki-david-cordani",
+        "title": "David Cordani — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/David_Cordani",
+        "sourceType": "encyclopedia",
+        "accessedAt": "2026-12-18T23:00:00Z"
     }
 ]

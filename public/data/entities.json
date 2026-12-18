@@ -23,6 +23,12 @@
         "aliases": []
     },
     {
+        "id": "org-apple",
+        "kind": "organization",
+        "displayName": "Apple",
+        "aliases": []
+    },
+    {
         "id": "org-berkshire",
         "kind": "organization",
         "displayName": "Berkshire Hathaway",
@@ -32,6 +38,36 @@
         "id": "org-blue-origin",
         "kind": "organization",
         "displayName": "Blue Origin",
+        "aliases": []
+    },
+    {
+        "id": "org-cardinal-health",
+        "kind": "organization",
+        "displayName": "Cardinal Health",
+        "aliases": []
+    },
+    {
+        "id": "org-cencora",
+        "kind": "organization",
+        "displayName": "Cencora",
+        "aliases": []
+    },
+    {
+        "id": "org-cigna",
+        "kind": "organization",
+        "displayName": "The Cigna Group",
+        "aliases": []
+    },
+    {
+        "id": "org-costco",
+        "kind": "organization",
+        "displayName": "Costco",
+        "aliases": []
+    },
+    {
+        "id": "org-cvs-health",
+        "kind": "organization",
+        "displayName": "CVS Health",
         "aliases": []
     },
     {
@@ -65,12 +101,30 @@
         ]
     },
     {
+        "id": "org-exxonmobil",
+        "kind": "organization",
+        "displayName": "ExxonMobil",
+        "aliases": []
+    },
+    {
+        "id": "org-jpmorgan",
+        "kind": "organization",
+        "displayName": "JPMorgan Chase",
+        "aliases": []
+    },
+    {
         "id": "org-la-clippers",
         "kind": "organization",
         "displayName": "Los Angeles Clippers",
         "aliases": [
             "Clippers"
         ]
+    },
+    {
+        "id": "org-mckesson",
+        "kind": "organization",
+        "displayName": "McKesson",
+        "aliases": []
     },
     {
         "id": "org-meta",
@@ -206,6 +260,12 @@
         "aliases": []
     },
     {
+        "id": "org-unitedhealth",
+        "kind": "organization",
+        "displayName": "UnitedHealth Group",
+        "aliases": []
+    },
+    {
         "id": "org-us-executive-office",
         "kind": "organization",
         "displayName": "Executive Office of the President",
@@ -270,6 +330,12 @@
         "aliases": []
     },
     {
+        "id": "person-andy-jassy",
+        "kind": "person",
+        "displayName": "Andy Jassy",
+        "aliases": []
+    },
+    {
         "id": "person-ashley-moody",
         "kind": "person",
         "displayName": "Ashley Moody",
@@ -279,6 +345,12 @@
         "id": "person-bernie-moreno",
         "kind": "person",
         "displayName": "Bernie Moreno",
+        "aliases": []
+    },
+    {
+        "id": "person-brian-tyler",
+        "kind": "person",
+        "displayName": "Brian Tyler",
         "aliases": []
     },
     {
@@ -294,9 +366,27 @@
         "aliases": []
     },
     {
+        "id": "person-darren-woods",
+        "kind": "person",
+        "displayName": "Darren Woods",
+        "aliases": []
+    },
+    {
         "id": "person-dave-mccormick",
         "kind": "person",
         "displayName": "Dave McCormick",
+        "aliases": []
+    },
+    {
+        "id": "person-david-cordani",
+        "kind": "person",
+        "displayName": "David Cordani",
+        "aliases": []
+    },
+    {
+        "id": "person-david-joyner",
+        "kind": "person",
+        "displayName": "David Joyner",
         "aliases": []
     },
     {
@@ -336,9 +426,27 @@
         "aliases": []
     },
     {
+        "id": "person-greg-abel",
+        "kind": "person",
+        "displayName": "Greg Abel",
+        "aliases": []
+    },
+    {
         "id": "person-james-talarico",
         "kind": "person",
         "displayName": "James Talarico",
+        "aliases": []
+    },
+    {
+        "id": "person-jamie-dimon",
+        "kind": "person",
+        "displayName": "Jamie Dimon",
+        "aliases": []
+    },
+    {
+        "id": "person-jason-hollar",
+        "kind": "person",
+        "displayName": "Jason Hollar",
         "aliases": []
     },
     {
@@ -365,6 +473,18 @@
         "id": "person-john-fetterman",
         "kind": "person",
         "displayName": "John Fetterman",
+        "aliases": []
+    },
+    {
+        "id": "person-john-furner",
+        "kind": "person",
+        "displayName": "John Furner",
+        "aliases": []
+    },
+    {
+        "id": "person-john-ternus",
+        "kind": "person",
+        "displayName": "John Ternus",
         "aliases": []
     },
     {
@@ -440,9 +560,27 @@
         "aliases": []
     },
     {
+        "id": "person-robert-mauch",
+        "kind": "person",
+        "displayName": "Robert Mauch",
+        "aliases": []
+    },
+    {
         "id": "person-ron-desantis",
         "kind": "person",
         "displayName": "Ron DeSantis",
+        "aliases": []
+    },
+    {
+        "id": "person-ron-vachris",
+        "kind": "person",
+        "displayName": "Ron Vachris",
+        "aliases": []
+    },
+    {
+        "id": "person-satya-nadella",
+        "kind": "person",
+        "displayName": "Satya Nadella",
         "aliases": []
     },
     {
@@ -458,9 +596,21 @@
         "aliases": []
     },
     {
+        "id": "person-stephen-hemsley",
+        "kind": "person",
+        "displayName": "Stephen Hemsley",
+        "aliases": []
+    },
+    {
         "id": "person-steve-ballmer",
         "kind": "person",
         "displayName": "Steve Ballmer",
+        "aliases": []
+    },
+    {
+        "id": "person-sundar-pichai",
+        "kind": "person",
+        "displayName": "Sundar Pichai",
         "aliases": []
     },
     {

@@ -95,6 +95,27 @@
         "endState": "ongoing"
     },
     {
+        "id": "rel-andy-jassy-aws",
+        "typeId": "leads",
+        "sourceEntityId": "person-andy-jassy",
+        "targetEntityId": "org-amazon",
+        "roleTitle": "CEO of Amazon Web Services",
+        "description": "Led Amazon Web Services before becoming Amazon's CEO.",
+        "validFrom": "2016-04",
+        "validTo": "2021-07-05",
+        "endState": "ended"
+    },
+    {
+        "id": "rel-andy-jassy-leads",
+        "typeId": "leads",
+        "sourceEntityId": "person-andy-jassy",
+        "targetEntityId": "org-amazon",
+        "roleTitle": "CEO",
+        "description": "Chief executive of Amazon.",
+        "validFrom": "2021-07-05",
+        "endState": "ongoing"
+    },
+    {
         "id": "rel-ashley-moody-party",
         "typeId": "member_of",
         "sourceEntityId": "person-ashley-moody",
@@ -208,6 +229,16 @@
         "endState": "ongoing"
     },
     {
+        "id": "rel-brian-tyler-leads",
+        "typeId": "leads",
+        "sourceEntityId": "person-brian-tyler",
+        "targetEntityId": "org-mckesson",
+        "roleTitle": "CEO",
+        "description": "Chief executive of McKesson.",
+        "validFrom": "2019-04-01",
+        "endState": "ongoing"
+    },
+    {
         "id": "rel-brin-board-alphabet",
         "typeId": "board_member",
         "sourceEntityId": "person-sergey-brin",
@@ -224,6 +255,15 @@
         "description": "Co-founded Google with Larry Page.",
         "validFrom": "1998",
         "endState": "unknown"
+    },
+    {
+        "id": "rel-buffett-appointed-abel",
+        "typeId": "appointed",
+        "sourceEntityId": "person-warren-buffett",
+        "targetEntityId": "person-greg-abel",
+        "description": "Named Greg Abel as his successor as Berkshire Hathaway CEO.",
+        "validFrom": "2025-05",
+        "endState": "ended"
     },
     {
         "id": "rel-buffett-leads-berkshire-ceo",
@@ -302,6 +342,16 @@
         "endState": "ongoing"
     },
     {
+        "id": "rel-darren-woods-leads",
+        "typeId": "leads",
+        "sourceEntityId": "person-darren-woods",
+        "targetEntityId": "org-exxonmobil",
+        "roleTitle": "CEO",
+        "description": "Chief executive of ExxonMobil.",
+        "validFrom": "2017-01-01",
+        "endState": "ongoing"
+    },
+    {
         "id": "rel-dave-mccormick-party",
         "typeId": "member_of",
         "sourceEntityId": "person-dave-mccormick",
@@ -330,6 +380,26 @@
         "endState": "ongoing"
     },
     {
+        "id": "rel-david-cordani-leads",
+        "typeId": "leads",
+        "sourceEntityId": "person-david-cordani",
+        "targetEntityId": "org-cigna",
+        "roleTitle": "CEO",
+        "description": "Chief executive of The Cigna Group.",
+        "validFrom": "2009-12-31",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-david-joyner-leads",
+        "typeId": "leads",
+        "sourceEntityId": "person-david-joyner",
+        "targetEntityId": "org-cvs-health",
+        "roleTitle": "CEO",
+        "description": "Chief executive of CVS Health.",
+        "validFrom": "2024-10-17",
+        "endState": "ongoing"
+    },
+    {
         "id": "rel-dell-founded-dell",
         "typeId": "founded",
         "sourceEntityId": "person-michael-dell",
@@ -347,6 +417,24 @@
         "description": "Chair and chief executive of Dell Technologies.",
         "validFrom": "1984",
         "endState": "ongoing"
+    },
+    {
+        "id": "rel-desantis-appointed-moody",
+        "typeId": "appointed",
+        "sourceEntityId": "person-ron-desantis",
+        "targetEntityId": "person-ashley-moody",
+        "description": "Appointed Ashley Moody to fill Marco Rubio's Senate seat; she won the 2026 special election.",
+        "validFrom": "2025-01",
+        "endState": "unknown"
+    },
+    {
+        "id": "rel-dewine-appointed-husted",
+        "typeId": "appointed",
+        "sourceEntityId": "person-mike-dewine",
+        "targetEntityId": "person-jon-husted",
+        "description": "Appointed Jon Husted to fill JD Vance's Senate seat; Husted lost the 2026 special election to Sherrod Brown.",
+        "validFrom": "2025-01",
+        "endState": "unknown"
     },
     {
         "id": "rel-dewine-senate",
@@ -465,13 +553,14 @@
         "endState": "ongoing"
     },
     {
-        "id": "rel-husted-appointed-by-dewine",
-        "typeId": "appointed",
-        "sourceEntityId": "person-jon-husted",
-        "targetEntityId": "person-mike-dewine",
-        "description": "Appointed by Governor DeWine to fill JD Vance's seat; lost the 2026 special election to Sherrod Brown.",
-        "validFrom": "2025-01",
-        "endState": "unknown"
+        "id": "rel-greg-abel-leads",
+        "typeId": "leads",
+        "sourceEntityId": "person-greg-abel",
+        "targetEntityId": "org-berkshire",
+        "roleTitle": "CEO",
+        "description": "Chief executive of Berkshire Hathaway.",
+        "validFrom": "2026-01-01",
+        "endState": "ongoing"
     },
     {
         "id": "rel-james-talarico-party",
@@ -499,6 +588,26 @@
         "roleTitle": "U.S. Senator from Texas",
         "description": "Elected to the U.S. Senate from Texas in November 2026; term begins 2027-01-03.",
         "validFrom": "2027-01-03",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-jamie-dimon-leads",
+        "typeId": "leads",
+        "sourceEntityId": "person-jamie-dimon",
+        "targetEntityId": "org-jpmorgan",
+        "roleTitle": "CEO",
+        "description": "Chief executive of JPMorgan Chase.",
+        "validFrom": "2006-01-01",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-jason-hollar-leads",
+        "typeId": "leads",
+        "sourceEntityId": "person-jason-hollar",
+        "targetEntityId": "org-cardinal-health",
+        "roleTitle": "CEO",
+        "description": "Chief executive of Cardinal Health.",
+        "validFrom": "2022-09-01",
         "endState": "ongoing"
     },
     {
@@ -575,6 +684,26 @@
         "roleTitle": "U.S. Senator from Pennsylvania",
         "description": "U.S. senator from Pennsylvania.",
         "validFrom": "2023-01-03",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-john-furner-leads",
+        "typeId": "leads",
+        "sourceEntityId": "person-john-furner",
+        "targetEntityId": "org-walmart",
+        "roleTitle": "CEO",
+        "description": "Chief executive of Walmart.",
+        "validFrom": "2026-02-01",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-john-ternus-leads",
+        "typeId": "leads",
+        "sourceEntityId": "person-john-ternus",
+        "targetEntityId": "org-apple",
+        "roleTitle": "CEO",
+        "description": "Chief executive of Apple.",
+        "validFrom": "2026-09-01",
         "endState": "ongoing"
     },
     {
@@ -729,15 +858,6 @@
         "endState": "ongoing"
     },
     {
-        "id": "rel-moody-appointed-by-desantis",
-        "typeId": "appointed",
-        "sourceEntityId": "person-ashley-moody",
-        "targetEntityId": "person-ron-desantis",
-        "description": "Appointed by Governor DeSantis to fill Marco Rubio's seat; won the 2026 special election.",
-        "validFrom": "2025-01",
-        "endState": "unknown"
-    },
-    {
         "id": "rel-musk-advises-trump",
         "typeId": "advises",
         "sourceEntityId": "person-elon-musk",
@@ -826,6 +946,15 @@
         "endState": "ended"
     },
     {
+        "id": "rel-newsom-appointed-padilla",
+        "typeId": "appointed",
+        "sourceEntityId": "person-gavin-newsom",
+        "targetEntityId": "person-alex-padilla",
+        "description": "Appointed Alex Padilla to the Senate to fill Kamala Harris's seat.",
+        "validFrom": "2021-01",
+        "endState": "unknown"
+    },
+    {
         "id": "rel-oracle-stargate",
         "typeId": "owns",
         "sourceEntityId": "org-oracle",
@@ -833,15 +962,6 @@
         "description": "Equity partner in the Stargate AI infrastructure venture.",
         "validFrom": "2025-01",
         "endState": "ongoing"
-    },
-    {
-        "id": "rel-padilla-appointed-by-newsom",
-        "typeId": "appointed",
-        "sourceEntityId": "person-alex-padilla",
-        "targetEntityId": "person-gavin-newsom",
-        "description": "Appointed to the Senate by Governor Newsom to fill Kamala Harris's seat.",
-        "validFrom": "2021-01",
-        "endState": "unknown"
     },
     {
         "id": "rel-page-board-alphabet",
@@ -901,6 +1021,16 @@
         "endState": "ongoing"
     },
     {
+        "id": "rel-robert-mauch-leads",
+        "typeId": "leads",
+        "sourceEntityId": "person-robert-mauch",
+        "targetEntityId": "org-cencora",
+        "roleTitle": "CEO",
+        "description": "Chief executive of Cencora.",
+        "validFrom": "2024-10-01",
+        "endState": "ongoing"
+    },
+    {
         "id": "rel-ron-desantis-governor",
         "typeId": "holds_office",
         "sourceEntityId": "person-ron-desantis",
@@ -917,6 +1047,26 @@
         "sourceEntityId": "person-ron-desantis",
         "targetEntityId": "org-republican-party",
         "description": "Republican Party member.",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-ron-vachris-leads",
+        "typeId": "leads",
+        "sourceEntityId": "person-ron-vachris",
+        "targetEntityId": "org-costco",
+        "roleTitle": "CEO",
+        "description": "Chief executive of Costco.",
+        "validFrom": "2024-01-01",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-satya-nadella-leads",
+        "typeId": "leads",
+        "sourceEntityId": "person-satya-nadella",
+        "targetEntityId": "org-microsoft",
+        "roleTitle": "CEO",
+        "description": "Chief executive of Microsoft.",
+        "validFrom": "2014-02-04",
         "endState": "ongoing"
     },
     {
@@ -968,6 +1118,16 @@
         "endState": "ongoing"
     },
     {
+        "id": "rel-stephen-hemsley-leads",
+        "typeId": "leads",
+        "sourceEntityId": "person-stephen-hemsley",
+        "targetEntityId": "org-unitedhealth",
+        "roleTitle": "CEO",
+        "description": "Chief executive of UnitedHealth Group.",
+        "validFrom": "2025-05-13",
+        "endState": "ongoing"
+    },
+    {
         "id": "rel-stratton-lt-governor",
         "typeId": "holds_office",
         "sourceEntityId": "person-juliana-stratton",
@@ -987,6 +1147,16 @@
         "validFrom": "2018",
         "validTo": "2023-01",
         "endState": "ended"
+    },
+    {
+        "id": "rel-sundar-pichai-leads",
+        "typeId": "leads",
+        "sourceEntityId": "person-sundar-pichai",
+        "targetEntityId": "org-alphabet",
+        "roleTitle": "CEO",
+        "description": "Chief executive of Alphabet.",
+        "validFrom": "2019-12-03",
+        "endState": "ongoing"
     },
     {
         "id": "rel-tammy-duckworth-party",

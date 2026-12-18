@@ -24,6 +24,15 @@
         "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
     },
     {
+        "id": "evidence:rev:fact:fact-alphabet-fortune500-2026:1:1",
+        "revisionId": "rev:fact:fact-alphabet-fortune500-2026:1",
+        "fieldPath": "/",
+        "sourceId": "src-fortune500-2026-list",
+        "supportType": "supports",
+        "locator": "Rank 5",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
         "id": "evidence:rev:entity:org-amazon:1:1",
         "revisionId": "rev:entity:org-amazon:1",
         "fieldPath": "/",
@@ -46,6 +55,15 @@
         "sourceId": "src-wiki-amazon-(company)",
         "supportType": "supports",
         "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:fact:fact-amazon-fortune500-2026:1:1",
+        "revisionId": "rev:fact:fact-amazon-fortune500-2026:1",
+        "fieldPath": "/",
+        "sourceId": "src-fortune500-2026-list",
+        "supportType": "supports",
+        "locator": "Rank 1",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
     },
     {
         "id": "evidence:rev:relationship:rel-amazon-donated-inaugural:1:1",
@@ -88,6 +106,71 @@
         "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
     },
     {
+        "id": "evidence:rev:entity:org-apple:1:1",
+        "revisionId": "rev:entity:org-apple:1",
+        "fieldPath": "/",
+        "sourceId": "src-fortune500-2026-list",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:entity:org-apple:1:2",
+        "revisionId": "rev:entity:org-apple:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-apple-inc",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:organization:org-apple:1:1",
+        "revisionId": "rev:organization:org-apple:1",
+        "fieldPath": "/",
+        "sourceId": "src-fortune500-2026-list",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:organization:org-apple:1:2",
+        "revisionId": "rev:organization:org-apple:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-apple-inc",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:entityCategory:org-apple:category:organization:1:1",
+        "revisionId": "rev:entityCategory:org-apple:category:organization:1",
+        "fieldPath": "/",
+        "sourceId": "src-fortune500-2026-list",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:entityCategory:org-apple:category:organization:1:2",
+        "revisionId": "rev:entityCategory:org-apple:category:organization:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-apple-inc",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:fact:fact-apple-fortune500-2026:1:1",
+        "revisionId": "rev:fact:fact-apple-fortune500-2026:1",
+        "fieldPath": "/",
+        "sourceId": "src-fortune500-2026-list",
+        "supportType": "supports",
+        "locator": "Rank 4",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:fact:fact-apple-executive-chairman:1:1",
+        "revisionId": "rev:fact:fact-apple-executive-chairman:1",
+        "fieldPath": "/",
+        "sourceId": "src-apple-ceo-transition-2026",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
         "id": "evidence:rev:entity:org-berkshire:1:1",
         "revisionId": "rev:entity:org-berkshire:1",
         "fieldPath": "/",
@@ -112,6 +195,15 @@
         "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
     },
     {
+        "id": "evidence:rev:fact:fact-berkshire-fortune500-2026:1:1",
+        "revisionId": "rev:fact:fact-berkshire-fortune500-2026:1",
+        "fieldPath": "/",
+        "sourceId": "src-fortune500-2026-list",
+        "supportType": "supports",
+        "locator": "Rank 7",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
         "id": "evidence:rev:entity:org-blue-origin:1:1",
         "revisionId": "rev:entity:org-blue-origin:1",
         "fieldPath": "/",
@@ -134,6 +226,291 @@
         "sourceId": "src-wiki-blue-origin",
         "supportType": "supports",
         "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:entity:org-cardinal-health:1:1",
+        "revisionId": "rev:entity:org-cardinal-health:1",
+        "fieldPath": "/",
+        "sourceId": "src-fortune500-2026-list",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:entity:org-cardinal-health:1:2",
+        "revisionId": "rev:entity:org-cardinal-health:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-cardinal-health",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:organization:org-cardinal-health:1:1",
+        "revisionId": "rev:organization:org-cardinal-health:1",
+        "fieldPath": "/",
+        "sourceId": "src-fortune500-2026-list",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:organization:org-cardinal-health:1:2",
+        "revisionId": "rev:organization:org-cardinal-health:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-cardinal-health",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:entityCategory:org-cardinal-health:category:organization:1:1",
+        "revisionId": "rev:entityCategory:org-cardinal-health:category:organization:1",
+        "fieldPath": "/",
+        "sourceId": "src-fortune500-2026-list",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:entityCategory:org-cardinal-health:category:organization:1:2",
+        "revisionId": "rev:entityCategory:org-cardinal-health:category:organization:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-cardinal-health",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:fact:fact-cardinal-health-fortune500-2026:1:1",
+        "revisionId": "rev:fact:fact-cardinal-health-fortune500-2026:1",
+        "fieldPath": "/",
+        "sourceId": "src-fortune500-2026-list",
+        "supportType": "supports",
+        "locator": "Rank 15",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:entity:org-cencora:1:1",
+        "revisionId": "rev:entity:org-cencora:1",
+        "fieldPath": "/",
+        "sourceId": "src-fortune500-2026-list",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:entity:org-cencora:1:2",
+        "revisionId": "rev:entity:org-cencora:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-cencora",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:organization:org-cencora:1:1",
+        "revisionId": "rev:organization:org-cencora:1",
+        "fieldPath": "/",
+        "sourceId": "src-fortune500-2026-list",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:organization:org-cencora:1:2",
+        "revisionId": "rev:organization:org-cencora:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-cencora",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:entityCategory:org-cencora:category:organization:1:1",
+        "revisionId": "rev:entityCategory:org-cencora:category:organization:1",
+        "fieldPath": "/",
+        "sourceId": "src-fortune500-2026-list",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:entityCategory:org-cencora:category:organization:1:2",
+        "revisionId": "rev:entityCategory:org-cencora:category:organization:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-cencora",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:fact:fact-cencora-fortune500-2026:1:1",
+        "revisionId": "rev:fact:fact-cencora-fortune500-2026:1",
+        "fieldPath": "/",
+        "sourceId": "src-fortune500-2026-list",
+        "supportType": "supports",
+        "locator": "Rank 10",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:entity:org-cigna:1:1",
+        "revisionId": "rev:entity:org-cigna:1",
+        "fieldPath": "/",
+        "sourceId": "src-fortune500-2026-list",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:entity:org-cigna:1:2",
+        "revisionId": "rev:entity:org-cigna:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-cigna",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:organization:org-cigna:1:1",
+        "revisionId": "rev:organization:org-cigna:1",
+        "fieldPath": "/",
+        "sourceId": "src-fortune500-2026-list",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:organization:org-cigna:1:2",
+        "revisionId": "rev:organization:org-cigna:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-cigna",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:entityCategory:org-cigna:category:organization:1:1",
+        "revisionId": "rev:entityCategory:org-cigna:category:organization:1",
+        "fieldPath": "/",
+        "sourceId": "src-fortune500-2026-list",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:entityCategory:org-cigna:category:organization:1:2",
+        "revisionId": "rev:entityCategory:org-cigna:category:organization:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-cigna",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:fact:fact-cigna-fortune500-2026:1:1",
+        "revisionId": "rev:fact:fact-cigna-fortune500-2026:1",
+        "fieldPath": "/",
+        "sourceId": "src-fortune500-2026-list",
+        "supportType": "supports",
+        "locator": "Rank 14",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:entity:org-costco:1:1",
+        "revisionId": "rev:entity:org-costco:1",
+        "fieldPath": "/",
+        "sourceId": "src-fortune500-2026-list",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:entity:org-costco:1:2",
+        "revisionId": "rev:entity:org-costco:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-costco",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:organization:org-costco:1:1",
+        "revisionId": "rev:organization:org-costco:1",
+        "fieldPath": "/",
+        "sourceId": "src-fortune500-2026-list",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:organization:org-costco:1:2",
+        "revisionId": "rev:organization:org-costco:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-costco",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:entityCategory:org-costco:category:organization:1:1",
+        "revisionId": "rev:entityCategory:org-costco:category:organization:1",
+        "fieldPath": "/",
+        "sourceId": "src-fortune500-2026-list",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:entityCategory:org-costco:category:organization:1:2",
+        "revisionId": "rev:entityCategory:org-costco:category:organization:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-costco",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:fact:fact-costco-fortune500-2026:1:1",
+        "revisionId": "rev:fact:fact-costco-fortune500-2026:1",
+        "fieldPath": "/",
+        "sourceId": "src-fortune500-2026-list",
+        "supportType": "supports",
+        "locator": "Rank 13",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:entity:org-cvs-health:1:1",
+        "revisionId": "rev:entity:org-cvs-health:1",
+        "fieldPath": "/",
+        "sourceId": "src-fortune500-2026-list",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:entity:org-cvs-health:1:2",
+        "revisionId": "rev:entity:org-cvs-health:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-cvs-health",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:organization:org-cvs-health:1:1",
+        "revisionId": "rev:organization:org-cvs-health:1",
+        "fieldPath": "/",
+        "sourceId": "src-fortune500-2026-list",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:organization:org-cvs-health:1:2",
+        "revisionId": "rev:organization:org-cvs-health:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-cvs-health",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:entityCategory:org-cvs-health:category:organization:1:1",
+        "revisionId": "rev:entityCategory:org-cvs-health:category:organization:1",
+        "fieldPath": "/",
+        "sourceId": "src-fortune500-2026-list",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:entityCategory:org-cvs-health:category:organization:1:2",
+        "revisionId": "rev:entityCategory:org-cvs-health:category:organization:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-cvs-health",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:fact:fact-cvs-health-fortune500-2026:1:1",
+        "revisionId": "rev:fact:fact-cvs-health-fortune500-2026:1",
+        "fieldPath": "/",
+        "sourceId": "src-fortune500-2026-list",
+        "supportType": "supports",
+        "locator": "Rank 6",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
     },
     {
         "id": "evidence:rev:entity:org-dell:1:1",
@@ -232,6 +609,120 @@
         "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
     },
     {
+        "id": "evidence:rev:entity:org-exxonmobil:1:1",
+        "revisionId": "rev:entity:org-exxonmobil:1",
+        "fieldPath": "/",
+        "sourceId": "src-fortune500-2026-list",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:entity:org-exxonmobil:1:2",
+        "revisionId": "rev:entity:org-exxonmobil:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-exxonmobil",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:organization:org-exxonmobil:1:1",
+        "revisionId": "rev:organization:org-exxonmobil:1",
+        "fieldPath": "/",
+        "sourceId": "src-fortune500-2026-list",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:organization:org-exxonmobil:1:2",
+        "revisionId": "rev:organization:org-exxonmobil:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-exxonmobil",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:entityCategory:org-exxonmobil:category:organization:1:1",
+        "revisionId": "rev:entityCategory:org-exxonmobil:category:organization:1",
+        "fieldPath": "/",
+        "sourceId": "src-fortune500-2026-list",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:entityCategory:org-exxonmobil:category:organization:1:2",
+        "revisionId": "rev:entityCategory:org-exxonmobil:category:organization:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-exxonmobil",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:fact:fact-exxonmobil-fortune500-2026:1:1",
+        "revisionId": "rev:fact:fact-exxonmobil-fortune500-2026:1",
+        "fieldPath": "/",
+        "sourceId": "src-fortune500-2026-list",
+        "supportType": "supports",
+        "locator": "Rank 9",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:entity:org-jpmorgan:1:1",
+        "revisionId": "rev:entity:org-jpmorgan:1",
+        "fieldPath": "/",
+        "sourceId": "src-fortune500-2026-list",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:entity:org-jpmorgan:1:2",
+        "revisionId": "rev:entity:org-jpmorgan:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-jpmorgan-chase",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:organization:org-jpmorgan:1:1",
+        "revisionId": "rev:organization:org-jpmorgan:1",
+        "fieldPath": "/",
+        "sourceId": "src-fortune500-2026-list",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:organization:org-jpmorgan:1:2",
+        "revisionId": "rev:organization:org-jpmorgan:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-jpmorgan-chase",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:entityCategory:org-jpmorgan:category:organization:1:1",
+        "revisionId": "rev:entityCategory:org-jpmorgan:category:organization:1",
+        "fieldPath": "/",
+        "sourceId": "src-fortune500-2026-list",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:entityCategory:org-jpmorgan:category:organization:1:2",
+        "revisionId": "rev:entityCategory:org-jpmorgan:category:organization:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-jpmorgan-chase",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:fact:fact-jpmorgan-fortune500-2026:1:1",
+        "revisionId": "rev:fact:fact-jpmorgan-fortune500-2026:1",
+        "fieldPath": "/",
+        "sourceId": "src-fortune500-2026-list",
+        "supportType": "supports",
+        "locator": "Rank 12",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
         "id": "evidence:rev:entity:org-la-clippers:1:1",
         "revisionId": "rev:entity:org-la-clippers:1",
         "fieldPath": "/",
@@ -254,6 +745,63 @@
         "sourceId": "src-wiki-los-angeles-clippers",
         "supportType": "supports",
         "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:entity:org-mckesson:1:1",
+        "revisionId": "rev:entity:org-mckesson:1",
+        "fieldPath": "/",
+        "sourceId": "src-fortune500-2026-list",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:entity:org-mckesson:1:2",
+        "revisionId": "rev:entity:org-mckesson:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-mckesson-corporation",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:organization:org-mckesson:1:1",
+        "revisionId": "rev:organization:org-mckesson:1",
+        "fieldPath": "/",
+        "sourceId": "src-fortune500-2026-list",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:organization:org-mckesson:1:2",
+        "revisionId": "rev:organization:org-mckesson:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-mckesson-corporation",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:entityCategory:org-mckesson:category:organization:1:1",
+        "revisionId": "rev:entityCategory:org-mckesson:category:organization:1",
+        "fieldPath": "/",
+        "sourceId": "src-fortune500-2026-list",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:entityCategory:org-mckesson:category:organization:1:2",
+        "revisionId": "rev:entityCategory:org-mckesson:category:organization:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-mckesson-corporation",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:fact:fact-mckesson-fortune500-2026:1:1",
+        "revisionId": "rev:fact:fact-mckesson-fortune500-2026:1",
+        "fieldPath": "/",
+        "sourceId": "src-fortune500-2026-list",
+        "supportType": "supports",
+        "locator": "Rank 8",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
     },
     {
         "id": "evidence:rev:entity:org-meta:1:1",
@@ -318,6 +866,15 @@
         "sourceId": "src-wiki-microsoft",
         "supportType": "supports",
         "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:fact:fact-microsoft-fortune500-2026:1:1",
+        "revisionId": "rev:fact:fact-microsoft-fortune500-2026:1",
+        "fieldPath": "/",
+        "sourceId": "src-fortune500-2026-list",
+        "supportType": "supports",
+        "locator": "Rank 11",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
     },
     {
         "id": "evidence:rev:entity:org-oracle:1:1",
@@ -776,6 +1333,63 @@
         "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
     },
     {
+        "id": "evidence:rev:entity:org-unitedhealth:1:1",
+        "revisionId": "rev:entity:org-unitedhealth:1",
+        "fieldPath": "/",
+        "sourceId": "src-fortune500-2026-list",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:entity:org-unitedhealth:1:2",
+        "revisionId": "rev:entity:org-unitedhealth:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-unitedhealth-group",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:organization:org-unitedhealth:1:1",
+        "revisionId": "rev:organization:org-unitedhealth:1",
+        "fieldPath": "/",
+        "sourceId": "src-fortune500-2026-list",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:organization:org-unitedhealth:1:2",
+        "revisionId": "rev:organization:org-unitedhealth:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-unitedhealth-group",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:entityCategory:org-unitedhealth:category:organization:1:1",
+        "revisionId": "rev:entityCategory:org-unitedhealth:category:organization:1",
+        "fieldPath": "/",
+        "sourceId": "src-fortune500-2026-list",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:entityCategory:org-unitedhealth:category:organization:1:2",
+        "revisionId": "rev:entityCategory:org-unitedhealth:category:organization:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-unitedhealth-group",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:fact:fact-unitedhealth-fortune500-2026:1:1",
+        "revisionId": "rev:fact:fact-unitedhealth-fortune500-2026:1",
+        "fieldPath": "/",
+        "sourceId": "src-fortune500-2026-list",
+        "supportType": "supports",
+        "locator": "Rank 3",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
         "id": "evidence:rev:entity:org-us-executive-office:1:1",
         "revisionId": "rev:entity:org-us-executive-office:1",
         "fieldPath": "/",
@@ -846,6 +1460,15 @@
         "sourceId": "src-wiki-walmart",
         "supportType": "supports",
         "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:fact:fact-walmart-fortune500-2026:1:1",
+        "revisionId": "rev:fact:fact-walmart-fortune500-2026:1",
+        "fieldPath": "/",
+        "sourceId": "src-fortune500-2026-list",
+        "supportType": "supports",
+        "locator": "Rank 2",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
     },
     {
         "id": "evidence:rev:entity:org-washington-post:1:1",
@@ -1056,14 +1679,6 @@
         "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
     },
     {
-        "id": "evidence:rev:relationship:rel-padilla-appointed-by-newsom:1:1",
-        "revisionId": "rev:relationship:rel-padilla-appointed-by-newsom:1",
-        "fieldPath": "/",
-        "sourceId": "src-wiki-alex-padilla",
-        "supportType": "supports",
-        "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
-    },
-    {
         "id": "evidence:rev:entity:person-amy-acton:1:1",
         "revisionId": "rev:entity:person-amy-acton:1",
         "fieldPath": "/",
@@ -1116,6 +1731,86 @@
         "revisionId": "rev:relationship:rel-acton-health-director:1",
         "fieldPath": "/",
         "sourceId": "src-wiki-amy-acton",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:entity:person-andy-jassy:1:1",
+        "revisionId": "rev:entity:person-andy-jassy:1",
+        "fieldPath": "/",
+        "sourceId": "src-fortune500-2026-list",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:entity:person-andy-jassy:1:2",
+        "revisionId": "rev:entity:person-andy-jassy:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-andy-jassy",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:person:person-andy-jassy:1:1",
+        "revisionId": "rev:person:person-andy-jassy:1",
+        "fieldPath": "/",
+        "sourceId": "src-fortune500-2026-list",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:person:person-andy-jassy:1:2",
+        "revisionId": "rev:person:person-andy-jassy:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-andy-jassy",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:entityCategory:person-andy-jassy:category:ceo:1:1",
+        "revisionId": "rev:entityCategory:person-andy-jassy:category:ceo:1",
+        "fieldPath": "/",
+        "sourceId": "src-fortune500-2026-list",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:entityCategory:person-andy-jassy:category:ceo:1:2",
+        "revisionId": "rev:entityCategory:person-andy-jassy:category:ceo:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-andy-jassy",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:entityCategory:person-andy-jassy:category:financial:1:1",
+        "revisionId": "rev:entityCategory:person-andy-jassy:category:financial:1",
+        "fieldPath": "/",
+        "sourceId": "src-fortune500-2026-list",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:relationship:rel-andy-jassy-leads:1:1",
+        "revisionId": "rev:relationship:rel-andy-jassy-leads:1",
+        "fieldPath": "/",
+        "sourceId": "src-fortune500-2026-list",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:relationship:rel-andy-jassy-leads:1:2",
+        "revisionId": "rev:relationship:rel-andy-jassy-leads:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-andy-jassy",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:relationship:rel-andy-jassy-aws:1:1",
+        "revisionId": "rev:relationship:rel-andy-jassy-aws:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-andy-jassy",
         "supportType": "supports",
         "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
     },
@@ -1176,22 +1871,6 @@
         "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
     },
     {
-        "id": "evidence:rev:relationship:rel-moody-appointed-by-desantis:1:1",
-        "revisionId": "rev:relationship:rel-moody-appointed-by-desantis:1",
-        "fieldPath": "/",
-        "sourceId": "src-wiki-ashley-moody",
-        "supportType": "supports",
-        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
-    },
-    {
-        "id": "evidence:rev:relationship:rel-moody-appointed-by-desantis:1:2",
-        "revisionId": "rev:relationship:rel-moody-appointed-by-desantis:1",
-        "fieldPath": "/",
-        "sourceId": "src-wion-senate-2026",
-        "supportType": "supports",
-        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
-    },
-    {
         "id": "evidence:rev:entity:person-bernie-moreno:1:1",
         "revisionId": "rev:entity:person-bernie-moreno:1",
         "fieldPath": "/",
@@ -1244,6 +1923,78 @@
         "revisionId": "rev:relationship:rel-bernie-moreno-party:1",
         "fieldPath": "/",
         "sourceId": "src-wiki-bernie-moreno",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:entity:person-brian-tyler:1:1",
+        "revisionId": "rev:entity:person-brian-tyler:1",
+        "fieldPath": "/",
+        "sourceId": "src-fortune500-2026-list",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:entity:person-brian-tyler:1:2",
+        "revisionId": "rev:entity:person-brian-tyler:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-brian-tyler-(businessman)",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:person:person-brian-tyler:1:1",
+        "revisionId": "rev:person:person-brian-tyler:1",
+        "fieldPath": "/",
+        "sourceId": "src-fortune500-2026-list",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:person:person-brian-tyler:1:2",
+        "revisionId": "rev:person:person-brian-tyler:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-brian-tyler-(businessman)",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:entityCategory:person-brian-tyler:category:ceo:1:1",
+        "revisionId": "rev:entityCategory:person-brian-tyler:category:ceo:1",
+        "fieldPath": "/",
+        "sourceId": "src-fortune500-2026-list",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:entityCategory:person-brian-tyler:category:ceo:1:2",
+        "revisionId": "rev:entityCategory:person-brian-tyler:category:ceo:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-brian-tyler-(businessman)",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:entityCategory:person-brian-tyler:category:financial:1:1",
+        "revisionId": "rev:entityCategory:person-brian-tyler:category:financial:1",
+        "fieldPath": "/",
+        "sourceId": "src-fortune500-2026-list",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:relationship:rel-brian-tyler-leads:1:1",
+        "revisionId": "rev:relationship:rel-brian-tyler-leads:1",
+        "fieldPath": "/",
+        "sourceId": "src-fortune500-2026-list",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:relationship:rel-brian-tyler-leads:1:2",
+        "revisionId": "rev:relationship:rel-brian-tyler-leads:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-brian-tyler-(businessman)",
         "supportType": "supports",
         "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
     },
@@ -1368,6 +2119,78 @@
         "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
     },
     {
+        "id": "evidence:rev:entity:person-darren-woods:1:1",
+        "revisionId": "rev:entity:person-darren-woods:1",
+        "fieldPath": "/",
+        "sourceId": "src-fortune500-2026-list",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:entity:person-darren-woods:1:2",
+        "revisionId": "rev:entity:person-darren-woods:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-darren-woods",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:person:person-darren-woods:1:1",
+        "revisionId": "rev:person:person-darren-woods:1",
+        "fieldPath": "/",
+        "sourceId": "src-fortune500-2026-list",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:person:person-darren-woods:1:2",
+        "revisionId": "rev:person:person-darren-woods:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-darren-woods",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:entityCategory:person-darren-woods:category:ceo:1:1",
+        "revisionId": "rev:entityCategory:person-darren-woods:category:ceo:1",
+        "fieldPath": "/",
+        "sourceId": "src-fortune500-2026-list",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:entityCategory:person-darren-woods:category:ceo:1:2",
+        "revisionId": "rev:entityCategory:person-darren-woods:category:ceo:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-darren-woods",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:entityCategory:person-darren-woods:category:financial:1:1",
+        "revisionId": "rev:entityCategory:person-darren-woods:category:financial:1",
+        "fieldPath": "/",
+        "sourceId": "src-fortune500-2026-list",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:relationship:rel-darren-woods-leads:1:1",
+        "revisionId": "rev:relationship:rel-darren-woods-leads:1",
+        "fieldPath": "/",
+        "sourceId": "src-fortune500-2026-list",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:relationship:rel-darren-woods-leads:1:2",
+        "revisionId": "rev:relationship:rel-darren-woods-leads:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-darren-woods",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
+    },
+    {
         "id": "evidence:rev:entity:person-dave-mccormick:1:1",
         "revisionId": "rev:entity:person-dave-mccormick:1",
         "fieldPath": "/",
@@ -1420,6 +2243,150 @@
         "revisionId": "rev:relationship:rel-dave-mccormick-party:1",
         "fieldPath": "/",
         "sourceId": "src-wiki-dave-mccormick",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:entity:person-david-cordani:1:1",
+        "revisionId": "rev:entity:person-david-cordani:1",
+        "fieldPath": "/",
+        "sourceId": "src-fortune500-2026-list",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:entity:person-david-cordani:1:2",
+        "revisionId": "rev:entity:person-david-cordani:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-david-cordani",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:person:person-david-cordani:1:1",
+        "revisionId": "rev:person:person-david-cordani:1",
+        "fieldPath": "/",
+        "sourceId": "src-fortune500-2026-list",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:person:person-david-cordani:1:2",
+        "revisionId": "rev:person:person-david-cordani:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-david-cordani",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:entityCategory:person-david-cordani:category:ceo:1:1",
+        "revisionId": "rev:entityCategory:person-david-cordani:category:ceo:1",
+        "fieldPath": "/",
+        "sourceId": "src-fortune500-2026-list",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:entityCategory:person-david-cordani:category:ceo:1:2",
+        "revisionId": "rev:entityCategory:person-david-cordani:category:ceo:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-david-cordani",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:entityCategory:person-david-cordani:category:financial:1:1",
+        "revisionId": "rev:entityCategory:person-david-cordani:category:financial:1",
+        "fieldPath": "/",
+        "sourceId": "src-fortune500-2026-list",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:relationship:rel-david-cordani-leads:1:1",
+        "revisionId": "rev:relationship:rel-david-cordani-leads:1",
+        "fieldPath": "/",
+        "sourceId": "src-fortune500-2026-list",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:relationship:rel-david-cordani-leads:1:2",
+        "revisionId": "rev:relationship:rel-david-cordani-leads:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-david-cordani",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:entity:person-david-joyner:1:1",
+        "revisionId": "rev:entity:person-david-joyner:1",
+        "fieldPath": "/",
+        "sourceId": "src-fortune500-2026-list",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:entity:person-david-joyner:1:2",
+        "revisionId": "rev:entity:person-david-joyner:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-david-joyner-(businessman)",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:person:person-david-joyner:1:1",
+        "revisionId": "rev:person:person-david-joyner:1",
+        "fieldPath": "/",
+        "sourceId": "src-fortune500-2026-list",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:person:person-david-joyner:1:2",
+        "revisionId": "rev:person:person-david-joyner:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-david-joyner-(businessman)",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:entityCategory:person-david-joyner:category:ceo:1:1",
+        "revisionId": "rev:entityCategory:person-david-joyner:category:ceo:1",
+        "fieldPath": "/",
+        "sourceId": "src-fortune500-2026-list",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:entityCategory:person-david-joyner:category:ceo:1:2",
+        "revisionId": "rev:entityCategory:person-david-joyner:category:ceo:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-david-joyner-(businessman)",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:entityCategory:person-david-joyner:category:financial:1:1",
+        "revisionId": "rev:entityCategory:person-david-joyner:category:financial:1",
+        "fieldPath": "/",
+        "sourceId": "src-fortune500-2026-list",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:relationship:rel-david-joyner-leads:1:1",
+        "revisionId": "rev:relationship:rel-david-joyner-leads:1",
+        "fieldPath": "/",
+        "sourceId": "src-fortune500-2026-list",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:relationship:rel-david-joyner-leads:1:2",
+        "revisionId": "rev:relationship:rel-david-joyner-leads:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-david-joyner-(businessman)",
         "supportType": "supports",
         "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
     },
@@ -1882,6 +2849,14 @@
         "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
     },
     {
+        "id": "evidence:rev:relationship:rel-newsom-appointed-padilla:1:1",
+        "revisionId": "rev:relationship:rel-newsom-appointed-padilla:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-alex-padilla",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
+    },
+    {
         "id": "evidence:rev:entity:person-gina-hinojosa:1:1",
         "revisionId": "rev:entity:person-gina-hinojosa:1",
         "fieldPath": "/",
@@ -1994,6 +2969,78 @@
         "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
     },
     {
+        "id": "evidence:rev:entity:person-greg-abel:1:1",
+        "revisionId": "rev:entity:person-greg-abel:1",
+        "fieldPath": "/",
+        "sourceId": "src-fortune500-2026-list",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:entity:person-greg-abel:1:2",
+        "revisionId": "rev:entity:person-greg-abel:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-greg-abel",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:person:person-greg-abel:1:1",
+        "revisionId": "rev:person:person-greg-abel:1",
+        "fieldPath": "/",
+        "sourceId": "src-fortune500-2026-list",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:person:person-greg-abel:1:2",
+        "revisionId": "rev:person:person-greg-abel:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-greg-abel",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:entityCategory:person-greg-abel:category:ceo:1:1",
+        "revisionId": "rev:entityCategory:person-greg-abel:category:ceo:1",
+        "fieldPath": "/",
+        "sourceId": "src-fortune500-2026-list",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:entityCategory:person-greg-abel:category:ceo:1:2",
+        "revisionId": "rev:entityCategory:person-greg-abel:category:ceo:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-greg-abel",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:entityCategory:person-greg-abel:category:financial:1:1",
+        "revisionId": "rev:entityCategory:person-greg-abel:category:financial:1",
+        "fieldPath": "/",
+        "sourceId": "src-fortune500-2026-list",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:relationship:rel-greg-abel-leads:1:1",
+        "revisionId": "rev:relationship:rel-greg-abel-leads:1",
+        "fieldPath": "/",
+        "sourceId": "src-fortune500-2026-list",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:relationship:rel-greg-abel-leads:1:2",
+        "revisionId": "rev:relationship:rel-greg-abel-leads:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-greg-abel",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
+    },
+    {
         "id": "evidence:rev:entity:person-james-talarico:1:1",
         "revisionId": "rev:entity:person-james-talarico:1",
         "fieldPath": "/",
@@ -2046,6 +3093,150 @@
         "revisionId": "rev:relationship:rel-james-talarico-party:1",
         "fieldPath": "/",
         "sourceId": "src-wiki-james-talarico",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:entity:person-jamie-dimon:1:1",
+        "revisionId": "rev:entity:person-jamie-dimon:1",
+        "fieldPath": "/",
+        "sourceId": "src-fortune500-2026-list",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:entity:person-jamie-dimon:1:2",
+        "revisionId": "rev:entity:person-jamie-dimon:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-jamie-dimon",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:person:person-jamie-dimon:1:1",
+        "revisionId": "rev:person:person-jamie-dimon:1",
+        "fieldPath": "/",
+        "sourceId": "src-fortune500-2026-list",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:person:person-jamie-dimon:1:2",
+        "revisionId": "rev:person:person-jamie-dimon:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-jamie-dimon",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:entityCategory:person-jamie-dimon:category:ceo:1:1",
+        "revisionId": "rev:entityCategory:person-jamie-dimon:category:ceo:1",
+        "fieldPath": "/",
+        "sourceId": "src-fortune500-2026-list",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:entityCategory:person-jamie-dimon:category:ceo:1:2",
+        "revisionId": "rev:entityCategory:person-jamie-dimon:category:ceo:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-jamie-dimon",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:entityCategory:person-jamie-dimon:category:financial:1:1",
+        "revisionId": "rev:entityCategory:person-jamie-dimon:category:financial:1",
+        "fieldPath": "/",
+        "sourceId": "src-fortune500-2026-list",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:relationship:rel-jamie-dimon-leads:1:1",
+        "revisionId": "rev:relationship:rel-jamie-dimon-leads:1",
+        "fieldPath": "/",
+        "sourceId": "src-fortune500-2026-list",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:relationship:rel-jamie-dimon-leads:1:2",
+        "revisionId": "rev:relationship:rel-jamie-dimon-leads:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-jamie-dimon",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:entity:person-jason-hollar:1:1",
+        "revisionId": "rev:entity:person-jason-hollar:1",
+        "fieldPath": "/",
+        "sourceId": "src-fortune500-2026-list",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:entity:person-jason-hollar:1:2",
+        "revisionId": "rev:entity:person-jason-hollar:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-cardinal-health",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:person:person-jason-hollar:1:1",
+        "revisionId": "rev:person:person-jason-hollar:1",
+        "fieldPath": "/",
+        "sourceId": "src-fortune500-2026-list",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:person:person-jason-hollar:1:2",
+        "revisionId": "rev:person:person-jason-hollar:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-cardinal-health",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:entityCategory:person-jason-hollar:category:ceo:1:1",
+        "revisionId": "rev:entityCategory:person-jason-hollar:category:ceo:1",
+        "fieldPath": "/",
+        "sourceId": "src-fortune500-2026-list",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:entityCategory:person-jason-hollar:category:ceo:1:2",
+        "revisionId": "rev:entityCategory:person-jason-hollar:category:ceo:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-cardinal-health",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:entityCategory:person-jason-hollar:category:financial:1:1",
+        "revisionId": "rev:entityCategory:person-jason-hollar:category:financial:1",
+        "fieldPath": "/",
+        "sourceId": "src-fortune500-2026-list",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:relationship:rel-jason-hollar-leads:1:1",
+        "revisionId": "rev:relationship:rel-jason-hollar-leads:1",
+        "fieldPath": "/",
+        "sourceId": "src-fortune500-2026-list",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:relationship:rel-jason-hollar-leads:1:2",
+        "revisionId": "rev:relationship:rel-jason-hollar-leads:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-cardinal-health",
         "supportType": "supports",
         "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
     },
@@ -2339,6 +3530,150 @@
         "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
     },
     {
+        "id": "evidence:rev:entity:person-john-furner:1:1",
+        "revisionId": "rev:entity:person-john-furner:1",
+        "fieldPath": "/",
+        "sourceId": "src-fortune500-2026-list",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:entity:person-john-furner:1:2",
+        "revisionId": "rev:entity:person-john-furner:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-john-furner",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:person:person-john-furner:1:1",
+        "revisionId": "rev:person:person-john-furner:1",
+        "fieldPath": "/",
+        "sourceId": "src-fortune500-2026-list",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:person:person-john-furner:1:2",
+        "revisionId": "rev:person:person-john-furner:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-john-furner",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:entityCategory:person-john-furner:category:ceo:1:1",
+        "revisionId": "rev:entityCategory:person-john-furner:category:ceo:1",
+        "fieldPath": "/",
+        "sourceId": "src-fortune500-2026-list",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:entityCategory:person-john-furner:category:ceo:1:2",
+        "revisionId": "rev:entityCategory:person-john-furner:category:ceo:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-john-furner",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:entityCategory:person-john-furner:category:financial:1:1",
+        "revisionId": "rev:entityCategory:person-john-furner:category:financial:1",
+        "fieldPath": "/",
+        "sourceId": "src-fortune500-2026-list",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:relationship:rel-john-furner-leads:1:1",
+        "revisionId": "rev:relationship:rel-john-furner-leads:1",
+        "fieldPath": "/",
+        "sourceId": "src-fortune500-2026-list",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:relationship:rel-john-furner-leads:1:2",
+        "revisionId": "rev:relationship:rel-john-furner-leads:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-john-furner",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:entity:person-john-ternus:1:1",
+        "revisionId": "rev:entity:person-john-ternus:1",
+        "fieldPath": "/",
+        "sourceId": "src-fortune500-2026-list",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:entity:person-john-ternus:1:2",
+        "revisionId": "rev:entity:person-john-ternus:1",
+        "fieldPath": "/",
+        "sourceId": "src-apple-ceo-transition-2026",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:person:person-john-ternus:1:1",
+        "revisionId": "rev:person:person-john-ternus:1",
+        "fieldPath": "/",
+        "sourceId": "src-fortune500-2026-list",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:person:person-john-ternus:1:2",
+        "revisionId": "rev:person:person-john-ternus:1",
+        "fieldPath": "/",
+        "sourceId": "src-apple-ceo-transition-2026",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:entityCategory:person-john-ternus:category:ceo:1:1",
+        "revisionId": "rev:entityCategory:person-john-ternus:category:ceo:1",
+        "fieldPath": "/",
+        "sourceId": "src-fortune500-2026-list",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:entityCategory:person-john-ternus:category:ceo:1:2",
+        "revisionId": "rev:entityCategory:person-john-ternus:category:ceo:1",
+        "fieldPath": "/",
+        "sourceId": "src-apple-ceo-transition-2026",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:entityCategory:person-john-ternus:category:financial:1:1",
+        "revisionId": "rev:entityCategory:person-john-ternus:category:financial:1",
+        "fieldPath": "/",
+        "sourceId": "src-fortune500-2026-list",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:relationship:rel-john-ternus-leads:1:1",
+        "revisionId": "rev:relationship:rel-john-ternus-leads:1",
+        "fieldPath": "/",
+        "sourceId": "src-fortune500-2026-list",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:relationship:rel-john-ternus-leads:1:2",
+        "revisionId": "rev:relationship:rel-john-ternus-leads:1",
+        "fieldPath": "/",
+        "sourceId": "src-apple-ceo-transition-2026",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
         "id": "evidence:rev:entity:person-jon-husted:1:1",
         "revisionId": "rev:entity:person-jon-husted:1",
         "fieldPath": "/",
@@ -2409,22 +3744,6 @@
         "sourceId": "src-wiki-jon-husted",
         "supportType": "supports",
         "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
-    },
-    {
-        "id": "evidence:rev:relationship:rel-husted-appointed-by-dewine:1:1",
-        "revisionId": "rev:relationship:rel-husted-appointed-by-dewine:1",
-        "fieldPath": "/",
-        "sourceId": "src-wiki-jon-husted",
-        "supportType": "supports",
-        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
-    },
-    {
-        "id": "evidence:rev:relationship:rel-husted-appointed-by-dewine:1:2",
-        "revisionId": "rev:relationship:rel-husted-appointed-by-dewine:1",
-        "fieldPath": "/",
-        "sourceId": "src-wion-senate-2026",
-        "supportType": "supports",
-        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
     },
     {
         "id": "evidence:rev:entity:person-josh-shapiro:1:1",
@@ -2967,6 +4286,22 @@
         "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
     },
     {
+        "id": "evidence:rev:relationship:rel-dewine-appointed-husted:1:1",
+        "revisionId": "rev:relationship:rel-dewine-appointed-husted:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-jon-husted",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:relationship:rel-dewine-appointed-husted:1:2",
+        "revisionId": "rev:relationship:rel-dewine-appointed-husted:1",
+        "fieldPath": "/",
+        "sourceId": "src-wion-senate-2026",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
         "id": "evidence:rev:entity:person-rick-scott:1:1",
         "revisionId": "rev:entity:person-rick-scott:1",
         "fieldPath": "/",
@@ -3088,6 +4423,78 @@
         "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
     },
     {
+        "id": "evidence:rev:entity:person-robert-mauch:1:1",
+        "revisionId": "rev:entity:person-robert-mauch:1",
+        "fieldPath": "/",
+        "sourceId": "src-fortune500-2026-list",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:entity:person-robert-mauch:1:2",
+        "revisionId": "rev:entity:person-robert-mauch:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-cencora",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:person:person-robert-mauch:1:1",
+        "revisionId": "rev:person:person-robert-mauch:1",
+        "fieldPath": "/",
+        "sourceId": "src-fortune500-2026-list",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:person:person-robert-mauch:1:2",
+        "revisionId": "rev:person:person-robert-mauch:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-cencora",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:entityCategory:person-robert-mauch:category:ceo:1:1",
+        "revisionId": "rev:entityCategory:person-robert-mauch:category:ceo:1",
+        "fieldPath": "/",
+        "sourceId": "src-fortune500-2026-list",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:entityCategory:person-robert-mauch:category:ceo:1:2",
+        "revisionId": "rev:entityCategory:person-robert-mauch:category:ceo:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-cencora",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:entityCategory:person-robert-mauch:category:financial:1:1",
+        "revisionId": "rev:entityCategory:person-robert-mauch:category:financial:1",
+        "fieldPath": "/",
+        "sourceId": "src-fortune500-2026-list",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:relationship:rel-robert-mauch-leads:1:1",
+        "revisionId": "rev:relationship:rel-robert-mauch-leads:1",
+        "fieldPath": "/",
+        "sourceId": "src-fortune500-2026-list",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:relationship:rel-robert-mauch-leads:1:2",
+        "revisionId": "rev:relationship:rel-robert-mauch-leads:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-cencora",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
+    },
+    {
         "id": "evidence:rev:entity:person-ron-desantis:1:1",
         "revisionId": "rev:entity:person-ron-desantis:1",
         "fieldPath": "/",
@@ -3152,6 +4559,22 @@
         "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
     },
     {
+        "id": "evidence:rev:relationship:rel-desantis-appointed-moody:1:1",
+        "revisionId": "rev:relationship:rel-desantis-appointed-moody:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-ashley-moody",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:relationship:rel-desantis-appointed-moody:1:2",
+        "revisionId": "rev:relationship:rel-desantis-appointed-moody:1",
+        "fieldPath": "/",
+        "sourceId": "src-wion-senate-2026",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
         "id": "evidence:rev:statement:stmt-desantis-endorses-trump-2024:1:1",
         "revisionId": "rev:statement:stmt-desantis-endorses-trump-2024:1",
         "fieldPath": "/",
@@ -3164,6 +4587,150 @@
         "revisionId": "rev:topicJunction:stmt-desantis-endorses-trump-2024:topic:elections:1",
         "fieldPath": "/",
         "sourceId": "src-wiki-ron-desantis",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:entity:person-ron-vachris:1:1",
+        "revisionId": "rev:entity:person-ron-vachris:1",
+        "fieldPath": "/",
+        "sourceId": "src-fortune500-2026-list",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:entity:person-ron-vachris:1:2",
+        "revisionId": "rev:entity:person-ron-vachris:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-ron-vachris",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:person:person-ron-vachris:1:1",
+        "revisionId": "rev:person:person-ron-vachris:1",
+        "fieldPath": "/",
+        "sourceId": "src-fortune500-2026-list",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:person:person-ron-vachris:1:2",
+        "revisionId": "rev:person:person-ron-vachris:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-ron-vachris",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:entityCategory:person-ron-vachris:category:ceo:1:1",
+        "revisionId": "rev:entityCategory:person-ron-vachris:category:ceo:1",
+        "fieldPath": "/",
+        "sourceId": "src-fortune500-2026-list",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:entityCategory:person-ron-vachris:category:ceo:1:2",
+        "revisionId": "rev:entityCategory:person-ron-vachris:category:ceo:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-ron-vachris",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:entityCategory:person-ron-vachris:category:financial:1:1",
+        "revisionId": "rev:entityCategory:person-ron-vachris:category:financial:1",
+        "fieldPath": "/",
+        "sourceId": "src-fortune500-2026-list",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:relationship:rel-ron-vachris-leads:1:1",
+        "revisionId": "rev:relationship:rel-ron-vachris-leads:1",
+        "fieldPath": "/",
+        "sourceId": "src-fortune500-2026-list",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:relationship:rel-ron-vachris-leads:1:2",
+        "revisionId": "rev:relationship:rel-ron-vachris-leads:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-ron-vachris",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:entity:person-satya-nadella:1:1",
+        "revisionId": "rev:entity:person-satya-nadella:1",
+        "fieldPath": "/",
+        "sourceId": "src-fortune500-2026-list",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:entity:person-satya-nadella:1:2",
+        "revisionId": "rev:entity:person-satya-nadella:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-satya-nadella",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:person:person-satya-nadella:1:1",
+        "revisionId": "rev:person:person-satya-nadella:1",
+        "fieldPath": "/",
+        "sourceId": "src-fortune500-2026-list",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:person:person-satya-nadella:1:2",
+        "revisionId": "rev:person:person-satya-nadella:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-satya-nadella",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:entityCategory:person-satya-nadella:category:ceo:1:1",
+        "revisionId": "rev:entityCategory:person-satya-nadella:category:ceo:1",
+        "fieldPath": "/",
+        "sourceId": "src-fortune500-2026-list",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:entityCategory:person-satya-nadella:category:ceo:1:2",
+        "revisionId": "rev:entityCategory:person-satya-nadella:category:ceo:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-satya-nadella",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:entityCategory:person-satya-nadella:category:financial:1:1",
+        "revisionId": "rev:entityCategory:person-satya-nadella:category:financial:1",
+        "fieldPath": "/",
+        "sourceId": "src-fortune500-2026-list",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:relationship:rel-satya-nadella-leads:1:1",
+        "revisionId": "rev:relationship:rel-satya-nadella-leads:1",
+        "fieldPath": "/",
+        "sourceId": "src-fortune500-2026-list",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:relationship:rel-satya-nadella-leads:1:2",
+        "revisionId": "rev:relationship:rel-satya-nadella-leads:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-satya-nadella",
         "supportType": "supports",
         "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
     },
@@ -3297,6 +4864,78 @@
         "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
     },
     {
+        "id": "evidence:rev:entity:person-stephen-hemsley:1:1",
+        "revisionId": "rev:entity:person-stephen-hemsley:1",
+        "fieldPath": "/",
+        "sourceId": "src-fortune500-2026-list",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:entity:person-stephen-hemsley:1:2",
+        "revisionId": "rev:entity:person-stephen-hemsley:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-stephen-j-hemsley",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:person:person-stephen-hemsley:1:1",
+        "revisionId": "rev:person:person-stephen-hemsley:1",
+        "fieldPath": "/",
+        "sourceId": "src-fortune500-2026-list",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:person:person-stephen-hemsley:1:2",
+        "revisionId": "rev:person:person-stephen-hemsley:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-stephen-j-hemsley",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:entityCategory:person-stephen-hemsley:category:ceo:1:1",
+        "revisionId": "rev:entityCategory:person-stephen-hemsley:category:ceo:1",
+        "fieldPath": "/",
+        "sourceId": "src-fortune500-2026-list",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:entityCategory:person-stephen-hemsley:category:ceo:1:2",
+        "revisionId": "rev:entityCategory:person-stephen-hemsley:category:ceo:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-stephen-j-hemsley",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:entityCategory:person-stephen-hemsley:category:financial:1:1",
+        "revisionId": "rev:entityCategory:person-stephen-hemsley:category:financial:1",
+        "fieldPath": "/",
+        "sourceId": "src-fortune500-2026-list",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:relationship:rel-stephen-hemsley-leads:1:1",
+        "revisionId": "rev:relationship:rel-stephen-hemsley-leads:1",
+        "fieldPath": "/",
+        "sourceId": "src-fortune500-2026-list",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:relationship:rel-stephen-hemsley-leads:1:2",
+        "revisionId": "rev:relationship:rel-stephen-hemsley-leads:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-stephen-j-hemsley",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
+    },
+    {
         "id": "evidence:rev:entity:person-steve-ballmer:1:1",
         "revisionId": "rev:entity:person-steve-ballmer:1",
         "fieldPath": "/",
@@ -3350,6 +4989,78 @@
         "revisionId": "rev:relationship:rel-ballmer-owns-clippers:1",
         "fieldPath": "/",
         "sourceId": "src-wiki-los-angeles-clippers",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:entity:person-sundar-pichai:1:1",
+        "revisionId": "rev:entity:person-sundar-pichai:1",
+        "fieldPath": "/",
+        "sourceId": "src-fortune500-2026-list",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:entity:person-sundar-pichai:1:2",
+        "revisionId": "rev:entity:person-sundar-pichai:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-sundar-pichai",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:person:person-sundar-pichai:1:1",
+        "revisionId": "rev:person:person-sundar-pichai:1",
+        "fieldPath": "/",
+        "sourceId": "src-fortune500-2026-list",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:person:person-sundar-pichai:1:2",
+        "revisionId": "rev:person:person-sundar-pichai:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-sundar-pichai",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:entityCategory:person-sundar-pichai:category:ceo:1:1",
+        "revisionId": "rev:entityCategory:person-sundar-pichai:category:ceo:1",
+        "fieldPath": "/",
+        "sourceId": "src-fortune500-2026-list",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:entityCategory:person-sundar-pichai:category:ceo:1:2",
+        "revisionId": "rev:entityCategory:person-sundar-pichai:category:ceo:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-sundar-pichai",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:entityCategory:person-sundar-pichai:category:financial:1:1",
+        "revisionId": "rev:entityCategory:person-sundar-pichai:category:financial:1",
+        "fieldPath": "/",
+        "sourceId": "src-fortune500-2026-list",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:relationship:rel-sundar-pichai-leads:1:1",
+        "revisionId": "rev:relationship:rel-sundar-pichai-leads:1",
+        "fieldPath": "/",
+        "sourceId": "src-fortune500-2026-list",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:relationship:rel-sundar-pichai-leads:1:2",
+        "revisionId": "rev:relationship:rel-sundar-pichai-leads:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-sundar-pichai",
         "supportType": "supports",
         "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
     },
@@ -3527,6 +5238,14 @@
         "revisionId": "rev:relationship:rel-buffett-owns-berkshire:1",
         "fieldPath": "/",
         "sourceId": "src-wiki-berkshire-hathaway",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:relationship:rel-buffett-appointed-abel:1:1",
+        "revisionId": "rev:relationship:rel-buffett-appointed-abel:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-greg-abel",
         "supportType": "supports",
         "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
     },
