@@ -75,3 +75,14 @@ describe("political parties", () => {
         expect(shortestPath(graph, "person-b", "person-e")).toBeNull();
     });
 });
+
+describe("node colours", () => {
+    it("colours officials by party and everyone else by group", async () => {
+        const { colorFor } = await import("../src/components/palette");
+        const base = { entity: demoSnapshot.entities[0], neighborCount: 0 };
+        expect(colorFor({ ...base, id: "s", categories: ["senator"], party: { id: "r", name: "Republican Party" } })).toBe("#ef4444");
+        expect(colorFor({ ...base, id: "g", categories: ["governor"], party: { id: "d", name: "Democratic Party" } })).toBe("#3b82f6");
+        expect(colorFor({ ...base, id: "b", categories: ["billionaire"], party: { id: "r", name: "Republican Party" } })).toBe("#61c78b");
+        expect(colorFor({ ...base, id: "i", categories: ["senator"], party: { id: "x", name: "Independent" } })).toBe("#5ec8d8");
+    });
+});

@@ -1,7 +1,7 @@
 import { useEffect, useRef } from "react";
 import { forceCollide, forceLink, forceManyBody, forceSimulation, forceX, forceY, type Simulation, type SimulationNodeDatum } from "d3-force";
 import type { GraphEdge, GraphNode, ProjectedGraph } from "../domain/types";
-import { colorFor, dashedTypes, edgeColor, partyColor } from "./palette";
+import { colorFor, dashedTypes, edgeColor } from "./palette";
 
 interface PositionedNode extends SimulationNodeDatum { id: string; node: GraphNode }
 interface Props { graph: ProjectedGraph; selectedId?: string; path: string[] | null; scaleByDegree: boolean; onSelectNode(id: string): void; onSelectEdge(edge: GraphEdge): void; resetToken: number }
@@ -76,11 +76,7 @@ export function GraphCanvas({ graph, selectedId, path, scaleByDegree, onSelectNo
             context.fillStyle = colorFor(item.node); context.fill();
             context.lineWidth = emphasised ? 3.5 : 1.5; context.strokeStyle = item.id === selected ? "#ffffff" : emphasised ? "#d7dbe0" : "#202428"; context.stroke();
             // Labels fade out when zoomed far out, except for the focused neighbourhood.
-            if (focusNodes?.has(item.id) || emphasised || (k >= 0.3 && item.node.neighborCount >= labelDegree) || k >= 1.2) { context.fillStyle = "#e8eaed"; context.font = `${emphasised ? 600 : 400} ${12 / Math.max(k, 0.6)}px Inter, sans-serif`; context.textAlign = "center"; const labelY = item.y + radius + 16 / Math.max(k, 0.6); context.lineJoin = "round"; context.lineWidth = 4 / Math.max(k, 0.6); context.strokeStyle = "#121416"; const name = item.node.entity.displayName; const party = item.node.party;
-                const dot = party ? 4.5 / Math.max(k, 0.6) : 0; const gap = party ? 5 / Math.max(k, 0.6) : 0;
-                const textWidth = context.measureText(name).width; const startX = item.x - (textWidth + gap + dot * 2) / 2;
-                context.textAlign = "left"; context.strokeText(name, startX, labelY); context.fillText(name, startX, labelY);
-                if (party) { context.beginPath(); context.arc(startX + textWidth + gap + dot, labelY - dot * 0.9, dot, 0, Math.PI * 2); context.fillStyle = partyColor(party.name); context.fill(); context.lineWidth = 1 / Math.max(k, 0.6); context.strokeStyle = "#121416"; context.stroke(); } }
+            if (focusNodes?.has(item.id) || emphasised || (k >= 0.3 && item.node.neighborCount >= labelDegree) || k >= 1.2) { context.fillStyle = "#e8eaed"; context.font = `${emphasised ? 600 : 400} ${12 / Math.max(k, 0.6)}px Inter, sans-serif`; context.textAlign = "center"; const labelY = item.y + radius + 16 / Math.max(k, 0.6); context.lineJoin = "round"; context.lineWidth = 4 / Math.max(k, 0.6); context.strokeStyle = "#121416"; const name = item.node.entity.displayName; context.strokeText(name, item.x, labelY); context.fillText(name, item.x, labelY); }
         }
         context.globalAlpha = 1;
     };

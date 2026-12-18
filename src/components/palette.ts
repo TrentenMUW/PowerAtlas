@@ -11,8 +11,17 @@ export const categoryColors: [categoryId: string, color: string][] = [
 ];
 export const defaultNodeColor = "#8a929b";
 
+/** Display groups that hold public office: these people are coloured by party instead of by group. */
+export const governmentCategories = new Set(["executive", "governor", "senator", "cabinet", "staff"]);
+
+/**
+ * People in government take their party's colour (Republican red, Democratic blue).
+ * Everyone else, and officials without a major party, keep their display group's colour.
+ */
 export function colorFor(node: GraphNode): string {
-    return categoryColors.find(([id]) => node.categories.includes(id))?.[1] ?? defaultNodeColor;
+    const inGovernment = node.categories.some((id) => governmentCategories.has(id));
+    const party = inGovernment && node.party ? partyColor(node.party.name) : undefined;
+    return party ?? categoryColors.find(([id]) => node.categories.includes(id))?.[1] ?? defaultNodeColor;
 }
 
 export function edgeColor(type: string): string {
@@ -28,13 +37,11 @@ export function edgeColor(type: string): string {
     }
 }
 
-/** Conventional U.S. party colours; anything else gets a neutral dot. */
-export function partyColor(name: string): string {
+/** Conventional U.S. party colours for the two major parties; other parties get no party colour. */
+export function partyColor(name: string): string | undefined {
     if (/democrat/i.test(name)) return "#3b82f6";
     if (/republican/i.test(name)) return "#ef4444";
-    if (/libertarian/i.test(name)) return "#eab308";
-    if (/green/i.test(name)) return "#22c55e";
-    return "#a3a3a3";
+    return undefined;
 }
 
 export const dashedTypes = new Set(["meeting", "criticism"]);

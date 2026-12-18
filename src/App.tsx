@@ -3,10 +3,8 @@ import { Filter, Focus, Network, RotateCcw, Search, Settings, X } from "lucide-r
 import { DetailPanel, type Selection } from "./components/DetailPanel";
 import { FilterPanel, defaultFilters } from "./components/FilterPanel";
 import { GraphCanvas } from "./components/GraphCanvas";
-import { categoryColors } from "./components/palette";
 import { neighborhood, partyAffiliations, projectGraph, shortestPath } from "./domain/graph";
-import { PartyDot } from "./components/PartyDot";
-import { partyColor } from "./components/palette";
+import { categoryColors, governmentCategories, partyColor } from "./components/palette";
 import { searchSnapshot } from "./domain/search";
 import type { GraphFilters, ProjectedGraph } from "./domain/types";
 import { DefaultSnapshotRepository, type LoadedSnapshot } from "./data/repository";
@@ -59,11 +57,22 @@ export default function App() {
     const displayGraph = useMemo(() => localDepth && focusId && graph.nodes.some((node) => node.id === focusId) ? localGraph(graph, focusId, localDepth) : graph, [graph, localDepth, focusId]);
     const results = useMemo(() => snapshot ? searchSnapshot(snapshot, query) : [], [snapshot, query]);
     const parties = useMemo(() => snapshot ? partyAffiliations(snapshot) : undefined, [snapshot]);
+    // Legend mirrors colorFor: party colours for officials, group colours for everyone else.
     const legend = useMemo(() => {
-        if (!snapshot) return [];
-        const used = new Set(snapshot.entityCategories.map((item) => item.categoryId));
-        return categoryColors.filter(([id]) => used.has(id)).map(([id, color]) => ({ id, color, label: snapshot.categories.find((item) => item.id === id)?.label ?? id }));
-    }, [snapshot]);
+        if (!snapshot || !parties) return [];
+        const byEntity = new Map<string, string[]>();
+        for (const item of snapshot.entityCategories) byEntity.set(item.entityId, [...(byEntity.get(item.entityId) ?? []), item.categoryId]);
+        const entries = new Map<string, { id: string; color: string; label: string }>();
+        for (const entity of snapshot.entities.filter((item) => item.kind === "person")) {
+            const categories = byEntity.get(entity.id) ?? [];
+            const party = categories.some((id) => governmentCategories.has(id)) ? parties.partyOf.get(entity.id) : undefined;
+            const color = party ? partyColor(party.name) : undefined;
+            if (party && color) { entries.set(party.id, { id: party.id, color, label: party.name.replace(/ Party$/, "") }); continue; }
+            const group = categoryColors.find(([id]) => categories.includes(id));
+            if (group) entries.set(group[0], { id: group[0], color: group[1], label: snapshot.categories.find((item) => item.id === group[0])?.label ?? group[0] });
+        }
+        return [...entries.values()].sort((a, b) => a.label.localeCompare(b.label));
+    }, [snapshot, parties]);
 
     if (!loaded || !snapshot) return <main className="loading">Loading Power Atlas…</main>;
     const demo = loaded.mode === "demo";
@@ -91,7 +100,7 @@ export default function App() {
                 <input value={query} onChange={(event) => setQuery(event.target.value)} placeholder="Search people, roles, topics…" aria-label="Search directory" />
                 {query && <button className="clear-search" onClick={() => setQuery("")} aria-label="Clear search"><X size={14} /></button>}
                 <div className={`search-results ${query ? "visible" : ""}`}>
-                    {results.length ? results.map((result) => <button key={result.entityId} onClick={() => { navigate({ kind: "entity", id: result.entityId }); setQuery(""); }}><span>{result.label} <PartyDot party={parties?.partyOf.get(result.entityId)} /></span><small>Matched {result.reason}</small></button>) : <p className="no-results">No matches.</p>}
+                    {results.length ? results.map((result) => <button key={result.entityId} onClick={() => { navigate({ kind: "entity", id: result.entityId }); setQuery(""); }}><span>{result.label}</span><small>Matched {result.reason}</small></button>) : <p className="no-results">No matches.</p>}
                 </div>
             </div>
             <div className="snapshot-meta"><span>Snapshot {snapshot.manifest.snapshotDate}</span><small className={demo || preview || autoApproved ? "demo" : ""}>{demo ? "Fictional demo" : preview ? "Draft preview" : autoApproved ? "Test data" : "Reviewed records"}</small></div>
@@ -114,7 +123,6 @@ export default function App() {
                 <GraphCanvas graph={displayGraph} selectedId={focusId} path={path} scaleByDegree={scaleByDegree} resetToken={resetToken} onSelectNode={(id) => navigate({ kind: "entity", id })} onSelectEdge={(edge) => navigate({ kind: "edge", edge })} />
                 <div className="legend">
                     {legend.map((item) => <span key={item.id}><i className="dot" style={{ background: item.color }} />{item.label}</span>)}
-                    {[...new Map([...(parties?.partyOf.values() ?? [])].map((party) => [party.id, party])).values()].map((party) => <span key={party.id}><i className="dot" style={{ background: partyColor(party.name), width: 7, height: 7 }} />{party.name}</span>)}
                     {hasOrganizations && <span><i className="square" />Organization</span>}
                     {hasMeetings && <span><i className="line dashed" />Meeting</span>}
                     <span className="legend-hint">Drag to rearrange · scroll to zoom</span>
