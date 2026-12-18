@@ -12,6 +12,7 @@
         "preview": "vite preview",
         "export": "tsx scripts/export-data.ts",
         "drafts": "tsx scripts/drafts.ts",
+        "approve": "tsx scripts/approve.ts",
         "desktop": "npm run build && electron .",
         "package:win": "npm run build && electron-builder --win",
         "test": "vitest run",

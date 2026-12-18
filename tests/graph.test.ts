@@ -60,3 +60,18 @@ describe("graph projection", () => {
         expect(projectGraph(snapshot, { ...filters, topicIds: ["ai"] }).edges).toHaveLength(0);
     });
 });
+
+describe("political parties", () => {
+    it("shows party as an attribute, not a node or a path", () => {
+        const snapshot = structuredClone(demoSnapshot);
+        snapshot.entities.push({ id: "party-x", kind: "organization", displayName: "Democratic Party", aliases: [] });
+        snapshot.organizations.push({ entityId: "party-x", organizationType: "political party" });
+        snapshot.relationshipTypes.push({ id: "member_of", label: "member of", inverseLabel: "has member", directed: true, allowedEndpointKinds: [["person", "organization"]] });
+        snapshot.relationships.push({ id: "m-b", typeId: "member_of", sourceEntityId: "person-b", targetEntityId: "party-x", description: "Member.", endState: "ongoing" },
+            { id: "m-e", typeId: "member_of", sourceEntityId: "person-e", targetEntityId: "party-x", description: "Member.", endState: "ongoing" });
+        const graph = projectGraph(snapshot, { ...filters, includeOrganizations: true });
+        expect(graph.nodes.some((node) => node.id === "party-x")).toBe(false);
+        expect(graph.nodes.find((node) => node.id === "person-b")?.party?.name).toBe("Democratic Party");
+        expect(shortestPath(graph, "person-b", "person-e")).toBeNull();
+    });
+});

@@ -28,4 +28,13 @@ export function edgeColor(type: string): string {
     }
 }
 
+/** Conventional U.S. party colours; anything else gets a neutral dot. */
+export function partyColor(name: string): string {
+    if (/democrat/i.test(name)) return "#3b82f6";
+    if (/republican/i.test(name)) return "#ef4444";
+    if (/libertarian/i.test(name)) return "#eab308";
+    if (/green/i.test(name)) return "#22c55e";
+    return "#a3a3a3";
+}
+
 export const dashedTypes = new Set(["meeting", "criticism"]);

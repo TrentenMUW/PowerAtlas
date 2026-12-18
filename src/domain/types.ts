@@ -21,7 +21,7 @@ export interface Source { id: string; title: string; publisher: string; author?:
 export type RecordKind = "entity" | "person" | "organization" | "entityCategory" | "fact" | "relationship" | "event" | "eventParticipant" | "interaction" | "statement" | "topicJunction";
 export interface Revision<T = unknown> { id: string; recordKind: RecordKind; recordId: string; recordedAt: string; sequence: number; status: ReviewStatus; verifiedAt?: string; lastCheckedAt?: string; changeReason?: string; payload: T }
 export interface Evidence { id: string; revisionId: string; fieldPath: string; sourceId: string; supportType: "supports" | "contradicts" | "context"; locator?: string; excerpt?: string; explanation: string }
-export interface Manifest { schemaVersion: string; snapshotDate: string; builtAt: string; coveragePeriod: { from: string; to: string }; selectionMethod: string; rosterSourceIds: string[]; rankingSourceIds: string[]; approvedRecordCounts: Record<string, number>; knownGaps: string[]; /** Set on private draft previews; such data must never be published. */ preview?: boolean }
+export interface Manifest { schemaVersion: string; snapshotDate: string; builtAt: string; coveragePeriod: { from: string; to: string }; selectionMethod: string; rosterSourceIds: string[]; rankingSourceIds: string[]; approvedRecordCounts: Record<string, number>; knownGaps: string[]; /** Set on private draft previews; such data must never be published. */ preview?: boolean; /** Some published records were approved automatically, without human review. */ autoApproved?: boolean }
 
 export interface Snapshot {
     manifest: Manifest;
@@ -41,6 +41,7 @@ export interface GraphFilters {
     hideIsolated: boolean;
 }
 export interface EdgeContribution { id: string; kind: "relationship" | "interaction"; type: string; sourceEntityId: string; targetEntityId: string; directed: boolean; description: string; start?: string; end?: string; eventId?: string; evidence: Evidence[] }
-export interface GraphNode { id: string; entity: Entity; categories: string[]; neighborCount: number }
+export interface GraphNode { id: string; entity: Entity; categories: string[]; neighborCount: number; /** Current political party, shown as a dot rather than a node. */ party?: PartyAffiliation }
+export interface PartyAffiliation { id: string; name: string }
 export interface GraphEdge { id: string; source: string; target: string; contributions: EdgeContribution[]; relationshipCount: number; eventCount: number }
 export interface ProjectedGraph { nodes: GraphNode[]; edges: GraphEdge[] }

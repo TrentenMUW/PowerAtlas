@@ -51,3 +51,12 @@ describe("record compiler", () => {
         ["a verified claim without a reviewer", (records: RecordBundle) => { delete records.entities[0].review.reviewedBy; }]
     ])("rejects %s", (_, mutate) => { const records = bundle(); mutate(records); expect(() => compileRecords(records)).toThrow(RecordError); });
 });
+
+describe("auto-approval flag", () => {
+    it("marks the manifest when any published claim was auto-approved", () => {
+        const records = bundle();
+        records.entities[1].review.reviewedBy = "auto-approve (testing)";
+        expect(compileRecords(records).manifest.autoApproved).toBe(true);
+        expect(compileRecords(bundle()).manifest.autoApproved).toBeUndefined();
+    });
+});

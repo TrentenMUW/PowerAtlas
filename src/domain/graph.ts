@@ -1,10 +1,10 @@
 import { overlaps } from "./dates";
-import type { EdgeContribution, Event, Evidence, GraphEdge, GraphFilters, ProjectedGraph, Snapshot } from "./types";
+import type { EdgeContribution, Event, Evidence, GraphEdge, GraphFilters, PartyAffiliation, ProjectedGraph, Snapshot } from "./types";
 
 const pairKey = (a: string, b: string) => [a, b].sort().join("::");
 
 /** Lookup tables built once per snapshot, so re-filtering stays fast with thousands of records. */
-interface SnapshotIndex { evidence: Map<string, Evidence[]>; events: Map<string, Event>; topics: Map<string, string[]>; categories: Map<string, string[]> }
+interface SnapshotIndex { evidence: Map<string, Evidence[]>; events: Map<string, Event>; topics: Map<string, string[]>; categories: Map<string, string[]>; parties: Set<string>; partyOf: Map<string, PartyAffiliation> }
 const indexes = new WeakMap<Snapshot, SnapshotIndex>();
 const push = <K, V>(map: Map<K, V[]>, key: K, value: V) => { const list = map.get(key); if (list) list.push(value); else map.set(key, [value]); };
 
@@ -18,9 +18,26 @@ function indexFor(snapshot: Snapshot): SnapshotIndex {
     for (const item of snapshot.topicJunctions) { if (item.eventId) push(topics, `event:${item.eventId}`, item.topicId); if (item.relationshipId) push(topics, `relationship:${item.relationshipId}`, item.topicId); }
     const categories = new Map<string, string[]>();
     for (const item of snapshot.entityCategories) push(categories, item.entityId, item.categoryId);
-    const index = { evidence, events: new Map(snapshot.events.map((item) => [item.id, item])), topics, categories };
+    const { parties, partyOf } = partyAffiliations(snapshot);
+    const index = { evidence, events: new Map(snapshot.events.map((item) => [item.id, item])), topics, categories, parties, partyOf };
     indexes.set(snapshot, index);
     return index;
+}
+
+const isPartyType = (type: string) => /political party/i.test(type);
+
+/**
+ * Political parties are shown as a coloured dot beside each member's name instead of as nodes:
+ * as nodes they connect everyone in them and swamp every path.
+ */
+export function partyAffiliations(snapshot: Snapshot): { parties: Set<string>; partyOf: Map<string, PartyAffiliation> } {
+    const parties = new Set(snapshot.organizations.filter((item) => isPartyType(item.organizationType)).map((item) => item.entityId));
+    const names = new Map(snapshot.entities.map((item) => [item.id, item.displayName]));
+    const partyOf = new Map<string, PartyAffiliation>();
+    const current = snapshot.relationships.filter((item) => parties.has(item.targetEntityId) && item.typeId === "member_of" && !item.validTo)
+        .sort((a, b) => (a.validFrom ?? "").localeCompare(b.validFrom ?? ""));
+    for (const item of current) partyOf.set(item.sourceEntityId, { id: item.targetEntityId, name: names.get(item.targetEntityId) ?? item.targetEntityId });
+    return { parties, partyOf };
 }
 
 export function projectGraph(snapshot: Snapshot, filters: GraphFilters): ProjectedGraph {
@@ -28,7 +45,7 @@ export function projectGraph(snapshot: Snapshot, filters: GraphFilters): Project
     const wantedCategories = new Set(filters.categoryIds), wantedTypes = new Set(filters.contributionTypes), wantedTopics = new Set(filters.topicIds);
     const hasTopic = (key: string) => (index.topics.get(key) ?? []).some((id) => wantedTopics.has(id));
     const visibleEntities = snapshot.entities.filter((entity) => {
-        if (entity.kind === "organization" && !filters.includeOrganizations) return false;
+        if (entity.kind === "organization" && (!filters.includeOrganizations || index.parties.has(entity.id))) return false;
         if (!wantedCategories.size) return true;
         return (index.categories.get(entity.id) ?? []).some((id) => wantedCategories.has(id));
     });
@@ -59,7 +76,7 @@ export function projectGraph(snapshot: Snapshot, filters: GraphFilters): Project
     }));
     const degree = new Map<string, Set<string>>();
     for (const edge of edges) { if (!degree.has(edge.source)) degree.set(edge.source, new Set()); if (!degree.has(edge.target)) degree.set(edge.target, new Set()); degree.get(edge.source)!.add(edge.target); degree.get(edge.target)!.add(edge.source); }
-    const nodes = visibleEntities.filter((entity) => !filters.hideIsolated || degree.has(entity.id)).map((entity) => ({ entity, id: entity.id, categories: index.categories.get(entity.id) ?? [], neighborCount: degree.get(entity.id)?.size ?? 0 }));
+    const nodes = visibleEntities.filter((entity) => !filters.hideIsolated || degree.has(entity.id)).map((entity) => ({ entity, id: entity.id, categories: index.categories.get(entity.id) ?? [], neighborCount: degree.get(entity.id)?.size ?? 0, ...(index.partyOf.has(entity.id) ? { party: index.partyOf.get(entity.id) } : {}) }));
     return { nodes, edges };
 }
 

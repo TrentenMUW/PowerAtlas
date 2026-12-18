@@ -4,7 +4,9 @@ import { DetailPanel, type Selection } from "./components/DetailPanel";
 import { FilterPanel, defaultFilters } from "./components/FilterPanel";
 import { GraphCanvas } from "./components/GraphCanvas";
 import { categoryColors } from "./components/palette";
-import { neighborhood, projectGraph, shortestPath } from "./domain/graph";
+import { neighborhood, partyAffiliations, projectGraph, shortestPath } from "./domain/graph";
+import { PartyDot } from "./components/PartyDot";
+import { partyColor } from "./components/palette";
 import { searchSnapshot } from "./domain/search";
 import type { GraphFilters, ProjectedGraph } from "./domain/types";
 import { DefaultSnapshotRepository, type LoadedSnapshot } from "./data/repository";
@@ -56,6 +58,7 @@ export default function App() {
     const focusId = selection?.kind === "entity" ? selection.id : undefined;
     const displayGraph = useMemo(() => localDepth && focusId && graph.nodes.some((node) => node.id === focusId) ? localGraph(graph, focusId, localDepth) : graph, [graph, localDepth, focusId]);
     const results = useMemo(() => snapshot ? searchSnapshot(snapshot, query) : [], [snapshot, query]);
+    const parties = useMemo(() => snapshot ? partyAffiliations(snapshot) : undefined, [snapshot]);
     const legend = useMemo(() => {
         if (!snapshot) return [];
         const used = new Set(snapshot.entityCategories.map((item) => item.categoryId));
@@ -65,7 +68,9 @@ export default function App() {
     if (!loaded || !snapshot) return <main className="loading">Loading Power Atlas…</main>;
     const demo = loaded.mode === "demo";
     const preview = loaded.mode === "preview";
-    const recordWarning = demo ? "Fictional demonstration record — not a real-world claim." : preview ? "Unreviewed draft — may be a guess. Not for publication." : undefined;
+    const autoApproved = !demo && !preview && Boolean(snapshot.manifest.autoApproved);
+    const recordWarning = demo ? "Fictional demonstration record — not a real-world claim." : preview ? "Unreviewed draft — may be a guess. Not for publication."
+        : autoApproved ? "Test record: approved automatically, not reviewed by a person. May contain errors." : undefined;
     const people = snapshot.entities.filter((item) => item.kind === "person").sort((a, b) => a.displayName.localeCompare(b.displayName));
 
     const navigate = (next: Selection) => { if (selection) setHistory((items) => [...items, selection]); setSelection(next); setRightOpen(true); };
@@ -86,12 +91,13 @@ export default function App() {
                 <input value={query} onChange={(event) => setQuery(event.target.value)} placeholder="Search people, roles, topics…" aria-label="Search directory" />
                 {query && <button className="clear-search" onClick={() => setQuery("")} aria-label="Clear search"><X size={14} /></button>}
                 <div className={`search-results ${query ? "visible" : ""}`}>
-                    {results.length ? results.map((result) => <button key={result.entityId} onClick={() => { navigate({ kind: "entity", id: result.entityId }); setQuery(""); }}><span>{result.label}</span><small>Matched {result.reason}</small></button>) : <p className="no-results">No matches.</p>}
+                    {results.length ? results.map((result) => <button key={result.entityId} onClick={() => { navigate({ kind: "entity", id: result.entityId }); setQuery(""); }}><span>{result.label} <PartyDot party={parties?.partyOf.get(result.entityId)} /></span><small>Matched {result.reason}</small></button>) : <p className="no-results">No matches.</p>}
                 </div>
             </div>
-            <div className="snapshot-meta"><span>Snapshot {snapshot.manifest.snapshotDate}</span><small className={demo || preview ? "demo" : ""}>{demo ? "Fictional demo" : preview ? "Draft preview" : "Reviewed records"}</small></div>
+            <div className="snapshot-meta"><span>Snapshot {snapshot.manifest.snapshotDate}</span><small className={demo || preview || autoApproved ? "demo" : ""}>{demo ? "Fictional demo" : preview ? "Draft preview" : autoApproved ? "Test data" : "Reviewed records"}</small></div>
             <button className="icon-button" onClick={() => setLeftOpen(true)} aria-label="Open settings"><Settings size={18} /></button>
         </header>
+        {autoApproved && <div className="demo-banner" role="status"><strong>Test data.</strong> These records about real people were approved automatically while the site is being tested. They have not been reviewed by a person and may contain errors.</div>}
         {preview && <div className="demo-banner preview-banner" role="status"><strong>Private draft preview.</strong> These records are unreviewed and some are guesses. Do not share or publish this view.</div>}
         {demo && <div className="demo-banner" role="status"><strong>Demonstration mode.</strong> All names and claims are fictional acceptance-test fixtures.{loaded.notice ? ` ${loaded.notice}` : " No human-reviewed real dataset is published."}</div>}
         <div className="workspace">
@@ -108,6 +114,7 @@ export default function App() {
                 <GraphCanvas graph={displayGraph} selectedId={focusId} path={path} scaleByDegree={scaleByDegree} resetToken={resetToken} onSelectNode={(id) => navigate({ kind: "entity", id })} onSelectEdge={(edge) => navigate({ kind: "edge", edge })} />
                 <div className="legend">
                     {legend.map((item) => <span key={item.id}><i className="dot" style={{ background: item.color }} />{item.label}</span>)}
+                    {[...new Map([...(parties?.partyOf.values() ?? [])].map((party) => [party.id, party])).values()].map((party) => <span key={party.id}><i className="dot" style={{ background: partyColor(party.name), width: 7, height: 7 }} />{party.name}</span>)}
                     {hasOrganizations && <span><i className="square" />Organization</span>}
                     {hasMeetings && <span><i className="line dashed" />Meeting</span>}
                     <span className="legend-hint">Drag to rearrange · scroll to zoom</span>

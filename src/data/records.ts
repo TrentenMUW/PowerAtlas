@@ -68,6 +68,7 @@ export function compileRecords(bundle: RecordBundle, options: CompileOptions = {
     const sources = [...bundle.sources];
     if (options.includeDrafts) sources.push(unsourcedDraftSource);
     const revisions: Revision[] = []; const evidence: Evidence[] = [];
+    let autoApproved = false;
 
     const record = (kind: RecordKind, recordId: string, payload: unknown, review: Review | undefined, where: string) => {
         if (!review || !review.status) { issues.push(`${where}: missing review.status`); return; }
@@ -79,6 +80,7 @@ export function compileRecords(bundle: RecordBundle, options: CompileOptions = {
         history.forEach((entry, index) => {
             revisions.push({ id: `rev:${kind}:${recordId}:${index + 1}`, recordKind: kind, recordId, recordedAt: entry.at, sequence: index + 1, status: toStatus(entry.status), verifiedAt: entry.status === "verified" ? entry.at : undefined, changeReason: entry.note, payload });
         });
+        if (review.status === "verified" && /^auto-approve/i.test(review.reviewedBy ?? "")) autoApproved = true;
         let status = toStatus(review.status);
         const draftLike = status === "pending" || status === "unverified";
         if (options.includeDrafts && draftLike) status = "verified";
@@ -86,7 +88,7 @@ export function compileRecords(bundle: RecordBundle, options: CompileOptions = {
         const id = `rev:${kind}:${recordId}:${history.length + 1}`;
         revisions.push({ id, recordKind: kind, recordId, recordedAt, sequence: history.length + 1, status, verifiedAt: status === "verified" ? (review.reviewedAt ?? recordedAt) : undefined, lastCheckedAt: review.reviewedAt, changeReason: review.note, payload });
         const label = review.confidence ? ` (${review.confidence})` : "";
-        if (citations.length) citations.forEach((citation, index) => evidence.push({ id: `evidence:${id}:${index + 1}`, revisionId: id, fieldPath: "/", sourceId: citation.source, supportType: "supports", locator: citation.locator, excerpt: citation.excerpt, explanation: citation.explanation ?? (review.status === "verified" ? "Reviewed against this source." : `Draft${label}; not yet reviewed.`) }));
+        if (citations.length) citations.forEach((citation, index) => evidence.push({ id: `evidence:${id}:${index + 1}`, revisionId: id, fieldPath: "/", sourceId: citation.source, supportType: "supports", locator: citation.locator, excerpt: citation.excerpt, explanation: citation.explanation ?? (review.status === "verified" ? (/^auto-approve/i.test(review.reviewedBy ?? "") ? `Auto-approved for testing${label}; not reviewed by a person.` : "Reviewed against this source.") : `Draft${label}; not yet reviewed.`) }));
         else if (options.includeDrafts && draftLike) evidence.push({ id: `evidence:${id}:draft`, revisionId: id, fieldPath: "/", sourceId: unsourcedDraftSource.id, supportType: "supports", explanation: `Draft${label} with no source yet.` });
     };
 
@@ -126,7 +128,7 @@ export function compileRecords(bundle: RecordBundle, options: CompileOptions = {
     const manifest: Manifest = {
         schemaVersion: "1.0.0", snapshotDate: bundle.selection.snapshotDate ?? now.slice(0, 10), builtAt: now, coveragePeriod: bundle.selection.coveragePeriod,
         selectionMethod: bundle.selection.selectionMethod, rosterSourceIds: bundle.selection.rosterSourceIds, rankingSourceIds: bundle.selection.rankingSourceIds,
-        approvedRecordCounts: {}, knownGaps: bundle.selection.knownGaps, ...(options.includeDrafts ? { preview: true } : {})
+        approvedRecordCounts: {}, knownGaps: bundle.selection.knownGaps, ...(options.includeDrafts ? { preview: true } : {}), ...(autoApproved && !options.includeDrafts ? { autoApproved: true } : {})
     };
     return {
         manifest, entities, people, organizations, categories: bundle.categories, entityCategories, facts, relationshipTypes: bundle.relationshipTypes, relationships,

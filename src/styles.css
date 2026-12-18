@@ -62,3 +62,5 @@ fieldset { border: 0; border-top: 1px solid #2a2e32; padding: 16px 0 8px; margin
 .left-panel, .right-panel, .search-results { scrollbar-width: thin; scrollbar-color: #3a4046 transparent; }
 .preview-banner { color: #f1b9a8; background: #2a1712; border-bottom-color: #6b3427; }
 .source-item { display: flex; flex-direction: column; gap: 1px; }.source-item small { color: #7f878f; font-size: 10px; }.source-missing { color: #e0a58f; font-size: 11px; }
+.party-dot { display: inline-block; width: 8px; height: 8px; margin-left: 2px; border-radius: 50%; vertical-align: middle; box-shadow: 0 0 0 1px #121416; }
+h2 .party-dot { width: 10px; height: 10px; }
