@@ -1,0 +1,20 @@
+POWER ATLAS — DISTRIBUTION AND INSTALLATION
+
+This folder is a self-contained Progressive Web App.
+
+FOR THE DISTRIBUTOR
+Upload every file and folder in this package to any static HTTPS web host.
+Examples include GitHub Pages, Cloudflare Pages, Netlify, or an ordinary web server.
+Keep the directory structure unchanged. No server code, database, API key, or account is required at runtime.
+
+FOR THE USER
+1. Open the hosted address in a modern browser.
+2. In Chrome or Edge, choose Install Power Atlas from the address bar or browser menu.
+3. On iPhone or iPad, choose Share > Add to Home Screen.
+4. On Android, choose Install app or Add to Home screen.
+5. After the first complete visit, the application and its bundled snapshot are available offline.
+
+IMPORTANT
+Do not double-click index.html inside the ZIP. Browser security rules disable installable-app and offline features for file:// pages. The package must first be served by a static HTTPS host (localhost is also allowed for development).
+
+This build contains the visibly labeled fictional demonstration fixture, not a reviewed real-data release.

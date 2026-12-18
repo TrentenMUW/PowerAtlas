@@ -1,0 +1,27 @@
+{
+    "name": "Power Atlas",
+    "short_name": "Power Atlas",
+    "description": "Explore documented connections and inspect the evidence behind every step.",
+    "id": "./",
+    "start_url": "./",
+    "scope": "./",
+    "display": "standalone",
+    "orientation": "any",
+    "background_color": "#111315",
+    "theme_color": "#111315",
+    "categories": ["education", "reference"],
+    "icons": [
+        {
+            "src": "./app-icon.svg",
+            "sizes": "any",
+            "type": "image/svg+xml",
+            "purpose": "any"
+        },
+        {
+            "src": "./app-icon-maskable.svg",
+            "sizes": "any",
+            "type": "image/svg+xml",
+            "purpose": "maskable"
+        }
+    ]
+}

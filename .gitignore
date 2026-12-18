@@ -1,0 +1,23 @@
+# Dependencies and build output
+node_modules/
+dist/
+release/
+outputs/
+*.tsbuildinfo
+
+# Local QA scratch: browser profiles, screenshots, Playwright install
+work/
+
+# Compiled copies of TypeScript sources (they shadow the .ts files)
+src/**/*.js
+src/**/*.d.ts
+!src/vite-env.d.ts
+scripts/*.js
+scripts/*.d.ts
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log

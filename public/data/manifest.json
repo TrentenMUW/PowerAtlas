@@ -1,0 +1,15 @@
+{
+    "schemaVersion": "1.0.0",
+    "snapshotDate": "2026-12-18",
+    "builtAt": "2026-12-18T20:00:00Z",
+    "coveragePeriod": { "from": "2026-01-01", "to": "2026-12-18" },
+    "selectionMethod": "No public records released; real-data selection awaits human review.",
+    "rosterSourceIds": [],
+    "rankingSourceIds": [],
+    "approvedRecordCounts": { "people": 0, "organizations": 0, "events": 0, "relationships": 0, "citations": 0 },
+    "knownGaps": [
+        "No human-reviewed real records are included.",
+        "Official roster and technology wealth-ranking selection remain pending.",
+        "The application currently runs with an isolated fictional demonstration fixture."
+    ]
+}
