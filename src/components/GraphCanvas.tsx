@@ -76,7 +76,7 @@ export function GraphCanvas({ graph, selectedId, path, scaleByDegree, onSelectNo
             context.fillStyle = colorFor(item.node); context.fill();
             context.lineWidth = emphasised ? 3.5 : 1.5; context.strokeStyle = item.id === selected ? "#ffffff" : emphasised ? "#d7dbe0" : "#202428"; context.stroke();
             // Labels fade out when zoomed far out, except for the focused neighbourhood.
-            if (focusNodes?.has(item.id) || emphasised || (k >= 0.6 && (item.node.neighborCount >= labelDegree || k >= 1.6))) { context.fillStyle = "#e8eaed"; context.font = `${emphasised ? 600 : 400} ${12 / Math.max(k, 0.8)}px Inter, sans-serif`; context.textAlign = "center"; const labelY = item.y + radius + 16 / Math.max(k, 0.8); context.lineJoin = "round"; context.lineWidth = 4 / Math.max(k, 0.8); context.strokeStyle = "#121416"; context.strokeText(item.node.entity.displayName, item.x, labelY); context.fillText(item.node.entity.displayName, item.x, labelY); }
+            if (focusNodes?.has(item.id) || emphasised || (k >= 0.3 && item.node.neighborCount >= labelDegree) || k >= 1.2) { context.fillStyle = "#e8eaed"; context.font = `${emphasised ? 600 : 400} ${12 / Math.max(k, 0.6)}px Inter, sans-serif`; context.textAlign = "center"; const labelY = item.y + radius + 16 / Math.max(k, 0.6); context.lineJoin = "round"; context.lineWidth = 4 / Math.max(k, 0.6); context.strokeStyle = "#121416"; context.strokeText(item.node.entity.displayName, item.x, labelY); context.fillText(item.node.entity.displayName, item.x, labelY); }
         }
         context.globalAlpha = 1;
     };
@@ -116,7 +116,7 @@ export function GraphCanvas({ graph, selectedId, path, scaleByDegree, onSelectNo
             return { id: node.id, node, x: (anchor?.x ?? 0) + Math.cos(angle) * spread, y: (anchor?.y ?? 0) + Math.sin(angle) * spread };
         });
         const degrees = graph.nodes.map((node) => node.neighborCount).sort((a, b) => b - a);
-        labelThreshold.current = degrees.length > 60 ? Math.max(1, degrees[39]) : 0;
+        labelThreshold.current = degrees.length > 60 ? Math.max(1, degrees[29]) : 0;
         simulation.current?.stop();
         const sim = forceSimulation(nodes.current)
             .force("link", forceLink<PositionedNode, { source: string; target: string }>(graph.edges.map((edge) => ({ source: edge.source, target: edge.target }))).id((node) => node.id).distance(115))
