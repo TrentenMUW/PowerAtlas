@@ -5,15 +5,30 @@ export const categoryColors: [categoryId: string, color: string][] = [
     ["executive", "#d7b55b"],
     ["governor", "#ef8f6b"],
     ["senator", "#5ec8d8"],
+    ["representative", "#7dd3fc"],
     ["staff", "#6ea8fe"],
     ["cabinet", "#a78bfa"],
-    ["billionaire", "#61c78b"],
-    ["ceo", "#f472b6"]
+    ["justice", "#e5e7eb"],
+    ["regulator", "#94a3b8"],
+    ["family", "#e879f9"],
+    ["donor", "#f59e0b"],
+    ["media", "#2dd4bf"],
+    ["tech", "#818cf8"],
+    ["finance", "#fb923c"],
+    ["ceo", "#f472b6"],
+    ["advocacy", "#a3e635"],
+    ["billionaire", "#61c78b"]
 ];
+const colorById = new Map(categoryColors);
+
+/** The display group that decides a node's colour: the first group listed in the person's own record. */
+export function primaryCategory(categories: string[]): string | undefined {
+    return categories.find((id) => colorById.has(id));
+}
 export const defaultNodeColor = "#8a929b";
 
 /** Display groups that hold public office: these people are coloured by party instead of by group. */
-export const governmentCategories = new Set(["executive", "governor", "senator", "cabinet", "staff"]);
+export const governmentCategories = new Set(["executive", "governor", "senator", "representative", "cabinet", "staff"]);
 
 /**
  * People in government take their party's colour (Republican red, Democratic blue).
@@ -22,7 +37,8 @@ export const governmentCategories = new Set(["executive", "governor", "senator",
 export function colorFor(node: GraphNode): string {
     const inGovernment = node.categories.some((id) => governmentCategories.has(id));
     const party = inGovernment && node.party ? partyColor(node.party.name) : undefined;
-    return party ?? categoryColors.find(([id]) => node.categories.includes(id))?.[1] ?? defaultNodeColor;
+    const group = primaryCategory(node.categories);
+    return party ?? (group ? colorById.get(group) : undefined) ?? defaultNodeColor;
 }
 
 export function edgeColor(type: string): string {

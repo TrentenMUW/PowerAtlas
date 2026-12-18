@@ -4,7 +4,7 @@ import { DetailPanel, type Selection } from "./components/DetailPanel";
 import { FilterPanel, defaultFilters } from "./components/FilterPanel";
 import { GraphCanvas } from "./components/GraphCanvas";
 import { neighborhood, partyAffiliations, projectGraph, shortestPath } from "./domain/graph";
-import { categoryColors, governmentCategories, partyColor } from "./components/palette";
+import { categoryColors, governmentCategories, partyColor, primaryCategory } from "./components/palette";
 import { searchSnapshot } from "./domain/search";
 import type { GraphFilters, ProjectedGraph } from "./domain/types";
 import { DefaultSnapshotRepository, type LoadedSnapshot } from "./data/repository";
@@ -68,7 +68,8 @@ export default function App() {
             const party = categories.some((id) => governmentCategories.has(id)) ? parties.partyOf.get(entity.id) : undefined;
             const color = party ? partyColor(party.name) : undefined;
             if (party && color) { entries.set(party.id, { id: party.id, color, label: party.name.replace(/ Party$/, "") }); continue; }
-            const group = categoryColors.find(([id]) => categories.includes(id));
+            const groupId = primaryCategory(categories);
+            const group = groupId ? categoryColors.find(([id]) => id === groupId) : undefined;
             if (group) entries.set(group[0], { id: group[0], color: group[1], label: snapshot.categories.find((item) => item.id === group[0])?.label ?? group[0] });
         }
         return [...entries.values()].sort((a, b) => a.label.localeCompare(b.label));
