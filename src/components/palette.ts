@@ -7,7 +7,8 @@ export const categoryColors: [categoryId: string, color: string][] = [
     ["senator", "#5ec8d8"],
     ["staff", "#6ea8fe"],
     ["cabinet", "#a78bfa"],
-    ["billionaire", "#61c78b"]
+    ["billionaire", "#61c78b"],
+    ["ceo", "#f472b6"]
 ];
 export const defaultNodeColor = "#8a929b";
 
