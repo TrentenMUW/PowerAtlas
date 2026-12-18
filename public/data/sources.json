@@ -810,5 +810,1874 @@
         "url": "https://en.wikipedia.org/wiki/David_Cordani",
         "sourceType": "encyclopedia",
         "accessedAt": "2026-12-18T23:00:00Z"
+    },
+    {
+        "id": "src-whitehouse-cabinet-2026-12",
+        "title": "The Cabinet",
+        "publisher": "The White House",
+        "url": "https://www.whitehouse.gov/administration/cabinet/",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "official"
+    },
+    {
+        "id": "src-bgov-schatz-whip-2026",
+        "title": "Sen. Brian Schatz elected unanimously as next Democratic whip",
+        "publisher": "Bloomberg Government",
+        "url": "https://news.bgov.com/bloomberg-government-news/sen-brian-schatz-elected-unanimously-as-next-democratic-whip",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "news",
+        "publishedAt": "2026-12-01"
+    },
+    {
+        "id": "src-wgbh-schumer-leader-2026",
+        "title": "Schumer reelected Democratic leader",
+        "publisher": "GBH News (AP)",
+        "url": "https://www.wgbh.org/news/politics/2026-12-01/schumer-reelected-democratic-leader-markey-reveals-he-voted-for-rival-van-hollen",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "news",
+        "publishedAt": "2026-12-01"
+    },
+    {
+        "id": "src-cbs-thune-reelected-2026",
+        "title": "Thune reelected as Senate GOP leader after brutal midterm losses",
+        "publisher": "CBS News",
+        "url": "https://cbsnews.com/news/john-thune-reelected-senate-republican-leader",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "news",
+        "publishedAt": "2026-11-10"
+    },
+    {
+        "id": "src-ap-jordan-house-gop-leader-2026",
+        "title": "Senate Republicans vote to keep Thune as leader; Rep. Jordan elected GOP House minority leader",
+        "publisher": "Associated Press (via ABC7)",
+        "url": "https://abc7.com/story/senate-republicans-vote-keep-thune-leader-steep-election-losses/20030978/",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "news",
+        "publishedAt": "2026-11-10"
+    },
+    {
+        "id": "src-ibtimes-house-majority-2026",
+        "title": "Democrats win largest House majority since 1992",
+        "publisher": "International Business Times",
+        "url": "https://www.ibtimes.com/democrats-largest-house-majority-since-1992-trump-3810077",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "news",
+        "publishedAt": "2026-11-18"
+    },
+    {
+        "id": "src-aljazeera-warsh-confirmed-2026",
+        "title": "Kevin Warsh confirmed as new US Federal Reserve chair",
+        "publisher": "Al Jazeera",
+        "url": "https://www.aljazeera.com/economy/2026/5/13/kevin-warsh-confirmed-as-new-us-federal-reserve-chair-amid-controversy",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "news",
+        "publishedAt": "2026-05-13"
+    },
+    {
+        "id": "src-fox2-michigan-results-2026",
+        "title": "Who won Michigan elections? See race results here",
+        "publisher": "FOX 2 Detroit (AP results)",
+        "url": "https://fox2detroit.com/news/election-2026-michigan-results-who-won",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "news",
+        "publishedAt": "2026-11-04"
+    },
+    {
+        "id": "src-cbs-damaro-disney-ceo-2026",
+        "title": "Who is Josh D'Amaro, the new CEO of Disney?",
+        "publisher": "CBS News",
+        "url": "https://www.cbsnews.com/news/who-is-josh-damaro-disney-ceo-bob-iger-successor",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "news",
+        "publishedAt": "2026-03-18"
+    },
+    {
+        "id": "src-fortune-power-moves-2026-11-13",
+        "title": "Fortune 500 Power Moves (Oct 31–Nov 13, 2026)",
+        "publisher": "Fortune",
+        "url": "https://fortune.com/2026/11/13/fortune-500-power-moves-oct-31-nov-13/",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "news",
+        "publishedAt": "2026-11-13"
+    },
+    {
+        "id": "src-aol-patel-wiles-2026",
+        "title": "FBI fires a dozen after Biden-era subpoenas of Patel, Wiles come to light",
+        "publisher": "Fox News (via AOL)",
+        "url": "https://www.aol.com/articles/fbi-fires-dozen-biden-era-214745197.html",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "news",
+        "publishedAt": "2026-02-27"
+    },
+    {
+        "id": "src-kpbs-governors-history-2026",
+        "title": "These 10 candidates for governor made history in the 2026 election",
+        "publisher": "KPBS (NPR)",
+        "url": "https://www.kpbs.org/news/politics/2026/11/04/these-10-candidates-for-governor-made-history-in-the-2026-election",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "news",
+        "publishedAt": "2026-11-04"
+    },
+    {
+        "id": "src-abqjournal-senate-2026",
+        "title": "Democrats win US Senate, ending Republican dominance",
+        "publisher": "Albuquerque Journal (AP)",
+        "url": "https://www.abqjournal.com/news/democrats-win-us-senate-ending-republican-dominance-by-harnessing-voters-frustration-with-trump/3155283",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "news",
+        "publishedAt": "2026-11-04"
+    },
+    {
+        "id": "src-nbcdfw-governors-2026",
+        "title": "Democrats capture governorships in Texas and other GOP-controlled states",
+        "publisher": "NBC DFW (AP)",
+        "url": "https://www.nbcdfw.com/elections/democrats-capture-governorships-in-texas-and-other-gop-controlled-states-in-rebuke-to-republicans/4101337/",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "news",
+        "publishedAt": "2026-11-04"
+    },
+    {
+        "id": "src-wiki-united-states-house-of-representatives",
+        "title": "United States House of Representatives — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/United_States_House_of_Representatives",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-united-states-department-of-state",
+        "title": "United States Department of State — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/United_States_Department_of_State",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-united-states-department-of-the-treasury",
+        "title": "United States Department of the Treasury — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/United_States_Department_of_the_Treasury",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-united-states-department-of-defense",
+        "title": "United States Department of Defense — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/United_States_Department_of_Defense",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-united-states-department-of-justice",
+        "title": "United States Department of Justice — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/United_States_Department_of_Justice",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-united-states-department-of-the-interior",
+        "title": "United States Department of the Interior — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/United_States_Department_of_the_Interior",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-united-states-department-of-agriculture",
+        "title": "United States Department of Agriculture — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/United_States_Department_of_Agriculture",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-united-states-department-of-commerce",
+        "title": "United States Department of Commerce — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/United_States_Department_of_Commerce",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-united-states-department-of-labor",
+        "title": "United States Department of Labor — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/United_States_Department_of_Labor",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-united-states-department-of-health-and-human-services",
+        "title": "United States Department of Health and Human Services — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/United_States_Department_of_Health_and_Human_Services",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-united-states-department-of-housing-and-urban-development",
+        "title": "United States Department of Housing and Urban Development — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/United_States_Department_of_Housing_and_Urban_Development",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-united-states-department-of-transportation",
+        "title": "United States Department of Transportation — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/United_States_Department_of_Transportation",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-united-states-department-of-energy",
+        "title": "United States Department of Energy — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/United_States_Department_of_Energy",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-united-states-department-of-education",
+        "title": "United States Department of Education — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/United_States_Department_of_Education",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-united-states-department-of-veterans-affairs",
+        "title": "United States Department of Veterans Affairs — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/United_States_Department_of_Veterans_Affairs",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-united-states-department-of-homeland-security",
+        "title": "United States Department of Homeland Security — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/United_States_Department_of_Homeland_Security",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-director-of-national-intelligence",
+        "title": "Director of National Intelligence — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Director_of_National_Intelligence",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-central-intelligence-agency",
+        "title": "Central Intelligence Agency — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Central_Intelligence_Agency",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-office-of-management-and-budget",
+        "title": "Office of Management and Budget — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Office_of_Management_and_Budget",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-office-of-the-united-states-trade-representative",
+        "title": "Office of the United States Trade Representative — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Office_of_the_United_States_Trade_Representative",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-united-states-environmental-protection-agency",
+        "title": "United States Environmental Protection Agency — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/United_States_Environmental_Protection_Agency",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-small-business-administration",
+        "title": "Small Business Administration — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Small_Business_Administration",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-federal-bureau-of-investigation",
+        "title": "Federal Bureau of Investigation — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Federal_Bureau_of_Investigation",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-united-states-mission-to-the-united-nations",
+        "title": "United States Mission to the United Nations — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/United_States_Mission_to_the_United_Nations",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-supreme-court-of-the-united-states",
+        "title": "Supreme Court of the United States — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Supreme_Court_of_the_United_States",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-federal-reserve",
+        "title": "Federal Reserve — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Federal_Reserve",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-federal-communications-commission",
+        "title": "Federal Communications Commission — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Federal_Communications_Commission",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-affinity-partners",
+        "title": "Affinity Partners — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Affinity_Partners",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-thrive-capital",
+        "title": "Thrive Capital — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Thrive_Capital",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-maga-inc",
+        "title": "MAGA Inc. — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/MAGA_Inc.",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-senate-leadership-fund",
+        "title": "Senate Leadership Fund — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Senate_Leadership_Fund",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-congressional-leadership-fund",
+        "title": "Congressional Leadership Fund — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Congressional_Leadership_Fund",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-future-forward-pac",
+        "title": "Future Forward PAC — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Future_Forward_PAC",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-americans-for-prosperity",
+        "title": "Americans for Prosperity — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Americans_for_Prosperity",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-open-society-foundations",
+        "title": "Open Society Foundations — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Open_Society_Foundations",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-fairshake",
+        "title": "Fairshake — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Fairshake",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-club-for-growth",
+        "title": "Club for Growth — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Club_for_Growth",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-restoration-pac",
+        "title": "Restoration PAC — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Restoration_PAC",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-koch-industries",
+        "title": "Koch Industries — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Koch_Industries",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-palantir-technologies",
+        "title": "Palantir Technologies — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Palantir_Technologies",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-founders-fund",
+        "title": "Founders Fund — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Founders_Fund",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-citadel-llc",
+        "title": "Citadel LLC — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Citadel_LLC",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-susquehanna-international-group",
+        "title": "Susquehanna International Group — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Susquehanna_International_Group",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-elliott-investment-management",
+        "title": "Elliott Investment Management — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Elliott_Investment_Management",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-andreessen-horowitz",
+        "title": "Andreessen Horowitz — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Andreessen_Horowitz",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-linkedin",
+        "title": "LinkedIn — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/LinkedIn",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-bloomberg-lp",
+        "title": "Bloomberg L.P. — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bloomberg_L.P.",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-fox-corporation",
+        "title": "Fox Corporation — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Fox_Corporation",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-news-corp",
+        "title": "News Corp — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/News_Corp",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-paramount-skydance",
+        "title": "Paramount Skydance — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Paramount_Skydance",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-comcast",
+        "title": "Comcast — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Comcast",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-the-walt-disney-company",
+        "title": "The Walt Disney Company — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/The_Walt_Disney_Company",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-los-angeles-times",
+        "title": "Los Angeles Times — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Los_Angeles_Times",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-the-new-york-times",
+        "title": "The New York Times — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/The_New_York_Times",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-cbs-news",
+        "title": "CBS News — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/CBS_News",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-openai",
+        "title": "OpenAI — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/OpenAI",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-nvidia",
+        "title": "Nvidia — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nvidia",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-anthropic",
+        "title": "Anthropic — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Anthropic",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-google-deepmind",
+        "title": "Google DeepMind — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Google_DeepMind",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-amd",
+        "title": "AMD — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/AMD",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-intel",
+        "title": "Intel — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Intel",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-softbank-group",
+        "title": "SoftBank Group — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/SoftBank_Group",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-blackrock",
+        "title": "BlackRock — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/BlackRock",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-blackstone-inc",
+        "title": "Blackstone Inc. — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Blackstone_Inc.",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-citigroup",
+        "title": "Citigroup — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Citigroup",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-goldman-sachs",
+        "title": "Goldman Sachs — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Goldman_Sachs",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-morgan-stanley",
+        "title": "Morgan Stanley — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Morgan_Stanley",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-bank-of-america",
+        "title": "Bank of America — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bank_of_America",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-bridgewater-associates",
+        "title": "Bridgewater Associates — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bridgewater_Associates",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-pershing-square-capital-management",
+        "title": "Pershing Square Capital Management — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pershing_Square_Capital_Management",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-soros-fund-management",
+        "title": "Soros Fund Management — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Soros_Fund_Management",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-cantor-fitzgerald",
+        "title": "Cantor Fitzgerald — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Cantor_Fitzgerald",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-mars-inc",
+        "title": "Mars Inc. — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mars_Inc.",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-interactive-brokers",
+        "title": "Interactive Brokers — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Interactive_Brokers",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-nike-inc",
+        "title": "Nike, Inc. — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nike,_Inc.",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-gates-foundation",
+        "title": "Gates Foundation — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gates_Foundation",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-heritage-foundation",
+        "title": "Heritage Foundation — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Heritage_Foundation",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-united-states-chamber-of-commerce",
+        "title": "United States Chamber of Commerce — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/United_States_Chamber_of_Commerce",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-afl–cio",
+        "title": "AFL–CIO — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/AFL–CIO",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-jd-vance",
+        "title": "JD Vance — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/JD_Vance",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-marco-rubio",
+        "title": "Marco Rubio — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Marco_Rubio",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-scott-bessent",
+        "title": "Scott Bessent — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Scott_Bessent",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-pete-hegseth",
+        "title": "Pete Hegseth — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pete_Hegseth",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-todd-blanche",
+        "title": "Todd Blanche — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Todd_Blanche",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-doug-burgum",
+        "title": "Doug Burgum — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Doug_Burgum",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-brooke-rollins",
+        "title": "Brooke Rollins — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Brooke_Rollins",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-howard-lutnick",
+        "title": "Howard Lutnick — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Howard_Lutnick",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-keith-sonderling",
+        "title": "Keith Sonderling — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Keith_Sonderling",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-robert-f-kennedy-jr",
+        "title": "Robert F. Kennedy Jr. — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Robert_F._Kennedy_Jr.",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-scott-turner-politician",
+        "title": "Scott Turner (politician) — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Scott_Turner_(politician)",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-sean-duffy",
+        "title": "Sean Duffy — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sean_Duffy",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-chris-wright-businessman",
+        "title": "Chris Wright (businessman) — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chris_Wright_(businessman)",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-linda-mcmahon",
+        "title": "Linda McMahon — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Linda_McMahon",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-doug-collins",
+        "title": "Doug Collins — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Doug_Collins",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-markwayne-mullin",
+        "title": "Markwayne Mullin — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Markwayne_Mullin",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-jay-clayton",
+        "title": "Jay Clayton — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jay_Clayton",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-john-ratcliffe",
+        "title": "John Ratcliffe — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/John_Ratcliffe",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-russ-vought",
+        "title": "Russ Vought — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Russ_Vought",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-jamieson-greer",
+        "title": "Jamieson Greer — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jamieson_Greer",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-lee-zeldin",
+        "title": "Lee Zeldin — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lee_Zeldin",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-kelly-loeffler",
+        "title": "Kelly Loeffler — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kelly_Loeffler",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-pam-bondi",
+        "title": "Pam Bondi — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pam_Bondi",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-tulsi-gabbard",
+        "title": "Tulsi Gabbard — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tulsi_Gabbard",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-susie-wiles",
+        "title": "Susie Wiles — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Susie_Wiles",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-stephen-miller",
+        "title": "Stephen Miller — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Stephen_Miller",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-kash-patel",
+        "title": "Kash Patel — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kash_Patel",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-mike-waltz",
+        "title": "Mike Waltz — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mike_Waltz",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-steve-witkoff",
+        "title": "Steve Witkoff — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Steve_Witkoff",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-tom-homan",
+        "title": "Tom Homan — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tom_Homan",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-david-sacks",
+        "title": "David Sacks — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/David_Sacks",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-donald-trump-jr",
+        "title": "Donald Trump Jr. — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Donald_Trump_Jr.",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-eric-trump",
+        "title": "Eric Trump — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Eric_Trump",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-lara-trump",
+        "title": "Lara Trump — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lara_Trump",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-ivanka-trump",
+        "title": "Ivanka Trump — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ivanka_Trump",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-jared-kushner",
+        "title": "Jared Kushner — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jared_Kushner",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-melania-trump",
+        "title": "Melania Trump — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Melania_Trump",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-charles-kushner",
+        "title": "Charles Kushner — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Charles_Kushner",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-josh-kushner",
+        "title": "Josh Kushner — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Josh_Kushner",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-hakeem-jeffries",
+        "title": "Hakeem Jeffries — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hakeem_Jeffries",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-mike-johnson",
+        "title": "Mike Johnson — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mike_Johnson",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-jim-jordan",
+        "title": "Jim Jordan — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jim_Jordan",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-katherine-clark",
+        "title": "Katherine Clark — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Katherine_Clark",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-pete-aguilar",
+        "title": "Pete Aguilar — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pete_Aguilar",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-steve-scalise",
+        "title": "Steve Scalise — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Steve_Scalise",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-nancy-pelosi",
+        "title": "Nancy Pelosi — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nancy_Pelosi",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-john-thune",
+        "title": "John Thune — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/John_Thune",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-john-barrasso",
+        "title": "John Barrasso — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/John_Barrasso",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-mitch-mcconnell",
+        "title": "Mitch McConnell — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mitch_McConnell",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-brian-schatz",
+        "title": "Brian Schatz — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Brian_Schatz",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-john-roberts",
+        "title": "John Roberts — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/John_Roberts",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-clarence-thomas",
+        "title": "Clarence Thomas — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Clarence_Thomas",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-samuel-alito",
+        "title": "Samuel Alito — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Samuel_Alito",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-sonia-sotomayor",
+        "title": "Sonia Sotomayor — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sonia_Sotomayor",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-elena-kagan",
+        "title": "Elena Kagan — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Elena_Kagan",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-neil-gorsuch",
+        "title": "Neil Gorsuch — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Neil_Gorsuch",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-brett-kavanaugh",
+        "title": "Brett Kavanaugh — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Brett_Kavanaugh",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-amy-coney-barrett",
+        "title": "Amy Coney Barrett — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Amy_Coney_Barrett",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-ketanji-brown-jackson",
+        "title": "Ketanji Brown Jackson — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ketanji_Brown_Jackson",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-lisa-d-cook",
+        "title": "Lisa D. Cook — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lisa_D._Cook",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-michelle-bowman",
+        "title": "Michelle Bowman — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Michelle_Bowman",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-brendan-carr",
+        "title": "Brendan Carr — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Brendan_Carr",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-jerome-powell",
+        "title": "Jerome Powell — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jerome_Powell",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-peter-thiel",
+        "title": "Peter Thiel — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Peter_Thiel",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-ken-griffin",
+        "title": "Ken Griffin — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ken_Griffin",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-miriam-adelson",
+        "title": "Miriam Adelson — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Miriam_Adelson",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-timothy-mellon",
+        "title": "Timothy Mellon — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Timothy_Mellon",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-jeff-yass",
+        "title": "Jeff Yass — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jeff_Yass",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-charles-koch",
+        "title": "Charles Koch — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Charles_Koch",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-richard-uihlein",
+        "title": "Richard Uihlein — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Richard_Uihlein",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-paul-singer",
+        "title": "Paul Singer — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Paul_Singer",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-george-soros",
+        "title": "George Soros — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/George_Soros",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-alex-soros",
+        "title": "Alex Soros — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Alex_Soros",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-reid-hoffman",
+        "title": "Reid Hoffman — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Reid_Hoffman",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-michael-bloomberg",
+        "title": "Michael Bloomberg — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Michael_Bloomberg",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-dustin-moskovitz",
+        "title": "Dustin Moskovitz — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Dustin_Moskovitz",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-marc-andreessen",
+        "title": "Marc Andreessen — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Marc_Andreessen",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-ben-horowitz",
+        "title": "Ben Horowitz — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ben_Horowitz",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-stephen-schwarzman",
+        "title": "Stephen Schwarzman — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Stephen_Schwarzman",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-rupert-murdoch",
+        "title": "Rupert Murdoch — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rupert_Murdoch",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-lachlan-murdoch",
+        "title": "Lachlan Murdoch — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lachlan_Murdoch",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-david-ellison",
+        "title": "David Ellison — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/David_Ellison",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-brian-l-roberts",
+        "title": "Brian L. Roberts — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Brian_L._Roberts",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-patrick-soon-shiong",
+        "title": "Patrick Soon-Shiong — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Patrick_Soon-Shiong",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-a-g-sulzberger",
+        "title": "A. G. Sulzberger — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/A._G._Sulzberger",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-bari-weiss",
+        "title": "Bari Weiss — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bari_Weiss",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-sam-altman",
+        "title": "Sam Altman — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sam_Altman",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-jensen-huang",
+        "title": "Jensen Huang — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jensen_Huang",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-dario-amodei",
+        "title": "Dario Amodei — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Dario_Amodei",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-demis-hassabis",
+        "title": "Demis Hassabis — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Demis_Hassabis",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-alex-karp",
+        "title": "Alex Karp — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Alex_Karp",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-lisa-su",
+        "title": "Lisa Su — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lisa_Su",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-lip-bu-tan",
+        "title": "Lip-Bu Tan — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lip-Bu_Tan",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-masayoshi-son",
+        "title": "Masayoshi Son — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Masayoshi_Son",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-mustafa-suleyman",
+        "title": "Mustafa Suleyman — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mustafa_Suleyman",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-larry-fink",
+        "title": "Larry Fink — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Larry_Fink",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-jane-fraser",
+        "title": "Jane Fraser — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jane_Fraser",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-david-m-solomon",
+        "title": "David M. Solomon — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/David_M._Solomon",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-ted-pick",
+        "title": "Ted Pick — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ted_Pick",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-brian-moynihan",
+        "title": "Brian Moynihan — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Brian_Moynihan",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-ray-dalio",
+        "title": "Ray Dalio — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ray_Dalio",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-bill-ackman",
+        "title": "Bill Ackman — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bill_Ackman",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-brian-kemp",
+        "title": "Brian Kemp — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Brian_Kemp",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-keisha-lance-bottoms",
+        "title": "Keisha Lance Bottoms — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Keisha_Lance_Bottoms",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-jon-ossoff",
+        "title": "Jon Ossoff — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jon_Ossoff",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-raphael-warnock",
+        "title": "Raphael Warnock — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Raphael_Warnock",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-josh-stein",
+        "title": "Josh Stein — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Josh_Stein",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-ted-budd",
+        "title": "Ted Budd — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ted_Budd",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-thom-tillis",
+        "title": "Thom Tillis — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Thom_Tillis",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-roy-cooper",
+        "title": "Roy Cooper — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Roy_Cooper",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-gretchen-whitmer",
+        "title": "Gretchen Whitmer — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gretchen_Whitmer",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-jocelyn-benson",
+        "title": "Jocelyn Benson — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jocelyn_Benson",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-elissa-slotkin",
+        "title": "Elissa Slotkin — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Elissa_Slotkin",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-gary-peters",
+        "title": "Gary Peters — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gary_Peters",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-abdul-el-sayed",
+        "title": "Abdul El-Sayed — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Abdul_El-Sayed",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-mikie-sherrill",
+        "title": "Mikie Sherrill — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mikie_Sherrill",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-cory-booker",
+        "title": "Cory Booker — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Cory_Booker",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-andy-kim-politician",
+        "title": "Andy Kim (politician) — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Andy_Kim_(politician)",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-abigail-spanberger",
+        "title": "Abigail Spanberger — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Abigail_Spanberger",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-mark-warner",
+        "title": "Mark Warner — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mark_Warner",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-tim-kaine",
+        "title": "Tim Kaine — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tim_Kaine",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-bob-ferguson-politician",
+        "title": "Bob Ferguson (politician) — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bob_Ferguson_(politician)",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-patty-murray",
+        "title": "Patty Murray — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Patty_Murray",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-maria-cantwell",
+        "title": "Maria Cantwell — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Maria_Cantwell",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-katie-hobbs",
+        "title": "Katie Hobbs — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Katie_Hobbs",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-mark-kelly",
+        "title": "Mark Kelly — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mark_Kelly",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-ruben-gallego",
+        "title": "Ruben Gallego — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ruben_Gallego",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-alice-walton",
+        "title": "Alice Walton — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Alice_Walton",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-jim-walton",
+        "title": "Jim Walton — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jim_Walton",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-julia-koch",
+        "title": "Julia Koch — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Julia_Koch",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-jacqueline-mars",
+        "title": "Jacqueline Mars — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jacqueline_Mars",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-thomas-peterffy",
+        "title": "Thomas Peterffy — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Thomas_Peterffy",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-mackenzie-scott",
+        "title": "MacKenzie Scott — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/MacKenzie_Scott",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-phil-knight",
+        "title": "Phil Knight — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Phil_Knight",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-eric-schmidt",
+        "title": "Eric Schmidt — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Eric_Schmidt",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-bill-gates",
+        "title": "Bill Gates — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bill_Gates",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-kevin-roberts-political-strategist",
+        "title": "Kevin Roberts (political strategist) — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kevin_Roberts_(political_strategist)",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-suzanne-clark",
+        "title": "Suzanne Clark — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Suzanne_Clark",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-liz-shuler",
+        "title": "Liz Shuler — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Liz_Shuler",
+        "accessedAt": "2026-12-18T23:30:00Z",
+        "sourceType": "encyclopedia"
     }
 ]

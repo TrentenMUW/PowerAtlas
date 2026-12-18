@@ -166,5 +166,31 @@
             ]
         ],
         "definition": "Joint ticket (e.g. governor and lieutenant governor). Evidence: ballot listing or certified result."
+    },
+    {
+        "id": "nominated",
+        "label": "nominated",
+        "inverseLabel": "nominated by",
+        "directed": true,
+        "allowedEndpointKinds": [
+            [
+                "person",
+                "person"
+            ]
+        ],
+        "definition": "Nominated the other person to a Senate-confirmed office (justices, Fed governors). Evidence: nomination record."
+    },
+    {
+        "id": "employed_by",
+        "label": "worked at",
+        "inverseLabel": "employed",
+        "directed": true,
+        "allowedEndpointKinds": [
+            [
+                "person",
+                "organization"
+            ]
+        ],
+        "definition": "Held a job below the top role. Evidence: official biography or filing."
     }
 ]

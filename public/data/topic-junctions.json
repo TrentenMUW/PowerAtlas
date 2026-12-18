@@ -25,9 +25,24 @@
         "eventId": "event-2026-10-23-trump-donalds-rally"
     },
     {
+        "id": "rel-alphabet-owns-deepmind:topic:ai",
+        "topicId": "ai",
+        "relationshipId": "rel-alphabet-owns-deepmind"
+    },
+    {
         "id": "rel-amazon-donated-inaugural:topic:elections",
         "topicId": "elections",
         "relationshipId": "rel-amazon-donated-inaugural"
+    },
+    {
+        "id": "rel-amazon-stake-anthropic:topic:ai",
+        "topicId": "ai",
+        "relationshipId": "rel-amazon-stake-anthropic"
+    },
+    {
+        "id": "rel-ben-horowitz-donated-to-fairshake:topic:elections",
+        "topicId": "elections",
+        "relationshipId": "rel-ben-horowitz-donated-to-fairshake"
     },
     {
         "id": "rel-bezos-founded-blue-origin:topic:space",
@@ -45,9 +60,99 @@
         "relationshipId": "rel-brin-board-alphabet"
     },
     {
+        "id": "rel-colette-kress-leads-nvidia:topic:ai",
+        "topicId": "ai",
+        "relationshipId": "rel-colette-kress-leads-nvidia"
+    },
+    {
+        "id": "rel-dario-amodei-founded-anthropic:topic:ai",
+        "topicId": "ai",
+        "relationshipId": "rel-dario-amodei-founded-anthropic"
+    },
+    {
+        "id": "rel-dario-amodei-leads-anthropic:topic:ai",
+        "topicId": "ai",
+        "relationshipId": "rel-dario-amodei-leads-anthropic"
+    },
+    {
+        "id": "rel-demis-hassabis-founded-google-deepmind:topic:ai",
+        "topicId": "ai",
+        "relationshipId": "rel-demis-hassabis-founded-google-deepmind"
+    },
+    {
+        "id": "rel-demis-hassabis-leads-google-deepmind:topic:ai",
+        "topicId": "ai",
+        "relationshipId": "rel-demis-hassabis-leads-google-deepmind"
+    },
+    {
+        "id": "rel-dustin-moskovitz-donated-to-future-forward:topic:elections",
+        "topicId": "elections",
+        "relationshipId": "rel-dustin-moskovitz-donated-to-future-forward"
+    },
+    {
+        "id": "rel-jeff-yass-donated-to-club-for-growth:topic:elections",
+        "topicId": "elections",
+        "relationshipId": "rel-jeff-yass-donated-to-club-for-growth"
+    },
+    {
+        "id": "rel-jensen-huang-founded-nvidia:topic:ai",
+        "topicId": "ai",
+        "relationshipId": "rel-jensen-huang-founded-nvidia"
+    },
+    {
+        "id": "rel-jensen-huang-leads-nvidia:topic:ai",
+        "topicId": "ai",
+        "relationshipId": "rel-jensen-huang-leads-nvidia"
+    },
+    {
+        "id": "rel-ken-griffin-donated-to-congressional-leadership-fund:topic:elections",
+        "topicId": "elections",
+        "relationshipId": "rel-ken-griffin-donated-to-congressional-leadership-fund"
+    },
+    {
+        "id": "rel-ken-griffin-donated-to-senate-leadership-fund:topic:elections",
+        "topicId": "elections",
+        "relationshipId": "rel-ken-griffin-donated-to-senate-leadership-fund"
+    },
+    {
+        "id": "rel-koch-funds-afp:topic:elections",
+        "topicId": "elections",
+        "relationshipId": "rel-koch-funds-afp"
+    },
+    {
+        "id": "rel-lisa-su-leads-amd:topic:ai",
+        "topicId": "ai",
+        "relationshipId": "rel-lisa-su-leads-amd"
+    },
+    {
+        "id": "rel-marc-andreessen-donated-to-fairshake:topic:elections",
+        "topicId": "elections",
+        "relationshipId": "rel-marc-andreessen-donated-to-fairshake"
+    },
+    {
+        "id": "rel-masayoshi-son-leads-stargate:topic:ai",
+        "topicId": "ai",
+        "relationshipId": "rel-masayoshi-son-leads-stargate"
+    },
+    {
         "id": "rel-meta-donated-inaugural:topic:elections",
         "topicId": "elections",
         "relationshipId": "rel-meta-donated-inaugural"
+    },
+    {
+        "id": "rel-michael-bloomberg-donated-to-future-forward:topic:elections",
+        "topicId": "elections",
+        "relationshipId": "rel-michael-bloomberg-donated-to-future-forward"
+    },
+    {
+        "id": "rel-microsoft-stake-openai:topic:ai",
+        "topicId": "ai",
+        "relationshipId": "rel-microsoft-stake-openai"
+    },
+    {
+        "id": "rel-miriam-adelson-donated-to-maga-inc:topic:elections",
+        "topicId": "elections",
+        "relationshipId": "rel-miriam-adelson-donated-to-maga-inc"
     },
     {
         "id": "rel-musk-advises-trump:topic:government-efficiency",
@@ -58,6 +163,11 @@
         "id": "rel-musk-donated-america-pac:topic:elections",
         "topicId": "elections",
         "relationshipId": "rel-musk-donated-america-pac"
+    },
+    {
+        "id": "rel-musk-donated-maga-inc:topic:elections",
+        "topicId": "elections",
+        "relationshipId": "rel-musk-donated-maga-inc"
     },
     {
         "id": "rel-musk-founded-america-pac:topic:elections",
@@ -90,9 +200,54 @@
         "relationshipId": "rel-musk-owns-x"
     },
     {
+        "id": "rel-mustafa-suleyman-founded-google-deepmind:topic:ai",
+        "topicId": "ai",
+        "relationshipId": "rel-mustafa-suleyman-founded-google-deepmind"
+    },
+    {
+        "id": "rel-mustafa-suleyman-leads-microsoft:topic:ai",
+        "topicId": "ai",
+        "relationshipId": "rel-mustafa-suleyman-leads-microsoft"
+    },
+    {
+        "id": "rel-openai-owns-stargate:topic:ai",
+        "topicId": "ai",
+        "relationshipId": "rel-openai-owns-stargate"
+    },
+    {
         "id": "rel-oracle-stargate:topic:ai",
         "topicId": "ai",
         "relationshipId": "rel-oracle-stargate"
+    },
+    {
+        "id": "rel-paramount-owns-cbs-news:topic:media",
+        "topicId": "media",
+        "relationshipId": "rel-paramount-owns-cbs-news"
+    },
+    {
+        "id": "rel-paul-singer-donated-to-senate-leadership-fund:topic:elections",
+        "topicId": "elections",
+        "relationshipId": "rel-paul-singer-donated-to-senate-leadership-fund"
+    },
+    {
+        "id": "rel-richard-uihlein-donated-to-restoration-pac:topic:elections",
+        "topicId": "elections",
+        "relationshipId": "rel-richard-uihlein-donated-to-restoration-pac"
+    },
+    {
+        "id": "rel-sam-altman-founded-openai:topic:ai",
+        "topicId": "ai",
+        "relationshipId": "rel-sam-altman-founded-openai"
+    },
+    {
+        "id": "rel-sam-altman-leads-openai:topic:ai",
+        "topicId": "ai",
+        "relationshipId": "rel-sam-altman-leads-openai"
+    },
+    {
+        "id": "rel-softbank-owns-stargate:topic:ai",
+        "topicId": "ai",
+        "relationshipId": "rel-softbank-owns-stargate"
     },
     {
         "id": "rel-spacex-owns-xai:topic:ai",
@@ -103,6 +258,11 @@
         "id": "rel-spacex-owns-xai:topic:space",
         "topicId": "space",
         "relationshipId": "rel-spacex-owns-xai"
+    },
+    {
+        "id": "rel-timothy-mellon-donated-to-maga-inc:topic:elections",
+        "topicId": "elections",
+        "relationshipId": "rel-timothy-mellon-donated-to-maga-inc"
     },
     {
         "id": "rel-trump-owns-tmtg:topic:media",

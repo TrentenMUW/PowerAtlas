@@ -1,9 +1,29 @@
 [
     {
+        "entityId": "person-a-g-sulzberger",
+        "givenName": "Arthur Gregg",
+        "familyName": "Sulzberger"
+    },
+    {
+        "entityId": "person-abdul-el-sayed",
+        "givenName": "Abdul",
+        "familyName": "El-Sayed"
+    },
+    {
+        "entityId": "person-abigail-spanberger",
+        "givenName": "Abigail",
+        "familyName": "Spanberger"
+    },
+    {
         "entityId": "person-adam-schiff",
         "givenName": "Adam",
         "familyName": "Schiff",
         "birthDate": "1960-06-22"
+    },
+    {
+        "entityId": "person-alex-karp",
+        "givenName": "Alex",
+        "familyName": "Karp"
     },
     {
         "entityId": "person-alex-padilla",
@@ -12,14 +32,34 @@
         "birthDate": "1973-03-22"
     },
     {
+        "entityId": "person-alex-soros",
+        "givenName": "Alex",
+        "familyName": "Soros"
+    },
+    {
+        "entityId": "person-alice-walton",
+        "givenName": "Alice",
+        "familyName": "Walton"
+    },
+    {
         "entityId": "person-amy-acton",
         "givenName": "Amy",
         "familyName": "Acton"
     },
     {
+        "entityId": "person-amy-coney-barrett",
+        "givenName": "Amy",
+        "familyName": "Barrett"
+    },
+    {
         "entityId": "person-andy-jassy",
         "givenName": "Andrew",
         "familyName": "Jassy"
+    },
+    {
+        "entityId": "person-andy-kim",
+        "givenName": "Andy",
+        "familyName": "Kim"
     },
     {
         "entityId": "person-ashley-moody",
@@ -28,15 +68,75 @@
         "birthDate": "1975-03-28"
     },
     {
+        "entityId": "person-bari-weiss",
+        "givenName": "Bari",
+        "familyName": "Weiss"
+    },
+    {
+        "entityId": "person-ben-horowitz",
+        "givenName": "Ben",
+        "familyName": "Horowitz"
+    },
+    {
         "entityId": "person-bernie-moreno",
         "givenName": "Bernie",
         "familyName": "Moreno",
         "birthDate": "1967-02-14"
     },
     {
+        "entityId": "person-bill-ackman",
+        "givenName": "Bill",
+        "familyName": "Ackman"
+    },
+    {
+        "entityId": "person-bill-gates",
+        "givenName": "Bill",
+        "familyName": "Gates"
+    },
+    {
+        "entityId": "person-bob-ferguson",
+        "givenName": "Bob",
+        "familyName": "Ferguson"
+    },
+    {
+        "entityId": "person-brendan-carr",
+        "givenName": "Brendan",
+        "familyName": "Carr"
+    },
+    {
+        "entityId": "person-brett-kavanaugh",
+        "givenName": "Brett",
+        "familyName": "Kavanaugh"
+    },
+    {
+        "entityId": "person-brian-kemp",
+        "givenName": "Brian",
+        "familyName": "Kemp"
+    },
+    {
+        "entityId": "person-brian-moynihan",
+        "givenName": "Brian",
+        "familyName": "Moynihan"
+    },
+    {
+        "entityId": "person-brian-roberts",
+        "givenName": "Brian",
+        "familyName": "Roberts"
+    },
+    {
+        "entityId": "person-brian-schatz",
+        "givenName": "Brian",
+        "familyName": "Schatz"
+    },
+    {
         "entityId": "person-brian-tyler",
         "givenName": "Brian",
         "familyName": "Tyler"
+    },
+    {
+        "entityId": "person-brooke-rollins",
+        "givenName": "Brooke",
+        "familyName": "Rollins"
     },
     {
         "entityId": "person-byron-donalds",
@@ -45,10 +145,45 @@
         "birthDate": "1978-10-28"
     },
     {
+        "entityId": "person-charles-koch",
+        "givenName": "Charles",
+        "familyName": "Koch"
+    },
+    {
+        "entityId": "person-charles-kushner",
+        "givenName": "Charles",
+        "familyName": "Kushner"
+    },
+    {
+        "entityId": "person-chris-wright",
+        "givenName": "Chris",
+        "familyName": "Wright"
+    },
+    {
         "entityId": "person-chuck-schumer",
         "givenName": "Chuck",
         "familyName": "Schumer",
         "birthDate": "1950-11-23"
+    },
+    {
+        "entityId": "person-clarence-thomas",
+        "givenName": "Clarence",
+        "familyName": "Thomas"
+    },
+    {
+        "entityId": "person-colette-kress",
+        "givenName": "Colette",
+        "familyName": "Kress"
+    },
+    {
+        "entityId": "person-cory-booker",
+        "givenName": "Cory",
+        "familyName": "Booker"
+    },
+    {
+        "entityId": "person-dario-amodei",
+        "givenName": "Dario",
+        "familyName": "Amodei"
     },
     {
         "entityId": "person-darren-woods",
@@ -67,9 +202,29 @@
         "familyName": "Cordani"
     },
     {
+        "entityId": "person-david-ellison",
+        "givenName": "David",
+        "familyName": "Ellison"
+    },
+    {
         "entityId": "person-david-joyner",
         "givenName": "David",
         "familyName": "Joyner"
+    },
+    {
+        "entityId": "person-david-sacks",
+        "givenName": "David",
+        "familyName": "Sacks"
+    },
+    {
+        "entityId": "person-david-solomon",
+        "givenName": "David",
+        "familyName": "Solomon"
+    },
+    {
+        "entityId": "person-demis-hassabis",
+        "givenName": "Demis",
+        "familyName": "Hassabis"
     },
     {
         "entityId": "person-dick-durbin",
@@ -84,16 +239,66 @@
         "birthDate": "1946-06-14"
     },
     {
+        "entityId": "person-donald-trump-jr",
+        "givenName": "Donald",
+        "familyName": "Jr."
+    },
+    {
+        "entityId": "person-doug-burgum",
+        "givenName": "Doug",
+        "familyName": "Burgum"
+    },
+    {
+        "entityId": "person-doug-collins",
+        "givenName": "Doug",
+        "familyName": "Collins"
+    },
+    {
+        "entityId": "person-dustin-moskovitz",
+        "givenName": "Dustin",
+        "familyName": "Moskovitz"
+    },
+    {
+        "entityId": "person-elena-kagan",
+        "givenName": "Elena",
+        "familyName": "Kagan"
+    },
+    {
+        "entityId": "person-elissa-slotkin",
+        "givenName": "Elissa",
+        "familyName": "Slotkin"
+    },
+    {
         "entityId": "person-elon-musk",
         "givenName": "Elon",
         "familyName": "Musk",
         "birthDate": "1971-06-28"
     },
     {
+        "entityId": "person-eric-schmidt",
+        "givenName": "Eric",
+        "familyName": "Schmidt"
+    },
+    {
+        "entityId": "person-eric-trump",
+        "givenName": "Eric",
+        "familyName": "Trump"
+    },
+    {
+        "entityId": "person-gary-peters",
+        "givenName": "Gary",
+        "familyName": "Peters"
+    },
+    {
         "entityId": "person-gavin-newsom",
         "givenName": "Gavin",
         "familyName": "Newsom",
         "birthDate": "1967-10-10"
+    },
+    {
+        "entityId": "person-george-soros",
+        "givenName": "George",
+        "familyName": "Soros"
     },
     {
         "entityId": "person-gina-hinojosa",
@@ -112,6 +317,31 @@
         "familyName": "Abel"
     },
     {
+        "entityId": "person-gretchen-whitmer",
+        "givenName": "Gretchen",
+        "familyName": "Whitmer"
+    },
+    {
+        "entityId": "person-hakeem-jeffries",
+        "givenName": "Hakeem",
+        "familyName": "Jeffries"
+    },
+    {
+        "entityId": "person-howard-lutnick",
+        "givenName": "Howard",
+        "familyName": "Lutnick"
+    },
+    {
+        "entityId": "person-ivanka-trump",
+        "givenName": "Ivanka",
+        "familyName": "Trump"
+    },
+    {
+        "entityId": "person-jacqueline-mars",
+        "givenName": "Jacqueline",
+        "familyName": "Mars"
+    },
+    {
         "entityId": "person-james-talarico",
         "givenName": "James",
         "familyName": "Talarico"
@@ -122,9 +352,29 @@
         "familyName": "Dimon"
     },
     {
+        "entityId": "person-jamieson-greer",
+        "givenName": "Jamieson",
+        "familyName": "Greer"
+    },
+    {
+        "entityId": "person-jane-fraser",
+        "givenName": "Jane",
+        "familyName": "Fraser"
+    },
+    {
+        "entityId": "person-jared-kushner",
+        "givenName": "Jared",
+        "familyName": "Kushner"
+    },
+    {
         "entityId": "person-jason-hollar",
         "givenName": "Jason",
         "familyName": "Hollar"
+    },
+    {
+        "entityId": "person-jay-clayton",
+        "givenName": "Jay",
+        "familyName": "Clayton"
     },
     {
         "entityId": "person-jb-pritzker",
@@ -133,10 +383,50 @@
         "birthDate": "1965-01-19"
     },
     {
+        "entityId": "person-jd-vance",
+        "givenName": "JD",
+        "familyName": "Vance"
+    },
+    {
         "entityId": "person-jeff-bezos",
         "givenName": "Jeff",
         "familyName": "Bezos",
         "birthDate": "1964-01-12"
+    },
+    {
+        "entityId": "person-jeff-yass",
+        "givenName": "Jeff",
+        "familyName": "Yass"
+    },
+    {
+        "entityId": "person-jensen-huang",
+        "givenName": "Jensen",
+        "familyName": "Huang"
+    },
+    {
+        "entityId": "person-jerome-powell",
+        "givenName": "Jerome",
+        "familyName": "Powell"
+    },
+    {
+        "entityId": "person-jim-jordan",
+        "givenName": "Jim",
+        "familyName": "Jordan"
+    },
+    {
+        "entityId": "person-jim-walton",
+        "givenName": "Jim",
+        "familyName": "Walton"
+    },
+    {
+        "entityId": "person-jocelyn-benson",
+        "givenName": "Jocelyn",
+        "familyName": "Benson"
+    },
+    {
+        "entityId": "person-john-barrasso",
+        "givenName": "John",
+        "familyName": "Barrasso"
     },
     {
         "entityId": "person-john-cornyn",
@@ -156,9 +446,24 @@
         "familyName": "Furner"
     },
     {
+        "entityId": "person-john-ratcliffe",
+        "givenName": "John",
+        "familyName": "Ratcliffe"
+    },
+    {
+        "entityId": "person-john-roberts",
+        "givenName": "John",
+        "familyName": "Roberts"
+    },
+    {
         "entityId": "person-john-ternus",
         "givenName": "John",
         "familyName": "Ternus"
+    },
+    {
+        "entityId": "person-john-thune",
+        "givenName": "John",
+        "familyName": "Thune"
     },
     {
         "entityId": "person-jon-husted",
@@ -167,15 +472,50 @@
         "birthDate": "1967-08-24"
     },
     {
+        "entityId": "person-jon-ossoff",
+        "givenName": "Jon",
+        "familyName": "Ossoff"
+    },
+    {
+        "entityId": "person-josh-d-amaro",
+        "givenName": "Josh",
+        "familyName": "D'Amaro"
+    },
+    {
+        "entityId": "person-josh-kushner",
+        "givenName": "Josh",
+        "familyName": "Kushner"
+    },
+    {
         "entityId": "person-josh-shapiro",
         "givenName": "Josh",
         "familyName": "Shapiro",
         "birthDate": "1973-06-20"
     },
     {
+        "entityId": "person-josh-stein",
+        "givenName": "Josh",
+        "familyName": "Stein"
+    },
+    {
+        "entityId": "person-julia-koch",
+        "givenName": "Julia",
+        "familyName": "Koch"
+    },
+    {
         "entityId": "person-juliana-stratton",
         "givenName": "Juliana",
         "familyName": "Stratton"
+    },
+    {
+        "entityId": "person-kash-patel",
+        "givenName": "Kash",
+        "familyName": "Patel"
+    },
+    {
+        "entityId": "person-katherine-clark",
+        "givenName": "Katherine",
+        "familyName": "Clark"
     },
     {
         "entityId": "person-kathy-hochul",
@@ -184,10 +524,60 @@
         "birthDate": "1958-08-27"
     },
     {
+        "entityId": "person-katie-hobbs",
+        "givenName": "Katie",
+        "familyName": "Hobbs"
+    },
+    {
+        "entityId": "person-keisha-lance-bottoms",
+        "givenName": "Keisha",
+        "familyName": "Bottoms"
+    },
+    {
+        "entityId": "person-keith-sonderling",
+        "givenName": "Keith",
+        "familyName": "Sonderling"
+    },
+    {
+        "entityId": "person-kelly-loeffler",
+        "givenName": "Kelly",
+        "familyName": "Loeffler"
+    },
+    {
+        "entityId": "person-ken-griffin",
+        "givenName": "Ken",
+        "familyName": "Griffin"
+    },
+    {
+        "entityId": "person-ketanji-brown-jackson",
+        "givenName": "Ketanji",
+        "familyName": "Jackson"
+    },
+    {
+        "entityId": "person-kevin-roberts",
+        "givenName": "Kevin",
+        "familyName": "Roberts"
+    },
+    {
+        "entityId": "person-kevin-warsh",
+        "givenName": "Kevin",
+        "familyName": "Warsh"
+    },
+    {
         "entityId": "person-kirsten-gillibrand",
         "givenName": "Kirsten",
         "familyName": "Gillibrand",
         "birthDate": "1966-12-09"
+    },
+    {
+        "entityId": "person-lachlan-murdoch",
+        "givenName": "Lachlan",
+        "familyName": "Murdoch"
+    },
+    {
+        "entityId": "person-lara-trump",
+        "givenName": "Lara",
+        "familyName": "Trump"
     },
     {
         "entityId": "person-larry-ellison",
@@ -196,10 +586,75 @@
         "birthDate": "1944-08-17"
     },
     {
+        "entityId": "person-larry-fink",
+        "givenName": "Larry",
+        "familyName": "Fink"
+    },
+    {
         "entityId": "person-larry-page",
         "givenName": "Larry",
         "familyName": "Page",
         "birthDate": "1973-03-26"
+    },
+    {
+        "entityId": "person-lee-zeldin",
+        "givenName": "Lee",
+        "familyName": "Zeldin"
+    },
+    {
+        "entityId": "person-linda-mcmahon",
+        "givenName": "Linda",
+        "familyName": "McMahon"
+    },
+    {
+        "entityId": "person-lip-bu-tan",
+        "givenName": "Lip-Bu",
+        "familyName": "Tan"
+    },
+    {
+        "entityId": "person-lisa-cook",
+        "givenName": "Lisa",
+        "familyName": "Cook"
+    },
+    {
+        "entityId": "person-lisa-su",
+        "givenName": "Lisa",
+        "familyName": "Su"
+    },
+    {
+        "entityId": "person-liz-shuler",
+        "givenName": "Liz",
+        "familyName": "Shuler"
+    },
+    {
+        "entityId": "person-mackenzie-scott",
+        "givenName": "MacKenzie",
+        "familyName": "Scott"
+    },
+    {
+        "entityId": "person-marc-andreessen",
+        "givenName": "Marc",
+        "familyName": "Andreessen"
+    },
+    {
+        "entityId": "person-marco-rubio",
+        "givenName": "Marco",
+        "familyName": "Rubio"
+    },
+    {
+        "entityId": "person-maria-cantwell",
+        "givenName": "Maria",
+        "familyName": "Cantwell"
+    },
+    {
+        "entityId": "person-mark-kelly",
+        "givenName": "Mark",
+        "familyName": "Kelly"
+    },
+    {
+        "entityId": "person-mark-warner",
+        "givenName": "Mark",
+        "familyName": "Warner"
     },
     {
         "entityId": "person-mark-zuckerberg",
@@ -208,16 +663,141 @@
         "birthDate": "1984-05-14"
     },
     {
+        "entityId": "person-markwayne-mullin",
+        "givenName": "Markwayne",
+        "familyName": "Mullin"
+    },
+    {
+        "entityId": "person-masayoshi-son",
+        "givenName": "Masayoshi",
+        "familyName": "Son"
+    },
+    {
+        "entityId": "person-melania-trump",
+        "givenName": "Melania",
+        "familyName": "Trump"
+    },
+    {
+        "entityId": "person-michael-bloomberg",
+        "givenName": "Michael",
+        "familyName": "Bloomberg"
+    },
+    {
         "entityId": "person-michael-dell",
         "givenName": "Michael",
         "familyName": "Dell",
         "birthDate": "1965-02-23"
     },
     {
+        "entityId": "person-michelle-bowman",
+        "givenName": "Michelle",
+        "familyName": "Bowman"
+    },
+    {
         "entityId": "person-mike-dewine",
         "givenName": "Mike",
         "familyName": "DeWine",
         "birthDate": "1947-01-05"
+    },
+    {
+        "entityId": "person-mike-johnson",
+        "givenName": "Mike",
+        "familyName": "Johnson"
+    },
+    {
+        "entityId": "person-mike-waltz",
+        "givenName": "Mike",
+        "familyName": "Waltz"
+    },
+    {
+        "entityId": "person-mikie-sherrill",
+        "givenName": "Mikie",
+        "familyName": "Sherrill"
+    },
+    {
+        "entityId": "person-miriam-adelson",
+        "givenName": "Miriam",
+        "familyName": "Adelson"
+    },
+    {
+        "entityId": "person-mitch-mcconnell",
+        "givenName": "Mitch",
+        "familyName": "McConnell"
+    },
+    {
+        "entityId": "person-mustafa-suleyman",
+        "givenName": "Mustafa",
+        "familyName": "Suleyman"
+    },
+    {
+        "entityId": "person-nancy-pelosi",
+        "givenName": "Nancy",
+        "familyName": "Pelosi"
+    },
+    {
+        "entityId": "person-neil-gorsuch",
+        "givenName": "Neil",
+        "familyName": "Gorsuch"
+    },
+    {
+        "entityId": "person-pam-bondi",
+        "givenName": "Pam",
+        "familyName": "Bondi"
+    },
+    {
+        "entityId": "person-patrick-soon-shiong",
+        "givenName": "Patrick",
+        "familyName": "Soon-Shiong"
+    },
+    {
+        "entityId": "person-patty-murray",
+        "givenName": "Patty",
+        "familyName": "Murray"
+    },
+    {
+        "entityId": "person-paul-singer",
+        "givenName": "Paul",
+        "familyName": "Singer"
+    },
+    {
+        "entityId": "person-pete-aguilar",
+        "givenName": "Pete",
+        "familyName": "Aguilar"
+    },
+    {
+        "entityId": "person-pete-hegseth",
+        "givenName": "Pete",
+        "familyName": "Hegseth"
+    },
+    {
+        "entityId": "person-peter-thiel",
+        "givenName": "Peter",
+        "familyName": "Thiel"
+    },
+    {
+        "entityId": "person-phil-knight",
+        "givenName": "Phil",
+        "familyName": "Knight"
+    },
+    {
+        "entityId": "person-raphael-warnock",
+        "givenName": "Raphael",
+        "familyName": "Warnock"
+    },
+    {
+        "entityId": "person-ray-dalio",
+        "givenName": "Ray",
+        "familyName": "Dalio"
+    },
+    {
+        "entityId": "person-reid-hoffman",
+        "givenName": "Reid",
+        "familyName": "Hoffman"
+    },
+    {
+        "entityId": "person-richard-uihlein",
+        "givenName": "Richard",
+        "familyName": "Uihlein"
     },
     {
         "entityId": "person-rick-scott",
@@ -230,6 +810,11 @@
         "givenName": "Rob",
         "familyName": "Walton",
         "birthDate": "1944-10-28"
+    },
+    {
+        "entityId": "person-robert-f-kennedy-jr",
+        "givenName": "Robert",
+        "familyName": "Jr."
     },
     {
         "entityId": "person-robert-mauch",
@@ -248,9 +833,54 @@
         "familyName": "Vachris"
     },
     {
+        "entityId": "person-roy-cooper",
+        "givenName": "Roy",
+        "familyName": "Cooper"
+    },
+    {
+        "entityId": "person-ruben-gallego",
+        "givenName": "Ruben",
+        "familyName": "Gallego"
+    },
+    {
+        "entityId": "person-rupert-murdoch",
+        "givenName": "Rupert",
+        "familyName": "Murdoch"
+    },
+    {
+        "entityId": "person-russ-vought",
+        "givenName": "Russ",
+        "familyName": "Vought"
+    },
+    {
+        "entityId": "person-sam-altman",
+        "givenName": "Sam",
+        "familyName": "Altman"
+    },
+    {
+        "entityId": "person-samuel-alito",
+        "givenName": "Samuel",
+        "familyName": "Alito"
+    },
+    {
         "entityId": "person-satya-nadella",
         "givenName": "Satya",
         "familyName": "Nadella"
+    },
+    {
+        "entityId": "person-scott-bessent",
+        "givenName": "Scott",
+        "familyName": "Bessent"
+    },
+    {
+        "entityId": "person-scott-turner",
+        "givenName": "Scott",
+        "familyName": "Turner"
+    },
+    {
+        "entityId": "person-sean-duffy",
+        "givenName": "Sean",
+        "familyName": "Duffy"
     },
     {
         "entityId": "person-sergey-brin",
@@ -265,9 +895,24 @@
         "birthDate": "1952-11-09"
     },
     {
+        "entityId": "person-sonia-sotomayor",
+        "givenName": "Sonia",
+        "familyName": "Sotomayor"
+    },
+    {
         "entityId": "person-stephen-hemsley",
         "givenName": "Stephen",
         "familyName": "Hemsley"
+    },
+    {
+        "entityId": "person-stephen-miller",
+        "givenName": "Stephen",
+        "familyName": "Miller"
+    },
+    {
+        "entityId": "person-stephen-schwarzman",
+        "givenName": "Stephen",
+        "familyName": "Schwarzman"
     },
     {
         "entityId": "person-steve-ballmer",
@@ -276,9 +921,29 @@
         "birthDate": "1956-03-24"
     },
     {
+        "entityId": "person-steve-scalise",
+        "givenName": "Steve",
+        "familyName": "Scalise"
+    },
+    {
+        "entityId": "person-steve-witkoff",
+        "givenName": "Steve",
+        "familyName": "Witkoff"
+    },
+    {
         "entityId": "person-sundar-pichai",
         "givenName": "Sundar",
         "familyName": "Pichai"
+    },
+    {
+        "entityId": "person-susie-wiles",
+        "givenName": "Susie",
+        "familyName": "Wiles"
+    },
+    {
+        "entityId": "person-suzanne-clark",
+        "givenName": "Suzanne",
+        "familyName": "Clark"
     },
     {
         "entityId": "person-tammy-duckworth",
@@ -287,10 +952,60 @@
         "birthDate": "1968-03-12"
     },
     {
+        "entityId": "person-ted-budd",
+        "givenName": "Ted",
+        "familyName": "Budd"
+    },
+    {
         "entityId": "person-ted-cruz",
         "givenName": "Ted",
         "familyName": "Cruz",
         "birthDate": "1970-12-22"
+    },
+    {
+        "entityId": "person-ted-pick",
+        "givenName": "Ted",
+        "familyName": "Pick"
+    },
+    {
+        "entityId": "person-thom-tillis",
+        "givenName": "Thom",
+        "familyName": "Tillis"
+    },
+    {
+        "entityId": "person-thomas-peterffy",
+        "givenName": "Thomas",
+        "familyName": "Peterffy"
+    },
+    {
+        "entityId": "person-tim-cook",
+        "givenName": "Tim",
+        "familyName": "Cook"
+    },
+    {
+        "entityId": "person-tim-kaine",
+        "givenName": "Tim",
+        "familyName": "Kaine"
+    },
+    {
+        "entityId": "person-timothy-mellon",
+        "givenName": "Timothy",
+        "familyName": "Mellon"
+    },
+    {
+        "entityId": "person-todd-blanche",
+        "givenName": "Todd",
+        "familyName": "Blanche"
+    },
+    {
+        "entityId": "person-tom-homan",
+        "givenName": "Tom",
+        "familyName": "Homan"
+    },
+    {
+        "entityId": "person-tulsi-gabbard",
+        "givenName": "Tulsi",
+        "familyName": "Gabbard"
     },
     {
         "entityId": "person-warren-buffett",

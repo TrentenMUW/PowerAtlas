@@ -1,27 +1,31 @@
 {
     "schemaVersion": "1.0.0",
     "snapshotDate": "2026-12-18",
-    "builtAt": "2026-12-18T23:05:27.177Z",
+    "builtAt": "2026-12-18T23:12:54.092Z",
     "coveragePeriod": {
         "from": "1965-01-01",
         "to": "2026-12-18"
     },
-    "selectionMethod": "The sitting U.S. president; the 10 richest Americans on Forbes' real-time ranking as of December 1, 2026; and, for the 7 most populous states (Census Vintage 2025), the sitting governors and U.S. senators plus those elected in November 2026 who take office in January 2027; and the CEOs of the 15 largest companies on the 2026 Fortune 500 (by revenue), as of December 2026; and the CEOs of the 15 largest companies on the 2026 Fortune 500 (by revenue), as of December 2026.",
+    "selectionMethod": "The U.S. president and vice president; the Cabinet and senior White House staff; congressional leadership; the Supreme Court and Federal Reserve; the 10 richest Americans (Forbes, Dec 1, 2026) plus other Forbes-listed billionaires; the CEOs of the 15 largest Fortune 500 companies (2026); governors and U.S. senators (sitting and elected in 2026) for the 7 most populous states and 7 more large states; and selected donors, media, AI, finance and advocacy leaders.",
     "rosterSourceIds": [
+        "src-bgov-schatz-whip-2026",
+        "src-cbs-senate-2026",
+        "src-cbs-thune-reelected-2026",
         "src-census-2025-states",
+        "src-ibtimes-house-majority-2026",
         "src-kff-governors",
-        "src-cbs-senate-2026"
+        "src-whitehouse-cabinet-2026-12"
     ],
     "rankingSourceIds": [
         "src-forbes-top10-2026-12",
         "src-fortune500-2026-list"
     ],
     "approvedRecordCounts": {
-        "people": 54,
-        "organizations": 43,
+        "people": 197,
+        "organizations": 130,
         "events": 7,
-        "relationships": 139,
-        "citations": 694
+        "relationships": 454,
+        "citations": 1865
     },
     "knownGaps": [
         "Drafts only: every claim needs human review before publication.",

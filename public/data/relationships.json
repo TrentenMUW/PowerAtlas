@@ -1,5 +1,61 @@
 [
     {
+        "id": "rel-a-g-sulzberger-leads-nyt",
+        "typeId": "leads",
+        "sourceEntityId": "person-a-g-sulzberger",
+        "targetEntityId": "org-nyt",
+        "roleTitle": "Publisher",
+        "description": "Publisher and chairman of The New York Times Company.",
+        "validFrom": "2018-01-01",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-abdul-el-sayed-holds-office-us-senate",
+        "typeId": "holds_office",
+        "sourceEntityId": "person-abdul-el-sayed",
+        "targetEntityId": "org-us-senate",
+        "roleTitle": "U.S. Senator from Michigan",
+        "description": "Elected to the U.S. Senate from Michigan in November 2026; term begins 2027-01-03.",
+        "validFrom": "2027-01-03",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-abdul-el-sayed-member-of-democratic-party",
+        "typeId": "member_of",
+        "sourceEntityId": "person-abdul-el-sayed",
+        "targetEntityId": "org-democratic-party",
+        "description": "Democratic Party member.",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-abdul-el-sayed-represents-state-mi",
+        "typeId": "represents",
+        "sourceEntityId": "person-abdul-el-sayed",
+        "targetEntityId": "org-state-mi",
+        "roleTitle": "U.S. Senator from Michigan",
+        "description": "Represents Michigan in the U.S. Senate.",
+        "validFrom": "2027-01-03",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-abigail-spanberger-holds-office-state-va",
+        "typeId": "holds_office",
+        "sourceEntityId": "person-abigail-spanberger",
+        "targetEntityId": "org-state-va",
+        "roleTitle": "Governor of Virginia",
+        "description": "Governor of Virginia.",
+        "validFrom": "2026-01-17",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-abigail-spanberger-member-of-democratic-party",
+        "typeId": "member_of",
+        "sourceEntityId": "person-abigail-spanberger",
+        "targetEntityId": "org-democratic-party",
+        "description": "Democratic Party member.",
+        "endState": "ongoing"
+    },
+    {
         "id": "rel-acton-health-director",
         "typeId": "advises",
         "sourceEntityId": "person-amy-acton",
@@ -39,6 +95,16 @@
         "endState": "ongoing"
     },
     {
+        "id": "rel-alex-karp-leads-palantir",
+        "typeId": "leads",
+        "sourceEntityId": "person-alex-karp",
+        "targetEntityId": "org-palantir",
+        "roleTitle": "CEO",
+        "description": "Co-founder and CEO of Palantir.",
+        "validFrom": "2004",
+        "endState": "ongoing"
+    },
+    {
         "id": "rel-alex-padilla-party",
         "typeId": "member_of",
         "sourceEntityId": "person-alex-padilla",
@@ -67,6 +133,49 @@
         "endState": "ongoing"
     },
     {
+        "id": "rel-alex-soros-family-george-soros",
+        "typeId": "family",
+        "sourceEntityId": "person-alex-soros",
+        "targetEntityId": "person-george-soros",
+        "description": "Son of George Soros.",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-alex-soros-leads-open-society",
+        "typeId": "leads",
+        "sourceEntityId": "person-alex-soros",
+        "targetEntityId": "org-open-society",
+        "roleTitle": "Chair",
+        "description": "Chair of the Open Society Foundations.",
+        "validFrom": "2023-06",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-alice-walton-family-rob-walton",
+        "typeId": "family",
+        "sourceEntityId": "person-alice-walton",
+        "targetEntityId": "person-rob-walton",
+        "description": "Sister of Rob Walton.",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-alice-walton-owns-walmart",
+        "typeId": "owns",
+        "sourceEntityId": "person-alice-walton",
+        "targetEntityId": "org-walmart",
+        "description": "Walton family shareholder in Walmart.",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-alphabet-owns-deepmind",
+        "typeId": "owns",
+        "sourceEntityId": "org-alphabet",
+        "targetEntityId": "org-google-deepmind",
+        "description": "Alphabet owns Google DeepMind.",
+        "validFrom": "2014",
+        "endState": "ongoing"
+    },
+    {
         "id": "rel-amazon-donated-inaugural",
         "typeId": "donated_to",
         "sourceEntityId": "org-amazon",
@@ -75,6 +184,15 @@
         "validFrom": "2024-12",
         "validTo": "2024-12",
         "endState": "ended"
+    },
+    {
+        "id": "rel-amazon-stake-anthropic",
+        "typeId": "owns",
+        "sourceEntityId": "org-amazon",
+        "targetEntityId": "org-anthropic",
+        "description": "Major investor in Anthropic.",
+        "validFrom": "2023",
+        "endState": "ongoing"
     },
     {
         "id": "rel-amy-acton-governor",
@@ -92,6 +210,16 @@
         "sourceEntityId": "person-amy-acton",
         "targetEntityId": "org-democratic-party",
         "description": "Democratic Party member.",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-amy-coney-barrett-holds-office-supreme-court",
+        "typeId": "holds_office",
+        "sourceEntityId": "person-amy-coney-barrett",
+        "targetEntityId": "org-supreme-court",
+        "roleTitle": "Associate Justice",
+        "description": "Associate Justice.",
+        "validFrom": "2020-10-27",
         "endState": "ongoing"
     },
     {
@@ -113,6 +241,34 @@
         "roleTitle": "CEO",
         "description": "Chief executive of Amazon.",
         "validFrom": "2021-07-05",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-andy-kim-holds-office-us-senate",
+        "typeId": "holds_office",
+        "sourceEntityId": "person-andy-kim",
+        "targetEntityId": "org-us-senate",
+        "roleTitle": "U.S. Senator from New Jersey",
+        "description": "U.S. Senator from New Jersey.",
+        "validFrom": "2024-12-08",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-andy-kim-member-of-democratic-party",
+        "typeId": "member_of",
+        "sourceEntityId": "person-andy-kim",
+        "targetEntityId": "org-democratic-party",
+        "description": "Democratic Party member.",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-andy-kim-represents-state-nj",
+        "typeId": "represents",
+        "sourceEntityId": "person-andy-kim",
+        "targetEntityId": "org-state-nj",
+        "roleTitle": "U.S. Senator from New Jersey",
+        "description": "Represents New Jersey in the U.S. Senate.",
+        "validFrom": "2024-12-08",
         "endState": "ongoing"
     },
     {
@@ -162,6 +318,35 @@
         "description": "Bought the Los Angeles Clippers.",
         "validFrom": "2014-08",
         "endState": "ongoing"
+    },
+    {
+        "id": "rel-bari-weiss-leads-cbs-news",
+        "typeId": "leads",
+        "sourceEntityId": "person-bari-weiss",
+        "targetEntityId": "org-cbs-news",
+        "roleTitle": "Editor-in-chief",
+        "description": "Editor-in-chief of CBS News.",
+        "validFrom": "2025-10",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-ben-horowitz-donated-to-fairshake",
+        "typeId": "donated_to",
+        "sourceEntityId": "person-ben-horowitz",
+        "targetEntityId": "org-fairshake",
+        "description": "Donor to the crypto super PAC Fairshake.",
+        "validFrom": "2024",
+        "validTo": "2024-12",
+        "endState": "ended"
+    },
+    {
+        "id": "rel-ben-horowitz-founded-andreessen-horowitz",
+        "typeId": "founded",
+        "sourceEntityId": "person-ben-horowitz",
+        "targetEntityId": "org-andreessen-horowitz",
+        "description": "Co-founded Andreessen Horowitz.",
+        "validFrom": "2009",
+        "endState": "unknown"
     },
     {
         "id": "rel-bernie-moreno-party",
@@ -229,6 +414,137 @@
         "endState": "ongoing"
     },
     {
+        "id": "rel-bill-ackman-founded-pershing-square",
+        "typeId": "founded",
+        "sourceEntityId": "person-bill-ackman",
+        "targetEntityId": "org-pershing-square",
+        "description": "Founded Pershing Square Capital Management.",
+        "validFrom": "2004",
+        "endState": "unknown"
+    },
+    {
+        "id": "rel-bill-gates-founded-microsoft",
+        "typeId": "founded",
+        "sourceEntityId": "person-bill-gates",
+        "targetEntityId": "org-microsoft",
+        "description": "Co-founded Microsoft.",
+        "validFrom": "1975",
+        "endState": "unknown"
+    },
+    {
+        "id": "rel-bill-gates-leads-gates-foundation",
+        "typeId": "leads",
+        "sourceEntityId": "person-bill-gates",
+        "targetEntityId": "org-gates-foundation",
+        "roleTitle": "Chair",
+        "description": "Chair of the Gates Foundation.",
+        "validFrom": "2000",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-bob-ferguson-holds-office-state-wa",
+        "typeId": "holds_office",
+        "sourceEntityId": "person-bob-ferguson",
+        "targetEntityId": "org-state-wa",
+        "roleTitle": "Governor of Washington",
+        "description": "Governor of Washington.",
+        "validFrom": "2025-01-15",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-bob-ferguson-member-of-democratic-party",
+        "typeId": "member_of",
+        "sourceEntityId": "person-bob-ferguson",
+        "targetEntityId": "org-democratic-party",
+        "description": "Democratic Party member.",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-brendan-carr-leads-fcc",
+        "typeId": "leads",
+        "sourceEntityId": "person-brendan-carr",
+        "targetEntityId": "org-fcc",
+        "roleTitle": "Chairman",
+        "description": "Chairman of the Federal Communications Commission.",
+        "validFrom": "2025-01-20",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-brendan-carr-member-of-republican-party",
+        "typeId": "member_of",
+        "sourceEntityId": "person-brendan-carr",
+        "targetEntityId": "org-republican-party",
+        "description": "Republican Party member.",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-brett-kavanaugh-holds-office-supreme-court",
+        "typeId": "holds_office",
+        "sourceEntityId": "person-brett-kavanaugh",
+        "targetEntityId": "org-supreme-court",
+        "roleTitle": "Associate Justice",
+        "description": "Associate Justice.",
+        "validFrom": "2018-10-06",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-brian-kemp-holds-office-state-ga",
+        "typeId": "holds_office",
+        "sourceEntityId": "person-brian-kemp",
+        "targetEntityId": "org-state-ga",
+        "roleTitle": "Governor of Georgia",
+        "description": "Governor of Georgia. Leaves office in January 2027.",
+        "validFrom": "2019-01-14",
+        "validTo": "2027-01",
+        "endState": "ended"
+    },
+    {
+        "id": "rel-brian-kemp-member-of-republican-party",
+        "typeId": "member_of",
+        "sourceEntityId": "person-brian-kemp",
+        "targetEntityId": "org-republican-party",
+        "description": "Republican Party member.",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-brian-moynihan-leads-bank-of-america",
+        "typeId": "leads",
+        "sourceEntityId": "person-brian-moynihan",
+        "targetEntityId": "org-bank-of-america",
+        "roleTitle": "Chairman and CEO",
+        "description": "Chairman and CEO of Bank of America.",
+        "validFrom": "2010-01",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-brian-roberts-leads-comcast",
+        "typeId": "leads",
+        "sourceEntityId": "person-brian-roberts",
+        "targetEntityId": "org-comcast",
+        "roleTitle": "Chairman and CEO",
+        "description": "Chairman and CEO of Comcast.",
+        "validFrom": "2002",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-brian-schatz-holds-office-us-senate",
+        "typeId": "holds_office",
+        "sourceEntityId": "person-brian-schatz",
+        "targetEntityId": "org-us-senate",
+        "roleTitle": "Senate Democratic Whip",
+        "description": "U.S. senator from Hawaii; incoming Senate Democratic whip.",
+        "validFrom": "2012-12-26",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-brian-schatz-member-of-democratic-party",
+        "typeId": "member_of",
+        "sourceEntityId": "person-brian-schatz",
+        "targetEntityId": "org-democratic-party",
+        "description": "Democratic Party member.",
+        "endState": "ongoing"
+    },
+    {
         "id": "rel-brian-tyler-leads",
         "typeId": "leads",
         "sourceEntityId": "person-brian-tyler",
@@ -255,6 +571,24 @@
         "description": "Co-founded Google with Larry Page.",
         "validFrom": "1998",
         "endState": "unknown"
+    },
+    {
+        "id": "rel-brooke-rollins-holds-office-dept-agriculture",
+        "typeId": "holds_office",
+        "sourceEntityId": "person-brooke-rollins",
+        "targetEntityId": "org-dept-agriculture",
+        "roleTitle": "Secretary of Agriculture",
+        "description": "Secretary of Agriculture.",
+        "validFrom": "2025-02-13",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-brooke-rollins-member-of-republican-party",
+        "typeId": "member_of",
+        "sourceEntityId": "person-brooke-rollins",
+        "targetEntityId": "org-republican-party",
+        "description": "Republican Party member.",
+        "endState": "ongoing"
     },
     {
         "id": "rel-buffett-appointed-abel",
@@ -314,6 +648,53 @@
         "endState": "ongoing"
     },
     {
+        "id": "rel-charles-koch-founded-americans-for-prosperity",
+        "typeId": "founded",
+        "sourceEntityId": "person-charles-koch",
+        "targetEntityId": "org-americans-for-prosperity",
+        "description": "Co-founded Americans for Prosperity.",
+        "validFrom": "2004",
+        "endState": "unknown"
+    },
+    {
+        "id": "rel-charles-koch-leads-koch-inc",
+        "typeId": "leads",
+        "sourceEntityId": "person-charles-koch",
+        "targetEntityId": "org-koch-inc",
+        "roleTitle": "Chairman",
+        "description": "Chairman of Koch, Inc.",
+        "validFrom": "1967",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-charles-kushner-family-jared-kushner",
+        "typeId": "family",
+        "sourceEntityId": "person-charles-kushner",
+        "targetEntityId": "person-jared-kushner",
+        "description": "Father of Jared Kushner.",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-charles-kushner-holds-office-dept-state",
+        "typeId": "holds_office",
+        "sourceEntityId": "person-charles-kushner",
+        "targetEntityId": "org-dept-state",
+        "roleTitle": "U.S. Ambassador to France",
+        "description": "U.S. Ambassador to France.",
+        "validFrom": "2025-05",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-chris-wright-holds-office-dept-energy",
+        "typeId": "holds_office",
+        "sourceEntityId": "person-chris-wright",
+        "targetEntityId": "org-dept-energy",
+        "roleTitle": "Secretary of Energy",
+        "description": "Secretary of Energy.",
+        "validFrom": "2025-02-04",
+        "endState": "ongoing"
+    },
+    {
         "id": "rel-chuck-schumer-party",
         "typeId": "member_of",
         "sourceEntityId": "person-chuck-schumer",
@@ -339,6 +720,73 @@
         "roleTitle": "U.S. Senator from New York",
         "description": "U.S. senator from New York.",
         "validFrom": "1999-01-03",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-clarence-thomas-holds-office-supreme-court",
+        "typeId": "holds_office",
+        "sourceEntityId": "person-clarence-thomas",
+        "targetEntityId": "org-supreme-court",
+        "roleTitle": "Associate Justice",
+        "description": "Associate Justice.",
+        "validFrom": "1991-10-23",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-colette-kress-leads-nvidia",
+        "typeId": "leads",
+        "sourceEntityId": "person-colette-kress",
+        "targetEntityId": "org-nvidia",
+        "roleTitle": "Interim CEO and CFO",
+        "description": "Interim CEO of Nvidia after Jensen Huang's resignation; also CFO.",
+        "validFrom": "2026-11-11",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-cory-booker-holds-office-us-senate",
+        "typeId": "holds_office",
+        "sourceEntityId": "person-cory-booker",
+        "targetEntityId": "org-us-senate",
+        "roleTitle": "U.S. Senator from New Jersey",
+        "description": "U.S. Senator from New Jersey.",
+        "validFrom": "2013-10-31",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-cory-booker-member-of-democratic-party",
+        "typeId": "member_of",
+        "sourceEntityId": "person-cory-booker",
+        "targetEntityId": "org-democratic-party",
+        "description": "Democratic Party member.",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-cory-booker-represents-state-nj",
+        "typeId": "represents",
+        "sourceEntityId": "person-cory-booker",
+        "targetEntityId": "org-state-nj",
+        "roleTitle": "U.S. Senator from New Jersey",
+        "description": "Represents New Jersey in the U.S. Senate.",
+        "validFrom": "2013-10-31",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-dario-amodei-founded-anthropic",
+        "typeId": "founded",
+        "sourceEntityId": "person-dario-amodei",
+        "targetEntityId": "org-anthropic",
+        "description": "Co-founded Anthropic.",
+        "validFrom": "2021",
+        "endState": "unknown"
+    },
+    {
+        "id": "rel-dario-amodei-leads-anthropic",
+        "typeId": "leads",
+        "sourceEntityId": "person-dario-amodei",
+        "targetEntityId": "org-anthropic",
+        "roleTitle": "CEO",
+        "description": "Chief executive of Anthropic.",
+        "validFrom": "2021",
         "endState": "ongoing"
     },
     {
@@ -390,6 +838,24 @@
         "endState": "ongoing"
     },
     {
+        "id": "rel-david-ellison-family-larry-ellison",
+        "typeId": "family",
+        "sourceEntityId": "person-david-ellison",
+        "targetEntityId": "person-larry-ellison",
+        "description": "Son of Larry Ellison.",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-david-ellison-leads-paramount",
+        "typeId": "leads",
+        "sourceEntityId": "person-david-ellison",
+        "targetEntityId": "org-paramount",
+        "roleTitle": "Chairman and CEO",
+        "description": "Chairman and CEO of Paramount Skydance.",
+        "validFrom": "2025-08",
+        "endState": "ongoing"
+    },
+    {
         "id": "rel-david-joyner-leads",
         "typeId": "leads",
         "sourceEntityId": "person-david-joyner",
@@ -397,6 +863,26 @@
         "roleTitle": "CEO",
         "description": "Chief executive of CVS Health.",
         "validFrom": "2024-10-17",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-david-sacks-holds-office-us-executive-office",
+        "typeId": "holds_office",
+        "sourceEntityId": "person-david-sacks",
+        "targetEntityId": "org-us-executive-office",
+        "roleTitle": "White House AI and crypto czar",
+        "description": "White House AI and crypto czar.",
+        "validFrom": "2025-01-20",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-david-solomon-leads-goldman-sachs",
+        "typeId": "leads",
+        "sourceEntityId": "person-david-solomon",
+        "targetEntityId": "org-goldman-sachs",
+        "roleTitle": "Chairman and CEO",
+        "description": "Chairman and CEO of Goldman Sachs.",
+        "validFrom": "2018-10",
         "endState": "ongoing"
     },
     {
@@ -416,6 +902,25 @@
         "roleTitle": "Chair and CEO",
         "description": "Chair and chief executive of Dell Technologies.",
         "validFrom": "1984",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-demis-hassabis-founded-google-deepmind",
+        "typeId": "founded",
+        "sourceEntityId": "person-demis-hassabis",
+        "targetEntityId": "org-google-deepmind",
+        "description": "Co-founded DeepMind.",
+        "validFrom": "2010",
+        "endState": "unknown"
+    },
+    {
+        "id": "rel-demis-hassabis-leads-google-deepmind",
+        "typeId": "leads",
+        "sourceEntityId": "person-demis-hassabis",
+        "targetEntityId": "org-google-deepmind",
+        "roleTitle": "CEO",
+        "description": "CEO of Google DeepMind.",
+        "validFrom": "2010",
         "endState": "ongoing"
     },
     {
@@ -478,6 +983,128 @@
         "endState": "ended"
     },
     {
+        "id": "rel-donald-trump-jr-family-donald-trump",
+        "typeId": "family",
+        "sourceEntityId": "person-donald-trump-jr",
+        "targetEntityId": "person-donald-trump",
+        "description": "Eldest son of Donald Trump.",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-donald-trump-jr-leads-trump-organization",
+        "typeId": "leads",
+        "sourceEntityId": "person-donald-trump-jr",
+        "targetEntityId": "org-trump-organization",
+        "roleTitle": "Executive Vice President",
+        "description": "Executive vice president of The Trump Organization.",
+        "validFrom": "2017",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-doug-burgum-holds-office-dept-interior",
+        "typeId": "holds_office",
+        "sourceEntityId": "person-doug-burgum",
+        "targetEntityId": "org-dept-interior",
+        "roleTitle": "Secretary of the Interior",
+        "description": "Secretary of the Interior.",
+        "validFrom": "2025-02-01",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-doug-burgum-holds-office-state-nd",
+        "typeId": "holds_office",
+        "sourceEntityId": "person-doug-burgum",
+        "targetEntityId": "org-state-nd",
+        "roleTitle": "Governor of North Dakota",
+        "description": "Governor of North Dakota.",
+        "validFrom": "2016-12-15",
+        "validTo": "2024-12-15",
+        "endState": "ended"
+    },
+    {
+        "id": "rel-doug-burgum-member-of-republican-party",
+        "typeId": "member_of",
+        "sourceEntityId": "person-doug-burgum",
+        "targetEntityId": "org-republican-party",
+        "description": "Republican Party member.",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-doug-collins-holds-office-dept-va",
+        "typeId": "holds_office",
+        "sourceEntityId": "person-doug-collins",
+        "targetEntityId": "org-dept-va",
+        "roleTitle": "Secretary of Veterans Affairs",
+        "description": "Secretary of Veterans Affairs.",
+        "validFrom": "2025-02-05",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-doug-collins-member-of-republican-party",
+        "typeId": "member_of",
+        "sourceEntityId": "person-doug-collins",
+        "targetEntityId": "org-republican-party",
+        "description": "Republican Party member.",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-dustin-moskovitz-donated-to-future-forward",
+        "typeId": "donated_to",
+        "sourceEntityId": "person-dustin-moskovitz",
+        "targetEntityId": "org-future-forward",
+        "description": "Major contributor to Future Forward.",
+        "validFrom": "2024",
+        "validTo": "2024-12",
+        "endState": "ended"
+    },
+    {
+        "id": "rel-dustin-moskovitz-founded-meta",
+        "typeId": "founded",
+        "sourceEntityId": "person-dustin-moskovitz",
+        "targetEntityId": "org-meta",
+        "description": "Co-founded Facebook.",
+        "validFrom": "2004",
+        "endState": "unknown"
+    },
+    {
+        "id": "rel-elena-kagan-holds-office-supreme-court",
+        "typeId": "holds_office",
+        "sourceEntityId": "person-elena-kagan",
+        "targetEntityId": "org-supreme-court",
+        "roleTitle": "Associate Justice",
+        "description": "Associate Justice.",
+        "validFrom": "2010-08-07",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-elissa-slotkin-holds-office-us-senate",
+        "typeId": "holds_office",
+        "sourceEntityId": "person-elissa-slotkin",
+        "targetEntityId": "org-us-senate",
+        "roleTitle": "U.S. Senator from Michigan",
+        "description": "U.S. Senator from Michigan.",
+        "validFrom": "2025-01-03",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-elissa-slotkin-member-of-democratic-party",
+        "typeId": "member_of",
+        "sourceEntityId": "person-elissa-slotkin",
+        "targetEntityId": "org-democratic-party",
+        "description": "Democratic Party member.",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-elissa-slotkin-represents-state-mi",
+        "typeId": "represents",
+        "sourceEntityId": "person-elissa-slotkin",
+        "targetEntityId": "org-state-mi",
+        "roleTitle": "U.S. Senator from Michigan",
+        "description": "Represents Michigan in the U.S. Senate.",
+        "validFrom": "2025-01-03",
+        "endState": "ongoing"
+    },
+    {
         "id": "rel-ellison-founded-oracle",
         "typeId": "founded",
         "sourceEntityId": "person-larry-ellison",
@@ -497,6 +1124,65 @@
         "endState": "ongoing"
     },
     {
+        "id": "rel-eric-schmidt-leads-alphabet",
+        "typeId": "leads",
+        "sourceEntityId": "person-eric-schmidt",
+        "targetEntityId": "org-alphabet",
+        "roleTitle": "CEO",
+        "description": "CEO of Google.",
+        "validFrom": "2001",
+        "validTo": "2011",
+        "endState": "ended"
+    },
+    {
+        "id": "rel-eric-trump-family-donald-trump",
+        "typeId": "family",
+        "sourceEntityId": "person-eric-trump",
+        "targetEntityId": "person-donald-trump",
+        "description": "Son of Donald Trump.",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-eric-trump-leads-trump-organization",
+        "typeId": "leads",
+        "sourceEntityId": "person-eric-trump",
+        "targetEntityId": "org-trump-organization",
+        "roleTitle": "Executive Vice President",
+        "description": "Executive vice president running The Trump Organization day to day.",
+        "validFrom": "2017",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-gary-peters-holds-office-us-senate",
+        "typeId": "holds_office",
+        "sourceEntityId": "person-gary-peters",
+        "targetEntityId": "org-us-senate",
+        "roleTitle": "U.S. Senator from Michigan",
+        "description": "U.S. Senator from Michigan. Leaves office in January 2027.",
+        "validFrom": "2015-01-03",
+        "validTo": "2027-01-03",
+        "endState": "ended"
+    },
+    {
+        "id": "rel-gary-peters-member-of-democratic-party",
+        "typeId": "member_of",
+        "sourceEntityId": "person-gary-peters",
+        "targetEntityId": "org-democratic-party",
+        "description": "Democratic Party member.",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-gary-peters-represents-state-mi",
+        "typeId": "represents",
+        "sourceEntityId": "person-gary-peters",
+        "targetEntityId": "org-state-mi",
+        "roleTitle": "U.S. Senator from Michigan",
+        "description": "Represents Michigan in the U.S. Senate.",
+        "validFrom": "2015-01-03",
+        "validTo": "2027-01-03",
+        "endState": "ended"
+    },
+    {
         "id": "rel-gavin-newsom-governor",
         "typeId": "holds_office",
         "sourceEntityId": "person-gavin-newsom",
@@ -514,6 +1200,24 @@
         "targetEntityId": "org-democratic-party",
         "description": "Democratic Party member.",
         "endState": "ongoing"
+    },
+    {
+        "id": "rel-george-soros-founded-open-society",
+        "typeId": "founded",
+        "sourceEntityId": "person-george-soros",
+        "targetEntityId": "org-open-society",
+        "description": "Founded the Open Society Foundations.",
+        "validFrom": "1993",
+        "endState": "unknown"
+    },
+    {
+        "id": "rel-george-soros-founded-soros-fund",
+        "typeId": "founded",
+        "sourceEntityId": "person-george-soros",
+        "targetEntityId": "org-soros-fund",
+        "description": "Founded Soros Fund Management.",
+        "validFrom": "1970",
+        "endState": "unknown"
     },
     {
         "id": "rel-gina-hinojosa-governor",
@@ -563,6 +1267,100 @@
         "endState": "ongoing"
     },
     {
+        "id": "rel-gretchen-whitmer-holds-office-state-mi",
+        "typeId": "holds_office",
+        "sourceEntityId": "person-gretchen-whitmer",
+        "targetEntityId": "org-state-mi",
+        "roleTitle": "Governor of Michigan",
+        "description": "Governor of Michigan. Leaves office in January 2027.",
+        "validFrom": "2019-01-01",
+        "validTo": "2027-01",
+        "endState": "ended"
+    },
+    {
+        "id": "rel-gretchen-whitmer-member-of-democratic-party",
+        "typeId": "member_of",
+        "sourceEntityId": "person-gretchen-whitmer",
+        "targetEntityId": "org-democratic-party",
+        "description": "Democratic Party member.",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-hakeem-jeffries-holds-office-us-house",
+        "typeId": "holds_office",
+        "sourceEntityId": "person-hakeem-jeffries",
+        "targetEntityId": "org-us-house",
+        "roleTitle": "House Democratic Leader",
+        "description": "U.S. representative from New York; House Democratic leader.",
+        "validFrom": "2013-01-03",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-hakeem-jeffries-member-of-democratic-party",
+        "typeId": "member_of",
+        "sourceEntityId": "person-hakeem-jeffries",
+        "targetEntityId": "org-democratic-party",
+        "description": "Democratic Party member.",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-hakeem-jeffries-represents-state-ny",
+        "typeId": "represents",
+        "sourceEntityId": "person-hakeem-jeffries",
+        "targetEntityId": "org-state-ny",
+        "description": "Represents a New York district in the House.",
+        "validFrom": "2013-01-03",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-howard-lutnick-holds-office-dept-commerce",
+        "typeId": "holds_office",
+        "sourceEntityId": "person-howard-lutnick",
+        "targetEntityId": "org-dept-commerce",
+        "roleTitle": "Secretary of Commerce",
+        "description": "Secretary of Commerce.",
+        "validFrom": "2025-02-21",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-howard-lutnick-leads-cantor-fitzgerald",
+        "typeId": "leads",
+        "sourceEntityId": "person-howard-lutnick",
+        "targetEntityId": "org-cantor-fitzgerald",
+        "roleTitle": "Chairman and CEO",
+        "description": "Chairman and CEO of Cantor Fitzgerald before joining the Cabinet.",
+        "validFrom": "1991",
+        "validTo": "2025-02",
+        "endState": "ended"
+    },
+    {
+        "id": "rel-ivanka-trump-family-donald-trump",
+        "typeId": "family",
+        "sourceEntityId": "person-ivanka-trump",
+        "targetEntityId": "person-donald-trump",
+        "description": "Daughter of Donald Trump.",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-ivanka-trump-holds-office-us-executive-office",
+        "typeId": "holds_office",
+        "sourceEntityId": "person-ivanka-trump",
+        "targetEntityId": "org-us-executive-office",
+        "roleTitle": "Senior Adviser",
+        "description": "Senior adviser to the President in his first term.",
+        "validFrom": "2017-03",
+        "validTo": "2021-01-20",
+        "endState": "ended"
+    },
+    {
+        "id": "rel-jacqueline-mars-owns-mars-inc",
+        "typeId": "owns",
+        "sourceEntityId": "person-jacqueline-mars",
+        "targetEntityId": "org-mars-inc",
+        "description": "Part-owner of Mars Inc.",
+        "endState": "ongoing"
+    },
+    {
         "id": "rel-james-talarico-party",
         "typeId": "member_of",
         "sourceEntityId": "person-james-talarico",
@@ -601,6 +1399,54 @@
         "endState": "ongoing"
     },
     {
+        "id": "rel-jamieson-greer-holds-office-ustr",
+        "typeId": "holds_office",
+        "sourceEntityId": "person-jamieson-greer",
+        "targetEntityId": "org-ustr",
+        "roleTitle": "U.S. Trade Representative",
+        "description": "U.S. Trade Representative.",
+        "validFrom": "2025-02-26",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-jane-fraser-leads-citigroup",
+        "typeId": "leads",
+        "sourceEntityId": "person-jane-fraser",
+        "targetEntityId": "org-citigroup",
+        "roleTitle": "CEO",
+        "description": "Chief executive of Citigroup.",
+        "validFrom": "2021-03",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-jared-kushner-family-ivanka-trump",
+        "typeId": "family",
+        "sourceEntityId": "person-jared-kushner",
+        "targetEntityId": "person-ivanka-trump",
+        "description": "Married to Ivanka Trump.",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-jared-kushner-founded-affinity-partners",
+        "typeId": "founded",
+        "sourceEntityId": "person-jared-kushner",
+        "targetEntityId": "org-affinity-partners",
+        "description": "Founded the investment firm Affinity Partners.",
+        "validFrom": "2021",
+        "endState": "unknown"
+    },
+    {
+        "id": "rel-jared-kushner-holds-office-us-executive-office",
+        "typeId": "holds_office",
+        "sourceEntityId": "person-jared-kushner",
+        "targetEntityId": "org-us-executive-office",
+        "roleTitle": "Senior Adviser",
+        "description": "Senior adviser to the President in his first term.",
+        "validFrom": "2017-01",
+        "validTo": "2021-01-20",
+        "endState": "ended"
+    },
+    {
         "id": "rel-jason-hollar-leads",
         "typeId": "leads",
         "sourceEntityId": "person-jason-hollar",
@@ -608,6 +1454,16 @@
         "roleTitle": "CEO",
         "description": "Chief executive of Cardinal Health.",
         "validFrom": "2022-09-01",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-jay-clayton-holds-office-odni",
+        "typeId": "holds_office",
+        "sourceEntityId": "person-jay-clayton",
+        "targetEntityId": "org-odni",
+        "roleTitle": "Director of National Intelligence",
+        "description": "Director of National Intelligence.",
+        "validFrom": "2026-08-03",
         "endState": "ongoing"
     },
     {
@@ -626,6 +1482,183 @@
         "sourceEntityId": "person-jb-pritzker",
         "targetEntityId": "org-democratic-party",
         "description": "Democratic Party member.",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-jd-vance-employed-by-founders-fund",
+        "typeId": "employed_by",
+        "sourceEntityId": "person-jd-vance",
+        "targetEntityId": "org-founders-fund",
+        "description": "Worked for Peter Thiel's investment firms before politics.",
+        "validFrom": "2016",
+        "validTo": "2017",
+        "endState": "ended"
+    },
+    {
+        "id": "rel-jd-vance-holds-office-us-executive-office",
+        "typeId": "holds_office",
+        "sourceEntityId": "person-jd-vance",
+        "targetEntityId": "org-us-executive-office",
+        "roleTitle": "Vice President",
+        "description": "Vice President of the United States.",
+        "validFrom": "2025-01-20",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-jd-vance-holds-office-us-senate",
+        "typeId": "holds_office",
+        "sourceEntityId": "person-jd-vance",
+        "targetEntityId": "org-us-senate",
+        "roleTitle": "U.S. Senator from Ohio",
+        "description": "U.S. senator from Ohio before becoming Vice President.",
+        "validFrom": "2023-01-03",
+        "validTo": "2025-01-10",
+        "endState": "ended"
+    },
+    {
+        "id": "rel-jd-vance-member-of-republican-party",
+        "typeId": "member_of",
+        "sourceEntityId": "person-jd-vance",
+        "targetEntityId": "org-republican-party",
+        "description": "Republican Party member.",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-jeff-yass-donated-to-club-for-growth",
+        "typeId": "donated_to",
+        "sourceEntityId": "person-jeff-yass",
+        "targetEntityId": "org-club-for-growth",
+        "description": "Leading donor to Club for Growth.",
+        "validFrom": "2024",
+        "validTo": "2024-12",
+        "endState": "ended"
+    },
+    {
+        "id": "rel-jeff-yass-founded-susquehanna",
+        "typeId": "founded",
+        "sourceEntityId": "person-jeff-yass",
+        "targetEntityId": "org-susquehanna",
+        "description": "Co-founded Susquehanna International Group.",
+        "validFrom": "1987",
+        "endState": "unknown"
+    },
+    {
+        "id": "rel-jensen-huang-founded-nvidia",
+        "typeId": "founded",
+        "sourceEntityId": "person-jensen-huang",
+        "targetEntityId": "org-nvidia",
+        "description": "Co-founded Nvidia.",
+        "validFrom": "1993",
+        "endState": "unknown"
+    },
+    {
+        "id": "rel-jensen-huang-leads-nvidia",
+        "typeId": "leads",
+        "sourceEntityId": "person-jensen-huang",
+        "targetEntityId": "org-nvidia",
+        "roleTitle": "CEO",
+        "description": "President and CEO of Nvidia.",
+        "validFrom": "1993",
+        "validTo": "2026-11",
+        "endState": "ended"
+    },
+    {
+        "id": "rel-jerome-powell-board-member-federal-reserve",
+        "typeId": "board_member",
+        "sourceEntityId": "person-jerome-powell",
+        "targetEntityId": "org-federal-reserve",
+        "description": "Remains a member of the Board of Governors after his term as chair.",
+        "validFrom": "2012-05-25",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-jerome-powell-leads-federal-reserve",
+        "typeId": "leads",
+        "sourceEntityId": "person-jerome-powell",
+        "targetEntityId": "org-federal-reserve",
+        "roleTitle": "Chair",
+        "description": "Chair of the Federal Reserve.",
+        "validFrom": "2018-02-05",
+        "validTo": "2026-05-15",
+        "endState": "ended"
+    },
+    {
+        "id": "rel-jim-jordan-holds-office-us-house",
+        "typeId": "holds_office",
+        "sourceEntityId": "person-jim-jordan",
+        "targetEntityId": "org-us-house",
+        "roleTitle": "House Republican Leader",
+        "description": "U.S. representative from Ohio; incoming House Republican (minority) leader.",
+        "validFrom": "2007-01-03",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-jim-jordan-member-of-republican-party",
+        "typeId": "member_of",
+        "sourceEntityId": "person-jim-jordan",
+        "targetEntityId": "org-republican-party",
+        "description": "Republican Party member.",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-jim-jordan-represents-state-oh",
+        "typeId": "represents",
+        "sourceEntityId": "person-jim-jordan",
+        "targetEntityId": "org-state-oh",
+        "description": "Represents an Ohio district in the House.",
+        "validFrom": "2007-01-03",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-jim-walton-family-rob-walton",
+        "typeId": "family",
+        "sourceEntityId": "person-jim-walton",
+        "targetEntityId": "person-rob-walton",
+        "description": "Brother of Rob Walton.",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-jim-walton-owns-walmart",
+        "typeId": "owns",
+        "sourceEntityId": "person-jim-walton",
+        "targetEntityId": "org-walmart",
+        "description": "Walton family shareholder in Walmart.",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-jocelyn-benson-holds-office-state-mi",
+        "typeId": "holds_office",
+        "sourceEntityId": "person-jocelyn-benson",
+        "targetEntityId": "org-state-mi",
+        "roleTitle": "Governor of Michigan",
+        "description": "Elected Governor of Michigan in November 2026; takes office in January 2027.",
+        "validFrom": "2027-01",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-jocelyn-benson-member-of-democratic-party",
+        "typeId": "member_of",
+        "sourceEntityId": "person-jocelyn-benson",
+        "targetEntityId": "org-democratic-party",
+        "description": "Democratic Party member.",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-john-barrasso-holds-office-us-senate",
+        "typeId": "holds_office",
+        "sourceEntityId": "person-john-barrasso",
+        "targetEntityId": "org-us-senate",
+        "roleTitle": "Senate Republican Whip",
+        "description": "U.S. senator from Wyoming; Senate Republican whip.",
+        "validFrom": "2007-06-25",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-john-barrasso-member-of-republican-party",
+        "typeId": "member_of",
+        "sourceEntityId": "person-john-barrasso",
+        "targetEntityId": "org-republican-party",
+        "description": "Republican Party member.",
         "endState": "ongoing"
     },
     {
@@ -697,6 +1730,34 @@
         "endState": "ongoing"
     },
     {
+        "id": "rel-john-ratcliffe-holds-office-cia",
+        "typeId": "holds_office",
+        "sourceEntityId": "person-john-ratcliffe",
+        "targetEntityId": "org-cia",
+        "roleTitle": "Director of the Central Intelligence Agency",
+        "description": "Director of the Central Intelligence Agency.",
+        "validFrom": "2025-01-23",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-john-ratcliffe-member-of-republican-party",
+        "typeId": "member_of",
+        "sourceEntityId": "person-john-ratcliffe",
+        "targetEntityId": "org-republican-party",
+        "description": "Republican Party member.",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-john-roberts-holds-office-supreme-court",
+        "typeId": "holds_office",
+        "sourceEntityId": "person-john-roberts",
+        "targetEntityId": "org-supreme-court",
+        "roleTitle": "Chief Justice of the United States",
+        "description": "Chief Justice of the United States.",
+        "validFrom": "2005-09-29",
+        "endState": "ongoing"
+    },
+    {
         "id": "rel-john-ternus-leads",
         "typeId": "leads",
         "sourceEntityId": "person-john-ternus",
@@ -704,6 +1765,24 @@
         "roleTitle": "CEO",
         "description": "Chief executive of Apple.",
         "validFrom": "2026-09-01",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-john-thune-holds-office-us-senate",
+        "typeId": "holds_office",
+        "sourceEntityId": "person-john-thune",
+        "targetEntityId": "org-us-senate",
+        "roleTitle": "Senate Republican Leader",
+        "description": "U.S. senator from South Dakota; Senate Republican leader.",
+        "validFrom": "2005-01-03",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-john-thune-member-of-republican-party",
+        "typeId": "member_of",
+        "sourceEntityId": "person-john-thune",
+        "targetEntityId": "org-republican-party",
+        "description": "Republican Party member.",
         "endState": "ongoing"
     },
     {
@@ -737,6 +1816,61 @@
         "endState": "ended"
     },
     {
+        "id": "rel-jon-ossoff-holds-office-us-senate",
+        "typeId": "holds_office",
+        "sourceEntityId": "person-jon-ossoff",
+        "targetEntityId": "org-us-senate",
+        "roleTitle": "U.S. Senator from Georgia",
+        "description": "U.S. Senator from Georgia.",
+        "validFrom": "2021-01-20",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-jon-ossoff-member-of-democratic-party",
+        "typeId": "member_of",
+        "sourceEntityId": "person-jon-ossoff",
+        "targetEntityId": "org-democratic-party",
+        "description": "Democratic Party member.",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-jon-ossoff-represents-state-ga",
+        "typeId": "represents",
+        "sourceEntityId": "person-jon-ossoff",
+        "targetEntityId": "org-state-ga",
+        "roleTitle": "U.S. Senator from Georgia",
+        "description": "Represents Georgia in the U.S. Senate.",
+        "validFrom": "2021-01-20",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-josh-d-amaro-leads-disney",
+        "typeId": "leads",
+        "sourceEntityId": "person-josh-d-amaro",
+        "targetEntityId": "org-disney",
+        "roleTitle": "CEO",
+        "description": "Chief executive of Disney, succeeding Bob Iger.",
+        "validFrom": "2026-03-18",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-josh-kushner-family-jared-kushner",
+        "typeId": "family",
+        "sourceEntityId": "person-josh-kushner",
+        "targetEntityId": "person-jared-kushner",
+        "description": "Brother of Jared Kushner.",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-josh-kushner-founded-thrive-capital",
+        "typeId": "founded",
+        "sourceEntityId": "person-josh-kushner",
+        "targetEntityId": "org-thrive-capital",
+        "description": "Founded Thrive Capital.",
+        "validFrom": "2009",
+        "endState": "unknown"
+    },
+    {
         "id": "rel-josh-shapiro-governor",
         "typeId": "holds_office",
         "sourceEntityId": "person-josh-shapiro",
@@ -752,6 +1886,32 @@
         "sourceEntityId": "person-josh-shapiro",
         "targetEntityId": "org-democratic-party",
         "description": "Democratic Party member.",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-josh-stein-holds-office-state-nc",
+        "typeId": "holds_office",
+        "sourceEntityId": "person-josh-stein",
+        "targetEntityId": "org-state-nc",
+        "roleTitle": "Governor of North Carolina",
+        "description": "Governor of North Carolina.",
+        "validFrom": "2025-01-01",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-josh-stein-member-of-democratic-party",
+        "typeId": "member_of",
+        "sourceEntityId": "person-josh-stein",
+        "targetEntityId": "org-democratic-party",
+        "description": "Democratic Party member.",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-julia-koch-owns-koch-inc",
+        "typeId": "owns",
+        "sourceEntityId": "person-julia-koch",
+        "targetEntityId": "org-koch-inc",
+        "description": "Major shareholder of Koch, Inc. through her family.",
         "endState": "ongoing"
     },
     {
@@ -783,6 +1943,34 @@
         "endState": "ongoing"
     },
     {
+        "id": "rel-kash-patel-holds-office-fbi",
+        "typeId": "holds_office",
+        "sourceEntityId": "person-kash-patel",
+        "targetEntityId": "org-fbi",
+        "roleTitle": "Director of the FBI",
+        "description": "Director of the FBI.",
+        "validFrom": "2025-02-21",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-katherine-clark-holds-office-us-house",
+        "typeId": "holds_office",
+        "sourceEntityId": "person-katherine-clark",
+        "targetEntityId": "org-us-house",
+        "roleTitle": "House Democratic Whip",
+        "description": "U.S. representative from Massachusetts; House Democratic whip.",
+        "validFrom": "2013-12-12",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-katherine-clark-member-of-democratic-party",
+        "typeId": "member_of",
+        "sourceEntityId": "person-katherine-clark",
+        "targetEntityId": "org-democratic-party",
+        "description": "Democratic Party member.",
+        "endState": "ongoing"
+    },
+    {
         "id": "rel-kathy-hochul-governor",
         "typeId": "holds_office",
         "sourceEntityId": "person-kathy-hochul",
@@ -798,6 +1986,147 @@
         "sourceEntityId": "person-kathy-hochul",
         "targetEntityId": "org-democratic-party",
         "description": "Democratic Party member.",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-katie-hobbs-holds-office-state-az",
+        "typeId": "holds_office",
+        "sourceEntityId": "person-katie-hobbs",
+        "targetEntityId": "org-state-az",
+        "roleTitle": "Governor of Arizona",
+        "description": "Governor of Arizona.",
+        "validFrom": "2023-01-02",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-katie-hobbs-member-of-democratic-party",
+        "typeId": "member_of",
+        "sourceEntityId": "person-katie-hobbs",
+        "targetEntityId": "org-democratic-party",
+        "description": "Democratic Party member.",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-keisha-lance-bottoms-holds-office-state-ga",
+        "typeId": "holds_office",
+        "sourceEntityId": "person-keisha-lance-bottoms",
+        "targetEntityId": "org-state-ga",
+        "roleTitle": "Governor of Georgia",
+        "description": "Elected Governor of Georgia in November 2026; takes office in January 2027.",
+        "validFrom": "2027-01",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-keisha-lance-bottoms-member-of-democratic-party",
+        "typeId": "member_of",
+        "sourceEntityId": "person-keisha-lance-bottoms",
+        "targetEntityId": "org-democratic-party",
+        "description": "Democratic Party member.",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-keith-sonderling-holds-office-dept-labor",
+        "typeId": "holds_office",
+        "sourceEntityId": "person-keith-sonderling",
+        "targetEntityId": "org-dept-labor",
+        "roleTitle": "Secretary of Labor",
+        "description": "Secretary of Labor.",
+        "validFrom": "2026",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-keith-sonderling-member-of-republican-party",
+        "typeId": "member_of",
+        "sourceEntityId": "person-keith-sonderling",
+        "targetEntityId": "org-republican-party",
+        "description": "Republican Party member.",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-kelly-loeffler-holds-office-sba",
+        "typeId": "holds_office",
+        "sourceEntityId": "person-kelly-loeffler",
+        "targetEntityId": "org-sba",
+        "roleTitle": "Administrator of the Small Business Administration",
+        "description": "Administrator of the Small Business Administration.",
+        "validFrom": "2025-02-20",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-kelly-loeffler-member-of-republican-party",
+        "typeId": "member_of",
+        "sourceEntityId": "person-kelly-loeffler",
+        "targetEntityId": "org-republican-party",
+        "description": "Republican Party member.",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-ken-griffin-donated-to-congressional-leadership-fund",
+        "typeId": "donated_to",
+        "sourceEntityId": "person-ken-griffin",
+        "targetEntityId": "org-congressional-leadership-fund",
+        "description": "Major contributor to the Congressional Leadership Fund.",
+        "validFrom": "2024",
+        "validTo": "2024-12",
+        "endState": "ended"
+    },
+    {
+        "id": "rel-ken-griffin-donated-to-senate-leadership-fund",
+        "typeId": "donated_to",
+        "sourceEntityId": "person-ken-griffin",
+        "targetEntityId": "org-senate-leadership-fund",
+        "description": "Major contributor to the Senate Leadership Fund.",
+        "validFrom": "2024",
+        "validTo": "2024-12",
+        "endState": "ended"
+    },
+    {
+        "id": "rel-ken-griffin-founded-citadel",
+        "typeId": "founded",
+        "sourceEntityId": "person-ken-griffin",
+        "targetEntityId": "org-citadel",
+        "description": "Founded Citadel.",
+        "validFrom": "1990",
+        "endState": "unknown"
+    },
+    {
+        "id": "rel-ken-griffin-leads-citadel",
+        "typeId": "leads",
+        "sourceEntityId": "person-ken-griffin",
+        "targetEntityId": "org-citadel",
+        "roleTitle": "CEO",
+        "description": "CEO of Citadel.",
+        "validFrom": "1990",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-ketanji-brown-jackson-holds-office-supreme-court",
+        "typeId": "holds_office",
+        "sourceEntityId": "person-ketanji-brown-jackson",
+        "targetEntityId": "org-supreme-court",
+        "roleTitle": "Associate Justice",
+        "description": "Associate Justice.",
+        "validFrom": "2022-06-30",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-kevin-roberts-leads-heritage-foundation",
+        "typeId": "leads",
+        "sourceEntityId": "person-kevin-roberts",
+        "targetEntityId": "org-heritage-foundation",
+        "roleTitle": "President",
+        "description": "President of the Heritage Foundation.",
+        "validFrom": "2021-12",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-kevin-warsh-leads-federal-reserve",
+        "typeId": "leads",
+        "sourceEntityId": "person-kevin-warsh",
+        "targetEntityId": "org-federal-reserve",
+        "roleTitle": "Chair",
+        "description": "Chair of the Federal Reserve Board of Governors.",
+        "validFrom": "2026-05-15",
         "endState": "ongoing"
     },
     {
@@ -829,6 +2158,381 @@
         "endState": "ongoing"
     },
     {
+        "id": "rel-koch-funds-afp",
+        "typeId": "donated_to",
+        "sourceEntityId": "org-koch-inc",
+        "targetEntityId": "org-americans-for-prosperity",
+        "description": "Koch network funds Americans for Prosperity.",
+        "endState": "unknown"
+    },
+    {
+        "id": "rel-lachlan-murdoch-family-rupert-murdoch",
+        "typeId": "family",
+        "sourceEntityId": "person-lachlan-murdoch",
+        "targetEntityId": "person-rupert-murdoch",
+        "description": "Son of Rupert Murdoch.",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-lachlan-murdoch-leads-fox-corp",
+        "typeId": "leads",
+        "sourceEntityId": "person-lachlan-murdoch",
+        "targetEntityId": "org-fox-corp",
+        "roleTitle": "Executive Chair and CEO",
+        "description": "Executive chair and CEO of Fox Corporation.",
+        "validFrom": "2019-03",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-lachlan-murdoch-leads-news-corp",
+        "typeId": "leads",
+        "sourceEntityId": "person-lachlan-murdoch",
+        "targetEntityId": "org-news-corp",
+        "roleTitle": "Chair",
+        "description": "Chair of News Corp.",
+        "validFrom": "2023-11",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-lara-trump-family-eric-trump",
+        "typeId": "family",
+        "sourceEntityId": "person-lara-trump",
+        "targetEntityId": "person-eric-trump",
+        "description": "Married to Eric Trump.",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-lara-trump-leads-republican-party",
+        "typeId": "leads",
+        "sourceEntityId": "person-lara-trump",
+        "targetEntityId": "org-republican-party",
+        "roleTitle": "RNC Co-Chair",
+        "description": "Co-chair of the Republican National Committee.",
+        "validFrom": "2024-03",
+        "validTo": "2024-12",
+        "endState": "ended"
+    },
+    {
+        "id": "rel-larry-fink-founded-blackrock",
+        "typeId": "founded",
+        "sourceEntityId": "person-larry-fink",
+        "targetEntityId": "org-blackrock",
+        "description": "Co-founded BlackRock.",
+        "validFrom": "1988",
+        "endState": "unknown"
+    },
+    {
+        "id": "rel-larry-fink-leads-blackrock",
+        "typeId": "leads",
+        "sourceEntityId": "person-larry-fink",
+        "targetEntityId": "org-blackrock",
+        "roleTitle": "Chairman and CEO",
+        "description": "Chairman and CEO of BlackRock.",
+        "validFrom": "1988",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-lee-zeldin-holds-office-epa",
+        "typeId": "holds_office",
+        "sourceEntityId": "person-lee-zeldin",
+        "targetEntityId": "org-epa",
+        "roleTitle": "Administrator of the Environmental Protection Agency",
+        "description": "Administrator of the Environmental Protection Agency.",
+        "validFrom": "2025-01-29",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-lee-zeldin-member-of-republican-party",
+        "typeId": "member_of",
+        "sourceEntityId": "person-lee-zeldin",
+        "targetEntityId": "org-republican-party",
+        "description": "Republican Party member.",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-linda-mcmahon-holds-office-dept-education",
+        "typeId": "holds_office",
+        "sourceEntityId": "person-linda-mcmahon",
+        "targetEntityId": "org-dept-education",
+        "roleTitle": "Secretary of Education",
+        "description": "Secretary of Education.",
+        "validFrom": "2025-03-03",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-linda-mcmahon-member-of-republican-party",
+        "typeId": "member_of",
+        "sourceEntityId": "person-linda-mcmahon",
+        "targetEntityId": "org-republican-party",
+        "description": "Republican Party member.",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-lip-bu-tan-leads-intel",
+        "typeId": "leads",
+        "sourceEntityId": "person-lip-bu-tan",
+        "targetEntityId": "org-intel",
+        "roleTitle": "CEO",
+        "description": "Chief executive of Intel.",
+        "validFrom": "2025-03",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-lisa-cook-board-member-federal-reserve",
+        "typeId": "board_member",
+        "sourceEntityId": "person-lisa-cook",
+        "targetEntityId": "org-federal-reserve",
+        "description": "Member of the Fed Board of Governors.",
+        "validFrom": "2022-05-23",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-lisa-su-leads-amd",
+        "typeId": "leads",
+        "sourceEntityId": "person-lisa-su",
+        "targetEntityId": "org-amd",
+        "roleTitle": "Chair and CEO",
+        "description": "Chair and CEO of AMD.",
+        "validFrom": "2014-10",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-liz-shuler-leads-afl-cio",
+        "typeId": "leads",
+        "sourceEntityId": "person-liz-shuler",
+        "targetEntityId": "org-afl-cio",
+        "roleTitle": "President",
+        "description": "President of the AFL-CIO.",
+        "validFrom": "2021-08",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-mackenzie-scott-family-jeff-bezos",
+        "typeId": "family",
+        "sourceEntityId": "person-mackenzie-scott",
+        "targetEntityId": "person-jeff-bezos",
+        "description": "Former wife of Jeff Bezos.",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-mackenzie-scott-owns-amazon",
+        "typeId": "owns",
+        "sourceEntityId": "person-mackenzie-scott",
+        "targetEntityId": "org-amazon",
+        "description": "Major Amazon shareholder.",
+        "validFrom": "2019",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-marc-andreessen-board-member-meta",
+        "typeId": "board_member",
+        "sourceEntityId": "person-marc-andreessen",
+        "targetEntityId": "org-meta",
+        "description": "Member of Meta's board.",
+        "validFrom": "2008-06",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-marc-andreessen-donated-to-fairshake",
+        "typeId": "donated_to",
+        "sourceEntityId": "person-marc-andreessen",
+        "targetEntityId": "org-fairshake",
+        "description": "Donor to the crypto super PAC Fairshake.",
+        "validFrom": "2024",
+        "validTo": "2024-12",
+        "endState": "ended"
+    },
+    {
+        "id": "rel-marc-andreessen-founded-andreessen-horowitz",
+        "typeId": "founded",
+        "sourceEntityId": "person-marc-andreessen",
+        "targetEntityId": "org-andreessen-horowitz",
+        "description": "Co-founded Andreessen Horowitz.",
+        "validFrom": "2009",
+        "endState": "unknown"
+    },
+    {
+        "id": "rel-marco-rubio-holds-office-dept-state",
+        "typeId": "holds_office",
+        "sourceEntityId": "person-marco-rubio",
+        "targetEntityId": "org-dept-state",
+        "roleTitle": "Secretary of State",
+        "description": "Secretary of State.",
+        "validFrom": "2025-01-21",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-marco-rubio-holds-office-us-senate",
+        "typeId": "holds_office",
+        "sourceEntityId": "person-marco-rubio",
+        "targetEntityId": "org-us-senate",
+        "roleTitle": "U.S. Senator from Florida",
+        "description": "U.S. senator from Florida.",
+        "validFrom": "2011-01-03",
+        "validTo": "2025-01-20",
+        "endState": "ended"
+    },
+    {
+        "id": "rel-marco-rubio-member-of-republican-party",
+        "typeId": "member_of",
+        "sourceEntityId": "person-marco-rubio",
+        "targetEntityId": "org-republican-party",
+        "description": "Republican Party member.",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-maria-cantwell-holds-office-us-senate",
+        "typeId": "holds_office",
+        "sourceEntityId": "person-maria-cantwell",
+        "targetEntityId": "org-us-senate",
+        "roleTitle": "U.S. Senator from Washington",
+        "description": "U.S. Senator from Washington.",
+        "validFrom": "2001-01-03",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-maria-cantwell-member-of-democratic-party",
+        "typeId": "member_of",
+        "sourceEntityId": "person-maria-cantwell",
+        "targetEntityId": "org-democratic-party",
+        "description": "Democratic Party member.",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-maria-cantwell-represents-state-wa",
+        "typeId": "represents",
+        "sourceEntityId": "person-maria-cantwell",
+        "targetEntityId": "org-state-wa",
+        "roleTitle": "U.S. Senator from Washington",
+        "description": "Represents Washington in the U.S. Senate.",
+        "validFrom": "2001-01-03",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-mark-kelly-holds-office-us-senate",
+        "typeId": "holds_office",
+        "sourceEntityId": "person-mark-kelly",
+        "targetEntityId": "org-us-senate",
+        "roleTitle": "U.S. Senator from Arizona",
+        "description": "U.S. Senator from Arizona.",
+        "validFrom": "2020-12-02",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-mark-kelly-member-of-democratic-party",
+        "typeId": "member_of",
+        "sourceEntityId": "person-mark-kelly",
+        "targetEntityId": "org-democratic-party",
+        "description": "Democratic Party member.",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-mark-kelly-represents-state-az",
+        "typeId": "represents",
+        "sourceEntityId": "person-mark-kelly",
+        "targetEntityId": "org-state-az",
+        "roleTitle": "U.S. Senator from Arizona",
+        "description": "Represents Arizona in the U.S. Senate.",
+        "validFrom": "2020-12-02",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-mark-warner-holds-office-us-senate",
+        "typeId": "holds_office",
+        "sourceEntityId": "person-mark-warner",
+        "targetEntityId": "org-us-senate",
+        "roleTitle": "U.S. Senator from Virginia",
+        "description": "U.S. Senator from Virginia.",
+        "validFrom": "2009-01-03",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-mark-warner-member-of-democratic-party",
+        "typeId": "member_of",
+        "sourceEntityId": "person-mark-warner",
+        "targetEntityId": "org-democratic-party",
+        "description": "Democratic Party member.",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-mark-warner-represents-state-va",
+        "typeId": "represents",
+        "sourceEntityId": "person-mark-warner",
+        "targetEntityId": "org-state-va",
+        "roleTitle": "U.S. Senator from Virginia",
+        "description": "Represents Virginia in the U.S. Senate.",
+        "validFrom": "2009-01-03",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-markwayne-mullin-holds-office-dept-dhs",
+        "typeId": "holds_office",
+        "sourceEntityId": "person-markwayne-mullin",
+        "targetEntityId": "org-dept-dhs",
+        "roleTitle": "Secretary of Homeland Security",
+        "description": "Secretary of Homeland Security.",
+        "validFrom": "2026",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-markwayne-mullin-holds-office-us-senate",
+        "typeId": "holds_office",
+        "sourceEntityId": "person-markwayne-mullin",
+        "targetEntityId": "org-us-senate",
+        "roleTitle": "U.S. Senator from Oklahoma",
+        "description": "U.S. senator from Oklahoma before joining the Cabinet.",
+        "validFrom": "2023-01-12",
+        "validTo": "2026",
+        "endState": "ended"
+    },
+    {
+        "id": "rel-markwayne-mullin-member-of-republican-party",
+        "typeId": "member_of",
+        "sourceEntityId": "person-markwayne-mullin",
+        "targetEntityId": "org-republican-party",
+        "description": "Republican Party member.",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-masayoshi-son-leads-softbank",
+        "typeId": "leads",
+        "sourceEntityId": "person-masayoshi-son",
+        "targetEntityId": "org-softbank",
+        "roleTitle": "CEO",
+        "description": "Founder and CEO of SoftBank Group.",
+        "validFrom": "1981",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-masayoshi-son-leads-stargate",
+        "typeId": "leads",
+        "sourceEntityId": "person-masayoshi-son",
+        "targetEntityId": "org-stargate",
+        "roleTitle": "Chairman",
+        "description": "Chairman of Stargate.",
+        "validFrom": "2025-01",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-mccormick-bridgewater",
+        "typeId": "leads",
+        "sourceEntityId": "person-dave-mccormick",
+        "targetEntityId": "org-bridgewater",
+        "roleTitle": "CEO",
+        "description": "CEO of Bridgewater Associates before entering the Senate.",
+        "validFrom": "2017",
+        "validTo": "2022-01",
+        "endState": "ended"
+    },
+    {
+        "id": "rel-melania-trump-family-donald-trump",
+        "typeId": "family",
+        "sourceEntityId": "person-melania-trump",
+        "targetEntityId": "person-donald-trump",
+        "description": "Married to Donald Trump.",
+        "endState": "ongoing"
+    },
+    {
         "id": "rel-meta-donated-inaugural",
         "typeId": "donated_to",
         "sourceEntityId": "org-meta",
@@ -837,6 +2541,43 @@
         "validFrom": "2024-12",
         "validTo": "2024-12",
         "endState": "ended"
+    },
+    {
+        "id": "rel-michael-bloomberg-donated-to-future-forward",
+        "typeId": "donated_to",
+        "sourceEntityId": "person-michael-bloomberg",
+        "targetEntityId": "org-future-forward",
+        "description": "Contributor to Future Forward in 2024.",
+        "validFrom": "2024",
+        "validTo": "2024-12",
+        "endState": "ended"
+    },
+    {
+        "id": "rel-michael-bloomberg-founded-bloomberg-lp",
+        "typeId": "founded",
+        "sourceEntityId": "person-michael-bloomberg",
+        "targetEntityId": "org-bloomberg-lp",
+        "description": "Founded Bloomberg L.P.",
+        "validFrom": "1981",
+        "endState": "unknown"
+    },
+    {
+        "id": "rel-michelle-bowman-board-member-federal-reserve",
+        "typeId": "board_member",
+        "sourceEntityId": "person-michelle-bowman",
+        "targetEntityId": "org-federal-reserve",
+        "description": "Fed governor and vice chair for supervision.",
+        "validFrom": "2018-11-26",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-microsoft-stake-openai",
+        "typeId": "owns",
+        "sourceEntityId": "org-microsoft",
+        "targetEntityId": "org-openai",
+        "description": "Major investor in OpenAI.",
+        "validFrom": "2019",
+        "endState": "ongoing"
     },
     {
         "id": "rel-mike-dewine-governor",
@@ -853,6 +2594,100 @@
         "id": "rel-mike-dewine-party",
         "typeId": "member_of",
         "sourceEntityId": "person-mike-dewine",
+        "targetEntityId": "org-republican-party",
+        "description": "Republican Party member.",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-mike-johnson-holds-office-us-house",
+        "typeId": "holds_office",
+        "sourceEntityId": "person-mike-johnson",
+        "targetEntityId": "org-us-house",
+        "roleTitle": "Speaker of the House",
+        "description": "Speaker of the House.",
+        "validFrom": "2023-10-25",
+        "validTo": "2027-01-03",
+        "endState": "ended"
+    },
+    {
+        "id": "rel-mike-johnson-member-of-republican-party",
+        "typeId": "member_of",
+        "sourceEntityId": "person-mike-johnson",
+        "targetEntityId": "org-republican-party",
+        "description": "Republican Party member.",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-mike-waltz-holds-office-us-executive-office",
+        "typeId": "holds_office",
+        "sourceEntityId": "person-mike-waltz",
+        "targetEntityId": "org-us-executive-office",
+        "roleTitle": "National Security Adviser",
+        "description": "National security adviser until his 2025 reassignment.",
+        "validFrom": "2025-01-20",
+        "validTo": "2025-05",
+        "endState": "ended"
+    },
+    {
+        "id": "rel-mike-waltz-holds-office-us-mission-un",
+        "typeId": "holds_office",
+        "sourceEntityId": "person-mike-waltz",
+        "targetEntityId": "org-us-mission-un",
+        "roleTitle": "U.S. Ambassador to the United Nations",
+        "description": "U.S. Ambassador to the United Nations.",
+        "validFrom": "2025-09",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-mike-waltz-member-of-republican-party",
+        "typeId": "member_of",
+        "sourceEntityId": "person-mike-waltz",
+        "targetEntityId": "org-republican-party",
+        "description": "Republican Party member.",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-mikie-sherrill-holds-office-state-nj",
+        "typeId": "holds_office",
+        "sourceEntityId": "person-mikie-sherrill",
+        "targetEntityId": "org-state-nj",
+        "roleTitle": "Governor of New Jersey",
+        "description": "Governor of New Jersey.",
+        "validFrom": "2026-01-20",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-mikie-sherrill-member-of-democratic-party",
+        "typeId": "member_of",
+        "sourceEntityId": "person-mikie-sherrill",
+        "targetEntityId": "org-democratic-party",
+        "description": "Democratic Party member.",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-miriam-adelson-donated-to-maga-inc",
+        "typeId": "donated_to",
+        "sourceEntityId": "person-miriam-adelson",
+        "targetEntityId": "org-maga-inc",
+        "description": "Funded the pro-Trump super PAC Preserve America and MAGA-aligned groups in 2024.",
+        "validFrom": "2024",
+        "validTo": "2024-12",
+        "endState": "ended"
+    },
+    {
+        "id": "rel-mitch-mcconnell-holds-office-us-senate",
+        "typeId": "holds_office",
+        "sourceEntityId": "person-mitch-mcconnell",
+        "targetEntityId": "org-us-senate",
+        "roleTitle": "U.S. Senator from Kentucky",
+        "description": "U.S. senator from Kentucky; Senate Republican leader 2007–2025.",
+        "validFrom": "1985-01-03",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-mitch-mcconnell-member-of-republican-party",
+        "typeId": "member_of",
+        "sourceEntityId": "person-mitch-mcconnell",
         "targetEntityId": "org-republican-party",
         "description": "Republican Party member.",
         "endState": "ongoing"
@@ -875,6 +2710,16 @@
         "description": "Contributed roughly a quarter of a billion dollars to America PAC in the 2024 cycle.",
         "validFrom": "2024",
         "validTo": "2024-12",
+        "endState": "ended"
+    },
+    {
+        "id": "rel-musk-donated-maga-inc",
+        "typeId": "donated_to",
+        "sourceEntityId": "person-elon-musk",
+        "targetEntityId": "org-maga-inc",
+        "description": "Contributed to MAGA Inc.",
+        "validFrom": "2025",
+        "validTo": "2025-12",
         "endState": "ended"
     },
     {
@@ -946,6 +2791,62 @@
         "endState": "ended"
     },
     {
+        "id": "rel-mustafa-suleyman-founded-google-deepmind",
+        "typeId": "founded",
+        "sourceEntityId": "person-mustafa-suleyman",
+        "targetEntityId": "org-google-deepmind",
+        "description": "Co-founded DeepMind.",
+        "validFrom": "2010",
+        "endState": "unknown"
+    },
+    {
+        "id": "rel-mustafa-suleyman-leads-microsoft",
+        "typeId": "leads",
+        "sourceEntityId": "person-mustafa-suleyman",
+        "targetEntityId": "org-microsoft",
+        "roleTitle": "CEO of Microsoft AI",
+        "description": "Chief executive of Microsoft AI.",
+        "validFrom": "2024-03",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-nancy-pelosi-holds-office-us-house",
+        "typeId": "holds_office",
+        "sourceEntityId": "person-nancy-pelosi",
+        "targetEntityId": "org-us-house",
+        "roleTitle": "U.S. Representative",
+        "description": "U.S. representative from California; former Speaker.",
+        "validFrom": "1987-06-02",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-nancy-pelosi-member-of-democratic-party",
+        "typeId": "member_of",
+        "sourceEntityId": "person-nancy-pelosi",
+        "targetEntityId": "org-democratic-party",
+        "description": "Democratic Party member.",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-nancy-pelosi-represents-state-ca",
+        "typeId": "represents",
+        "sourceEntityId": "person-nancy-pelosi",
+        "targetEntityId": "org-state-ca",
+        "description": "Represents a California district in the House.",
+        "validFrom": "1987-06-02",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-neil-gorsuch-holds-office-supreme-court",
+        "typeId": "holds_office",
+        "sourceEntityId": "person-neil-gorsuch",
+        "targetEntityId": "org-supreme-court",
+        "roleTitle": "Associate Justice",
+        "description": "Associate Justice.",
+        "validFrom": "2017-04-10",
+        "endState": "ongoing"
+    },
+    {
         "id": "rel-newsom-appointed-padilla",
         "typeId": "appointed",
         "sourceEntityId": "person-gavin-newsom",
@@ -953,6 +2854,15 @@
         "description": "Appointed Alex Padilla to the Senate to fill Kamala Harris's seat.",
         "validFrom": "2021-01",
         "endState": "unknown"
+    },
+    {
+        "id": "rel-openai-owns-stargate",
+        "typeId": "owns",
+        "sourceEntityId": "org-openai",
+        "targetEntityId": "org-stargate",
+        "description": "Equity partner in Stargate.",
+        "validFrom": "2025-01",
+        "endState": "ongoing"
     },
     {
         "id": "rel-oracle-stargate",
@@ -980,6 +2890,236 @@
         "description": "Co-founded Google with Sergey Brin.",
         "validFrom": "1998",
         "endState": "unknown"
+    },
+    {
+        "id": "rel-pam-bondi-holds-office-dept-justice",
+        "typeId": "holds_office",
+        "sourceEntityId": "person-pam-bondi",
+        "targetEntityId": "org-dept-justice",
+        "roleTitle": "Attorney General",
+        "description": "Attorney General.",
+        "validFrom": "2025-02-05",
+        "validTo": "2026",
+        "endState": "ended"
+    },
+    {
+        "id": "rel-pam-bondi-member-of-republican-party",
+        "typeId": "member_of",
+        "sourceEntityId": "person-pam-bondi",
+        "targetEntityId": "org-republican-party",
+        "description": "Republican Party member.",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-paramount-owns-cbs-news",
+        "typeId": "owns",
+        "sourceEntityId": "org-paramount",
+        "targetEntityId": "org-cbs-news",
+        "description": "Paramount owns CBS News.",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-patrick-soon-shiong-owns-la-times",
+        "typeId": "owns",
+        "sourceEntityId": "person-patrick-soon-shiong",
+        "targetEntityId": "org-la-times",
+        "description": "Owns the Los Angeles Times.",
+        "validFrom": "2018-06",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-patty-murray-holds-office-us-senate",
+        "typeId": "holds_office",
+        "sourceEntityId": "person-patty-murray",
+        "targetEntityId": "org-us-senate",
+        "roleTitle": "U.S. Senator from Washington",
+        "description": "U.S. Senator from Washington.",
+        "validFrom": "1993-01-03",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-patty-murray-member-of-democratic-party",
+        "typeId": "member_of",
+        "sourceEntityId": "person-patty-murray",
+        "targetEntityId": "org-democratic-party",
+        "description": "Democratic Party member.",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-patty-murray-represents-state-wa",
+        "typeId": "represents",
+        "sourceEntityId": "person-patty-murray",
+        "targetEntityId": "org-state-wa",
+        "roleTitle": "U.S. Senator from Washington",
+        "description": "Represents Washington in the U.S. Senate.",
+        "validFrom": "1993-01-03",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-paul-singer-donated-to-senate-leadership-fund",
+        "typeId": "donated_to",
+        "sourceEntityId": "person-paul-singer",
+        "targetEntityId": "org-senate-leadership-fund",
+        "description": "Contributor to the Senate Leadership Fund.",
+        "validFrom": "2024",
+        "validTo": "2024-12",
+        "endState": "ended"
+    },
+    {
+        "id": "rel-paul-singer-founded-elliott",
+        "typeId": "founded",
+        "sourceEntityId": "person-paul-singer",
+        "targetEntityId": "org-elliott",
+        "description": "Founded Elliott Management.",
+        "validFrom": "1977",
+        "endState": "unknown"
+    },
+    {
+        "id": "rel-pete-aguilar-holds-office-us-house",
+        "typeId": "holds_office",
+        "sourceEntityId": "person-pete-aguilar",
+        "targetEntityId": "org-us-house",
+        "roleTitle": "House Democratic Caucus Chair",
+        "description": "U.S. representative from California; Democratic Caucus chair.",
+        "validFrom": "2015-01-03",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-pete-aguilar-member-of-democratic-party",
+        "typeId": "member_of",
+        "sourceEntityId": "person-pete-aguilar",
+        "targetEntityId": "org-democratic-party",
+        "description": "Democratic Party member.",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-pete-aguilar-represents-state-ca",
+        "typeId": "represents",
+        "sourceEntityId": "person-pete-aguilar",
+        "targetEntityId": "org-state-ca",
+        "description": "Represents a California district in the House.",
+        "validFrom": "2015-01-03",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-pete-hegseth-holds-office-dept-war",
+        "typeId": "holds_office",
+        "sourceEntityId": "person-pete-hegseth",
+        "targetEntityId": "org-dept-war",
+        "roleTitle": "Secretary of War",
+        "description": "Secretary of War.",
+        "validFrom": "2025-01-25",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-pete-hegseth-member-of-republican-party",
+        "typeId": "member_of",
+        "sourceEntityId": "person-pete-hegseth",
+        "targetEntityId": "org-republican-party",
+        "description": "Republican Party member.",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-peter-thiel-founded-founders-fund",
+        "typeId": "founded",
+        "sourceEntityId": "person-peter-thiel",
+        "targetEntityId": "org-founders-fund",
+        "description": "Founded Founders Fund.",
+        "validFrom": "2005",
+        "endState": "unknown"
+    },
+    {
+        "id": "rel-peter-thiel-founded-palantir",
+        "typeId": "founded",
+        "sourceEntityId": "person-peter-thiel",
+        "targetEntityId": "org-palantir",
+        "description": "Co-founded Palantir.",
+        "validFrom": "2003",
+        "endState": "unknown"
+    },
+    {
+        "id": "rel-peter-thiel-meta-board",
+        "typeId": "board_member",
+        "sourceEntityId": "person-peter-thiel",
+        "targetEntityId": "org-meta",
+        "description": "Early investor and Meta board member until 2022.",
+        "validFrom": "2005",
+        "validTo": "2022",
+        "endState": "ended"
+    },
+    {
+        "id": "rel-phil-knight-founded-nike",
+        "typeId": "founded",
+        "sourceEntityId": "person-phil-knight",
+        "targetEntityId": "org-nike",
+        "description": "Co-founded Nike.",
+        "validFrom": "1964",
+        "endState": "unknown"
+    },
+    {
+        "id": "rel-raphael-warnock-holds-office-us-senate",
+        "typeId": "holds_office",
+        "sourceEntityId": "person-raphael-warnock",
+        "targetEntityId": "org-us-senate",
+        "roleTitle": "U.S. Senator from Georgia",
+        "description": "U.S. Senator from Georgia.",
+        "validFrom": "2021-01-20",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-raphael-warnock-member-of-democratic-party",
+        "typeId": "member_of",
+        "sourceEntityId": "person-raphael-warnock",
+        "targetEntityId": "org-democratic-party",
+        "description": "Democratic Party member.",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-raphael-warnock-represents-state-ga",
+        "typeId": "represents",
+        "sourceEntityId": "person-raphael-warnock",
+        "targetEntityId": "org-state-ga",
+        "roleTitle": "U.S. Senator from Georgia",
+        "description": "Represents Georgia in the U.S. Senate.",
+        "validFrom": "2021-01-20",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-ray-dalio-founded-bridgewater",
+        "typeId": "founded",
+        "sourceEntityId": "person-ray-dalio",
+        "targetEntityId": "org-bridgewater",
+        "description": "Founded Bridgewater Associates.",
+        "validFrom": "1975",
+        "endState": "unknown"
+    },
+    {
+        "id": "rel-reid-hoffman-board-member-microsoft",
+        "typeId": "board_member",
+        "sourceEntityId": "person-reid-hoffman",
+        "targetEntityId": "org-microsoft",
+        "description": "Member of Microsoft's board.",
+        "validFrom": "2017-03",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-reid-hoffman-founded-linkedin",
+        "typeId": "founded",
+        "sourceEntityId": "person-reid-hoffman",
+        "targetEntityId": "org-linkedin",
+        "description": "Co-founded LinkedIn.",
+        "validFrom": "2002",
+        "endState": "unknown"
+    },
+    {
+        "id": "rel-richard-uihlein-donated-to-restoration-pac",
+        "typeId": "donated_to",
+        "sourceEntityId": "person-richard-uihlein",
+        "targetEntityId": "org-restoration-pac",
+        "description": "Principal funder of Restoration PAC.",
+        "validFrom": "2024",
+        "validTo": "2024-12",
+        "endState": "ended"
     },
     {
         "id": "rel-rick-scott-governor",
@@ -1018,6 +3158,16 @@
         "roleTitle": "U.S. Senator from Florida",
         "description": "U.S. senator from Florida.",
         "validFrom": "2019-01-08",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-robert-f-kennedy-jr-holds-office-dept-hhs",
+        "typeId": "holds_office",
+        "sourceEntityId": "person-robert-f-kennedy-jr",
+        "targetEntityId": "org-dept-hhs",
+        "roleTitle": "Secretary of Health and Human Services",
+        "description": "Secretary of Health and Human Services.",
+        "validFrom": "2025-02-13",
         "endState": "ongoing"
     },
     {
@@ -1060,6 +3210,127 @@
         "endState": "ongoing"
     },
     {
+        "id": "rel-roy-cooper-holds-office-us-senate",
+        "typeId": "holds_office",
+        "sourceEntityId": "person-roy-cooper",
+        "targetEntityId": "org-us-senate",
+        "roleTitle": "U.S. Senator from North Carolina",
+        "description": "Elected to the U.S. Senate from North Carolina in November 2026; term begins 2027-01-03.",
+        "validFrom": "2027-01-03",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-roy-cooper-member-of-democratic-party",
+        "typeId": "member_of",
+        "sourceEntityId": "person-roy-cooper",
+        "targetEntityId": "org-democratic-party",
+        "description": "Democratic Party member.",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-roy-cooper-represents-state-nc",
+        "typeId": "represents",
+        "sourceEntityId": "person-roy-cooper",
+        "targetEntityId": "org-state-nc",
+        "roleTitle": "U.S. Senator from North Carolina",
+        "description": "Represents North Carolina in the U.S. Senate.",
+        "validFrom": "2027-01-03",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-ruben-gallego-holds-office-us-senate",
+        "typeId": "holds_office",
+        "sourceEntityId": "person-ruben-gallego",
+        "targetEntityId": "org-us-senate",
+        "roleTitle": "U.S. Senator from Arizona",
+        "description": "U.S. Senator from Arizona.",
+        "validFrom": "2025-01-03",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-ruben-gallego-member-of-democratic-party",
+        "typeId": "member_of",
+        "sourceEntityId": "person-ruben-gallego",
+        "targetEntityId": "org-democratic-party",
+        "description": "Democratic Party member.",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-ruben-gallego-represents-state-az",
+        "typeId": "represents",
+        "sourceEntityId": "person-ruben-gallego",
+        "targetEntityId": "org-state-az",
+        "roleTitle": "U.S. Senator from Arizona",
+        "description": "Represents Arizona in the U.S. Senate.",
+        "validFrom": "2025-01-03",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-rupert-murdoch-founded-fox-corp",
+        "typeId": "founded",
+        "sourceEntityId": "person-rupert-murdoch",
+        "targetEntityId": "org-fox-corp",
+        "description": "Built Fox's U.S. media business.",
+        "validFrom": "1985",
+        "endState": "unknown"
+    },
+    {
+        "id": "rel-rupert-murdoch-founded-news-corp",
+        "typeId": "founded",
+        "sourceEntityId": "person-rupert-murdoch",
+        "targetEntityId": "org-news-corp",
+        "description": "Founded News Corp.",
+        "validFrom": "1980",
+        "endState": "unknown"
+    },
+    {
+        "id": "rel-russ-vought-holds-office-omb",
+        "typeId": "holds_office",
+        "sourceEntityId": "person-russ-vought",
+        "targetEntityId": "org-omb",
+        "roleTitle": "Director of the Office of Management and Budget",
+        "description": "Director of the Office of Management and Budget.",
+        "validFrom": "2025-02-07",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-russ-vought-member-of-republican-party",
+        "typeId": "member_of",
+        "sourceEntityId": "person-russ-vought",
+        "targetEntityId": "org-republican-party",
+        "description": "Republican Party member.",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-sam-altman-founded-openai",
+        "typeId": "founded",
+        "sourceEntityId": "person-sam-altman",
+        "targetEntityId": "org-openai",
+        "description": "Co-founded OpenAI.",
+        "validFrom": "2015",
+        "endState": "unknown"
+    },
+    {
+        "id": "rel-sam-altman-leads-openai",
+        "typeId": "leads",
+        "sourceEntityId": "person-sam-altman",
+        "targetEntityId": "org-openai",
+        "roleTitle": "CEO",
+        "description": "Chief executive of OpenAI.",
+        "validFrom": "2019",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-samuel-alito-holds-office-supreme-court",
+        "typeId": "holds_office",
+        "sourceEntityId": "person-samuel-alito",
+        "targetEntityId": "org-supreme-court",
+        "roleTitle": "Associate Justice",
+        "description": "Associate Justice.",
+        "validFrom": "2006-01-31",
+        "endState": "ongoing"
+    },
+    {
         "id": "rel-satya-nadella-leads",
         "typeId": "leads",
         "sourceEntityId": "person-satya-nadella",
@@ -1067,6 +3338,72 @@
         "roleTitle": "CEO",
         "description": "Chief executive of Microsoft.",
         "validFrom": "2014-02-04",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-schumer-majority-leader-2027",
+        "typeId": "leads",
+        "sourceEntityId": "person-chuck-schumer",
+        "targetEntityId": "org-us-senate",
+        "roleTitle": "Senate Majority Leader",
+        "description": "Elected by Senate Democrats to serve as majority leader in the 120th Congress.",
+        "validFrom": "2027-01-03",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-scott-bessent-employed-by-soros-fund",
+        "typeId": "employed_by",
+        "sourceEntityId": "person-scott-bessent",
+        "targetEntityId": "org-soros-fund",
+        "description": "Chief investment officer of Soros Fund Management.",
+        "validFrom": "2011",
+        "validTo": "2015",
+        "endState": "ended"
+    },
+    {
+        "id": "rel-scott-bessent-holds-office-dept-treasury",
+        "typeId": "holds_office",
+        "sourceEntityId": "person-scott-bessent",
+        "targetEntityId": "org-dept-treasury",
+        "roleTitle": "Secretary of the Treasury",
+        "description": "Secretary of the Treasury.",
+        "validFrom": "2025-01-28",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-scott-turner-holds-office-dept-hud",
+        "typeId": "holds_office",
+        "sourceEntityId": "person-scott-turner",
+        "targetEntityId": "org-dept-hud",
+        "roleTitle": "Secretary of Housing and Urban Development",
+        "description": "Secretary of Housing and Urban Development.",
+        "validFrom": "2025-02-05",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-scott-turner-member-of-republican-party",
+        "typeId": "member_of",
+        "sourceEntityId": "person-scott-turner",
+        "targetEntityId": "org-republican-party",
+        "description": "Republican Party member.",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-sean-duffy-holds-office-dept-transportation",
+        "typeId": "holds_office",
+        "sourceEntityId": "person-sean-duffy",
+        "targetEntityId": "org-dept-transportation",
+        "roleTitle": "Secretary of Transportation",
+        "description": "Secretary of Transportation.",
+        "validFrom": "2025-01-28",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-sean-duffy-member-of-republican-party",
+        "typeId": "member_of",
+        "sourceEntityId": "person-sean-duffy",
+        "targetEntityId": "org-republican-party",
+        "description": "Republican Party member.",
         "endState": "ongoing"
     },
     {
@@ -1109,6 +3446,25 @@
         "endState": "ended"
     },
     {
+        "id": "rel-softbank-owns-stargate",
+        "typeId": "owns",
+        "sourceEntityId": "org-softbank",
+        "targetEntityId": "org-stargate",
+        "description": "Equity partner in Stargate.",
+        "validFrom": "2025-01",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-sonia-sotomayor-holds-office-supreme-court",
+        "typeId": "holds_office",
+        "sourceEntityId": "person-sonia-sotomayor",
+        "targetEntityId": "org-supreme-court",
+        "roleTitle": "Associate Justice",
+        "description": "Associate Justice.",
+        "validFrom": "2009-08-08",
+        "endState": "ongoing"
+    },
+    {
         "id": "rel-spacex-owns-xai",
         "typeId": "owns",
         "sourceEntityId": "org-spacex",
@@ -1125,6 +3481,72 @@
         "roleTitle": "CEO",
         "description": "Chief executive of UnitedHealth Group.",
         "validFrom": "2025-05-13",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-stephen-miller-holds-office-us-executive-office",
+        "typeId": "holds_office",
+        "sourceEntityId": "person-stephen-miller",
+        "targetEntityId": "org-us-executive-office",
+        "roleTitle": "White House Deputy Chief of Staff for Policy",
+        "description": "White House Deputy Chief of Staff for Policy.",
+        "validFrom": "2025-01-20",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-stephen-miller-member-of-republican-party",
+        "typeId": "member_of",
+        "sourceEntityId": "person-stephen-miller",
+        "targetEntityId": "org-republican-party",
+        "description": "Republican Party member.",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-stephen-schwarzman-founded-blackstone",
+        "typeId": "founded",
+        "sourceEntityId": "person-stephen-schwarzman",
+        "targetEntityId": "org-blackstone",
+        "description": "Co-founded Blackstone.",
+        "validFrom": "1985",
+        "endState": "unknown"
+    },
+    {
+        "id": "rel-stephen-schwarzman-leads-blackstone",
+        "typeId": "leads",
+        "sourceEntityId": "person-stephen-schwarzman",
+        "targetEntityId": "org-blackstone",
+        "roleTitle": "Chairman and CEO",
+        "description": "Chairman and CEO of Blackstone.",
+        "validFrom": "1985",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-steve-scalise-holds-office-us-house",
+        "typeId": "holds_office",
+        "sourceEntityId": "person-steve-scalise",
+        "targetEntityId": "org-us-house",
+        "roleTitle": "House Majority Leader",
+        "description": "House Majority Leader.",
+        "validFrom": "2023-01-03",
+        "validTo": "2027-01-03",
+        "endState": "ended"
+    },
+    {
+        "id": "rel-steve-scalise-member-of-republican-party",
+        "typeId": "member_of",
+        "sourceEntityId": "person-steve-scalise",
+        "targetEntityId": "org-republican-party",
+        "description": "Republican Party member.",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-steve-witkoff-holds-office-dept-state",
+        "typeId": "holds_office",
+        "sourceEntityId": "person-steve-witkoff",
+        "targetEntityId": "org-dept-state",
+        "roleTitle": "Special Envoy",
+        "description": "Special Envoy.",
+        "validFrom": "2025-01-20",
         "endState": "ongoing"
     },
     {
@@ -1159,6 +3581,34 @@
         "endState": "ongoing"
     },
     {
+        "id": "rel-susie-wiles-holds-office-us-executive-office",
+        "typeId": "holds_office",
+        "sourceEntityId": "person-susie-wiles",
+        "targetEntityId": "org-us-executive-office",
+        "roleTitle": "White House Chief of Staff",
+        "description": "White House Chief of Staff.",
+        "validFrom": "2025-01-20",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-susie-wiles-member-of-republican-party",
+        "typeId": "member_of",
+        "sourceEntityId": "person-susie-wiles",
+        "targetEntityId": "org-republican-party",
+        "description": "Republican Party member.",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-suzanne-clark-leads-us-chamber",
+        "typeId": "leads",
+        "sourceEntityId": "person-suzanne-clark",
+        "targetEntityId": "org-us-chamber",
+        "roleTitle": "President and CEO",
+        "description": "President and CEO of the U.S. Chamber of Commerce.",
+        "validFrom": "2021-03",
+        "endState": "ongoing"
+    },
+    {
         "id": "rel-tammy-duckworth-party",
         "typeId": "member_of",
         "sourceEntityId": "person-tammy-duckworth",
@@ -1184,6 +3634,34 @@
         "roleTitle": "U.S. Senator from Illinois",
         "description": "U.S. senator from Illinois.",
         "validFrom": "2017-01-03",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-ted-budd-holds-office-us-senate",
+        "typeId": "holds_office",
+        "sourceEntityId": "person-ted-budd",
+        "targetEntityId": "org-us-senate",
+        "roleTitle": "U.S. Senator from North Carolina",
+        "description": "U.S. Senator from North Carolina.",
+        "validFrom": "2023-01-03",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-ted-budd-member-of-republican-party",
+        "typeId": "member_of",
+        "sourceEntityId": "person-ted-budd",
+        "targetEntityId": "org-republican-party",
+        "description": "Republican Party member.",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-ted-budd-represents-state-nc",
+        "typeId": "represents",
+        "sourceEntityId": "person-ted-budd",
+        "targetEntityId": "org-state-nc",
+        "roleTitle": "U.S. Senator from North Carolina",
+        "description": "Represents North Carolina in the U.S. Senate.",
+        "validFrom": "2023-01-03",
         "endState": "ongoing"
     },
     {
@@ -1215,12 +3693,454 @@
         "endState": "ongoing"
     },
     {
+        "id": "rel-ted-pick-leads-morgan-stanley",
+        "typeId": "leads",
+        "sourceEntityId": "person-ted-pick",
+        "targetEntityId": "org-morgan-stanley",
+        "roleTitle": "CEO",
+        "description": "Chief executive of Morgan Stanley.",
+        "validFrom": "2024-01",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-thom-tillis-holds-office-us-senate",
+        "typeId": "holds_office",
+        "sourceEntityId": "person-thom-tillis",
+        "targetEntityId": "org-us-senate",
+        "roleTitle": "U.S. Senator from North Carolina",
+        "description": "U.S. Senator from North Carolina. Leaves office in January 2027.",
+        "validFrom": "2015-01-03",
+        "validTo": "2027-01-03",
+        "endState": "ended"
+    },
+    {
+        "id": "rel-thom-tillis-member-of-republican-party",
+        "typeId": "member_of",
+        "sourceEntityId": "person-thom-tillis",
+        "targetEntityId": "org-republican-party",
+        "description": "Republican Party member.",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-thom-tillis-represents-state-nc",
+        "typeId": "represents",
+        "sourceEntityId": "person-thom-tillis",
+        "targetEntityId": "org-state-nc",
+        "roleTitle": "U.S. Senator from North Carolina",
+        "description": "Represents North Carolina in the U.S. Senate.",
+        "validFrom": "2015-01-03",
+        "validTo": "2027-01-03",
+        "endState": "ended"
+    },
+    {
+        "id": "rel-thomas-peterffy-founded-interactive-brokers",
+        "typeId": "founded",
+        "sourceEntityId": "person-thomas-peterffy",
+        "targetEntityId": "org-interactive-brokers",
+        "description": "Founded Interactive Brokers.",
+        "validFrom": "1978",
+        "endState": "unknown"
+    },
+    {
+        "id": "rel-tim-cook-board-member-apple",
+        "typeId": "board_member",
+        "sourceEntityId": "person-tim-cook",
+        "targetEntityId": "org-apple",
+        "description": "Executive chairman of Apple's board.",
+        "validFrom": "2026-09-01",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-tim-cook-leads-apple",
+        "typeId": "leads",
+        "sourceEntityId": "person-tim-cook",
+        "targetEntityId": "org-apple",
+        "roleTitle": "CEO",
+        "description": "CEO of Apple.",
+        "validFrom": "2011-08-24",
+        "validTo": "2026-09-01",
+        "endState": "ended"
+    },
+    {
+        "id": "rel-tim-kaine-holds-office-us-senate",
+        "typeId": "holds_office",
+        "sourceEntityId": "person-tim-kaine",
+        "targetEntityId": "org-us-senate",
+        "roleTitle": "U.S. Senator from Virginia",
+        "description": "U.S. Senator from Virginia.",
+        "validFrom": "2013-01-03",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-tim-kaine-member-of-democratic-party",
+        "typeId": "member_of",
+        "sourceEntityId": "person-tim-kaine",
+        "targetEntityId": "org-democratic-party",
+        "description": "Democratic Party member.",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-tim-kaine-represents-state-va",
+        "typeId": "represents",
+        "sourceEntityId": "person-tim-kaine",
+        "targetEntityId": "org-state-va",
+        "roleTitle": "U.S. Senator from Virginia",
+        "description": "Represents Virginia in the U.S. Senate.",
+        "validFrom": "2013-01-03",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-timothy-mellon-donated-to-maga-inc",
+        "typeId": "donated_to",
+        "sourceEntityId": "person-timothy-mellon",
+        "targetEntityId": "org-maga-inc",
+        "description": "Gave tens of millions of dollars to MAGA Inc.",
+        "validFrom": "2024",
+        "validTo": "2024-12",
+        "endState": "ended"
+    },
+    {
+        "id": "rel-todd-blanche-holds-office-dept-justice",
+        "typeId": "holds_office",
+        "sourceEntityId": "person-todd-blanche",
+        "targetEntityId": "org-dept-justice",
+        "roleTitle": "Attorney General",
+        "description": "Attorney General.",
+        "validFrom": "2026",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-tom-homan-holds-office-dept-dhs",
+        "typeId": "holds_office",
+        "sourceEntityId": "person-tom-homan",
+        "targetEntityId": "org-dept-dhs",
+        "roleTitle": "White House border czar",
+        "description": "White House border czar.",
+        "validFrom": "2025-01-20",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-trump-appointed-brooke-rollins",
+        "typeId": "appointed",
+        "sourceEntityId": "person-donald-trump",
+        "targetEntityId": "person-brooke-rollins",
+        "description": "Appointed Brooke Rollins as Secretary of Agriculture.",
+        "validFrom": "2025-02-13",
+        "endState": "unknown"
+    },
+    {
+        "id": "rel-trump-appointed-chris-wright",
+        "typeId": "appointed",
+        "sourceEntityId": "person-donald-trump",
+        "targetEntityId": "person-chris-wright",
+        "description": "Appointed Chris Wright as Secretary of Energy.",
+        "validFrom": "2025-02-04",
+        "endState": "unknown"
+    },
+    {
+        "id": "rel-trump-appointed-david-sacks",
+        "typeId": "appointed",
+        "sourceEntityId": "person-donald-trump",
+        "targetEntityId": "person-david-sacks",
+        "description": "Appointed David Sacks as White House AI and crypto czar.",
+        "validFrom": "2025-01-20",
+        "endState": "unknown"
+    },
+    {
+        "id": "rel-trump-appointed-doug-burgum",
+        "typeId": "appointed",
+        "sourceEntityId": "person-donald-trump",
+        "targetEntityId": "person-doug-burgum",
+        "description": "Appointed Doug Burgum as Secretary of the Interior.",
+        "validFrom": "2025-02-01",
+        "endState": "unknown"
+    },
+    {
+        "id": "rel-trump-appointed-doug-collins",
+        "typeId": "appointed",
+        "sourceEntityId": "person-donald-trump",
+        "targetEntityId": "person-doug-collins",
+        "description": "Appointed Doug Collins as Secretary of Veterans Affairs.",
+        "validFrom": "2025-02-05",
+        "endState": "unknown"
+    },
+    {
+        "id": "rel-trump-appointed-howard-lutnick",
+        "typeId": "appointed",
+        "sourceEntityId": "person-donald-trump",
+        "targetEntityId": "person-howard-lutnick",
+        "description": "Appointed Howard Lutnick as Secretary of Commerce.",
+        "validFrom": "2025-02-21",
+        "endState": "unknown"
+    },
+    {
+        "id": "rel-trump-appointed-jamieson-greer",
+        "typeId": "appointed",
+        "sourceEntityId": "person-donald-trump",
+        "targetEntityId": "person-jamieson-greer",
+        "description": "Appointed Jamieson Greer as U.S. Trade Representative.",
+        "validFrom": "2025-02-26",
+        "endState": "unknown"
+    },
+    {
+        "id": "rel-trump-appointed-jay-clayton",
+        "typeId": "appointed",
+        "sourceEntityId": "person-donald-trump",
+        "targetEntityId": "person-jay-clayton",
+        "description": "Appointed Jay Clayton as Director of National Intelligence.",
+        "validFrom": "2026-08-03",
+        "endState": "unknown"
+    },
+    {
+        "id": "rel-trump-appointed-john-ratcliffe",
+        "typeId": "appointed",
+        "sourceEntityId": "person-donald-trump",
+        "targetEntityId": "person-john-ratcliffe",
+        "description": "Appointed John Ratcliffe as Director of the Central Intelligence Agency.",
+        "validFrom": "2025-01-23",
+        "endState": "unknown"
+    },
+    {
+        "id": "rel-trump-appointed-kash-patel",
+        "typeId": "appointed",
+        "sourceEntityId": "person-donald-trump",
+        "targetEntityId": "person-kash-patel",
+        "description": "Appointed Kash Patel as Director of the FBI.",
+        "validFrom": "2025-02-21",
+        "endState": "unknown"
+    },
+    {
+        "id": "rel-trump-appointed-keith-sonderling",
+        "typeId": "appointed",
+        "sourceEntityId": "person-donald-trump",
+        "targetEntityId": "person-keith-sonderling",
+        "description": "Appointed Keith Sonderling as Secretary of Labor.",
+        "validFrom": "2026",
+        "endState": "unknown"
+    },
+    {
+        "id": "rel-trump-appointed-kelly-loeffler",
+        "typeId": "appointed",
+        "sourceEntityId": "person-donald-trump",
+        "targetEntityId": "person-kelly-loeffler",
+        "description": "Appointed Kelly Loeffler as Administrator of the Small Business Administration.",
+        "validFrom": "2025-02-20",
+        "endState": "unknown"
+    },
+    {
+        "id": "rel-trump-appointed-lee-zeldin",
+        "typeId": "appointed",
+        "sourceEntityId": "person-donald-trump",
+        "targetEntityId": "person-lee-zeldin",
+        "description": "Appointed Lee Zeldin as Administrator of the Environmental Protection Agency.",
+        "validFrom": "2025-01-29",
+        "endState": "unknown"
+    },
+    {
+        "id": "rel-trump-appointed-linda-mcmahon",
+        "typeId": "appointed",
+        "sourceEntityId": "person-donald-trump",
+        "targetEntityId": "person-linda-mcmahon",
+        "description": "Appointed Linda McMahon as Secretary of Education.",
+        "validFrom": "2025-03-03",
+        "endState": "unknown"
+    },
+    {
+        "id": "rel-trump-appointed-marco-rubio",
+        "typeId": "appointed",
+        "sourceEntityId": "person-donald-trump",
+        "targetEntityId": "person-marco-rubio",
+        "description": "Appointed Marco Rubio as Secretary of State.",
+        "validFrom": "2025-01-21",
+        "endState": "unknown"
+    },
+    {
+        "id": "rel-trump-appointed-markwayne-mullin",
+        "typeId": "appointed",
+        "sourceEntityId": "person-donald-trump",
+        "targetEntityId": "person-markwayne-mullin",
+        "description": "Appointed Markwayne Mullin as Secretary of Homeland Security.",
+        "validFrom": "2026",
+        "endState": "unknown"
+    },
+    {
+        "id": "rel-trump-appointed-mike-waltz",
+        "typeId": "appointed",
+        "sourceEntityId": "person-donald-trump",
+        "targetEntityId": "person-mike-waltz",
+        "description": "Appointed Mike Waltz as U.S. Ambassador to the United Nations.",
+        "validFrom": "2025-09",
+        "endState": "unknown"
+    },
+    {
+        "id": "rel-trump-appointed-pam-bondi",
+        "typeId": "appointed",
+        "sourceEntityId": "person-donald-trump",
+        "targetEntityId": "person-pam-bondi",
+        "description": "Appointed Pam Bondi as Attorney General.",
+        "validFrom": "2025-02-05",
+        "endState": "unknown"
+    },
+    {
+        "id": "rel-trump-appointed-pete-hegseth",
+        "typeId": "appointed",
+        "sourceEntityId": "person-donald-trump",
+        "targetEntityId": "person-pete-hegseth",
+        "description": "Appointed Pete Hegseth as Secretary of War.",
+        "validFrom": "2025-01-25",
+        "endState": "unknown"
+    },
+    {
+        "id": "rel-trump-appointed-robert-f-kennedy-jr",
+        "typeId": "appointed",
+        "sourceEntityId": "person-donald-trump",
+        "targetEntityId": "person-robert-f-kennedy-jr",
+        "description": "Appointed Robert F. Kennedy Jr. as Secretary of Health and Human Services.",
+        "validFrom": "2025-02-13",
+        "endState": "unknown"
+    },
+    {
+        "id": "rel-trump-appointed-russ-vought",
+        "typeId": "appointed",
+        "sourceEntityId": "person-donald-trump",
+        "targetEntityId": "person-russ-vought",
+        "description": "Appointed Russ Vought as Director of the Office of Management and Budget.",
+        "validFrom": "2025-02-07",
+        "endState": "unknown"
+    },
+    {
+        "id": "rel-trump-appointed-scott-bessent",
+        "typeId": "appointed",
+        "sourceEntityId": "person-donald-trump",
+        "targetEntityId": "person-scott-bessent",
+        "description": "Appointed Scott Bessent as Secretary of the Treasury.",
+        "validFrom": "2025-01-28",
+        "endState": "unknown"
+    },
+    {
+        "id": "rel-trump-appointed-scott-turner",
+        "typeId": "appointed",
+        "sourceEntityId": "person-donald-trump",
+        "targetEntityId": "person-scott-turner",
+        "description": "Appointed Scott Turner as Secretary of Housing and Urban Development.",
+        "validFrom": "2025-02-05",
+        "endState": "unknown"
+    },
+    {
+        "id": "rel-trump-appointed-sean-duffy",
+        "typeId": "appointed",
+        "sourceEntityId": "person-donald-trump",
+        "targetEntityId": "person-sean-duffy",
+        "description": "Appointed Sean Duffy as Secretary of Transportation.",
+        "validFrom": "2025-01-28",
+        "endState": "unknown"
+    },
+    {
+        "id": "rel-trump-appointed-stephen-miller",
+        "typeId": "appointed",
+        "sourceEntityId": "person-donald-trump",
+        "targetEntityId": "person-stephen-miller",
+        "description": "Appointed Stephen Miller as White House Deputy Chief of Staff for Policy.",
+        "validFrom": "2025-01-20",
+        "endState": "unknown"
+    },
+    {
+        "id": "rel-trump-appointed-steve-witkoff",
+        "typeId": "appointed",
+        "sourceEntityId": "person-donald-trump",
+        "targetEntityId": "person-steve-witkoff",
+        "description": "Appointed Steve Witkoff as Special Envoy.",
+        "validFrom": "2025-01-20",
+        "endState": "unknown"
+    },
+    {
+        "id": "rel-trump-appointed-susie-wiles",
+        "typeId": "appointed",
+        "sourceEntityId": "person-donald-trump",
+        "targetEntityId": "person-susie-wiles",
+        "description": "Appointed Susie Wiles as White House Chief of Staff.",
+        "validFrom": "2025-01-20",
+        "endState": "unknown"
+    },
+    {
+        "id": "rel-trump-appointed-todd-blanche",
+        "typeId": "appointed",
+        "sourceEntityId": "person-donald-trump",
+        "targetEntityId": "person-todd-blanche",
+        "description": "Appointed Todd Blanche as Attorney General.",
+        "validFrom": "2026",
+        "endState": "unknown"
+    },
+    {
+        "id": "rel-trump-appointed-tom-homan",
+        "typeId": "appointed",
+        "sourceEntityId": "person-donald-trump",
+        "targetEntityId": "person-tom-homan",
+        "description": "Appointed Tom Homan as White House border czar.",
+        "validFrom": "2025-01-20",
+        "endState": "unknown"
+    },
+    {
+        "id": "rel-trump-appointed-tulsi-gabbard",
+        "typeId": "appointed",
+        "sourceEntityId": "person-donald-trump",
+        "targetEntityId": "person-tulsi-gabbard",
+        "description": "Appointed Tulsi Gabbard as Director of National Intelligence.",
+        "validFrom": "2025-02-12",
+        "endState": "unknown"
+    },
+    {
         "id": "rel-trump-gop",
         "typeId": "member_of",
         "sourceEntityId": "person-donald-trump",
         "targetEntityId": "org-republican-party",
         "description": "Republican Party member and its 2016, 2020 and 2024 presidential nominee.",
         "endState": "ongoing"
+    },
+    {
+        "id": "rel-trump-nominated-amy-coney-barrett",
+        "typeId": "nominated",
+        "sourceEntityId": "person-donald-trump",
+        "targetEntityId": "person-amy-coney-barrett",
+        "description": "Nominated Amy Coney Barrett to the Supreme Court.",
+        "validFrom": "2020",
+        "endState": "unknown"
+    },
+    {
+        "id": "rel-trump-nominated-brett-kavanaugh",
+        "typeId": "nominated",
+        "sourceEntityId": "person-donald-trump",
+        "targetEntityId": "person-brett-kavanaugh",
+        "description": "Nominated Brett Kavanaugh to the Supreme Court.",
+        "validFrom": "2018",
+        "endState": "unknown"
+    },
+    {
+        "id": "rel-trump-nominated-jerome-powell",
+        "typeId": "nominated",
+        "sourceEntityId": "person-donald-trump",
+        "targetEntityId": "person-jerome-powell",
+        "description": "Nominated Jerome Powell as Fed chair in his first term.",
+        "validFrom": "2017-11",
+        "endState": "unknown"
+    },
+    {
+        "id": "rel-trump-nominated-kevin-warsh",
+        "typeId": "nominated",
+        "sourceEntityId": "person-donald-trump",
+        "targetEntityId": "person-kevin-warsh",
+        "description": "Nominated Kevin Warsh to chair the Federal Reserve.",
+        "validFrom": "2026",
+        "endState": "unknown"
+    },
+    {
+        "id": "rel-trump-nominated-neil-gorsuch",
+        "typeId": "nominated",
+        "sourceEntityId": "person-donald-trump",
+        "targetEntityId": "person-neil-gorsuch",
+        "description": "Nominated Neil Gorsuch to the Supreme Court.",
+        "validFrom": "2017",
+        "endState": "unknown"
     },
     {
         "id": "rel-trump-owns-tmtg",
@@ -1258,6 +4178,25 @@
         "roleTitle": "President of the United States",
         "description": "Serving as the 47th President of the United States.",
         "validFrom": "2025-01-20",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-tulsi-gabbard-holds-office-odni",
+        "typeId": "holds_office",
+        "sourceEntityId": "person-tulsi-gabbard",
+        "targetEntityId": "org-odni",
+        "roleTitle": "Director of National Intelligence",
+        "description": "Director of National Intelligence.",
+        "validFrom": "2025-02-12",
+        "validTo": "2026-08",
+        "endState": "ended"
+    },
+    {
+        "id": "rel-tulsi-gabbard-member-of-republican-party",
+        "typeId": "member_of",
+        "sourceEntityId": "person-tulsi-gabbard",
+        "targetEntityId": "org-republican-party",
+        "description": "Republican Party member.",
         "endState": "ongoing"
     },
     {

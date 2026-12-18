@@ -1,5 +1,13 @@
 [
     {
+        "entityId": "org-affinity-partners",
+        "organizationType": "investment firm"
+    },
+    {
+        "entityId": "org-afl-cio",
+        "organizationType": "labor federation"
+    },
+    {
         "entityId": "org-alphabet",
         "organizationType": "company"
     },
@@ -9,16 +17,48 @@
         "foundedOn": "1994"
     },
     {
+        "entityId": "org-amd",
+        "organizationType": "company"
+    },
+    {
         "entityId": "org-america-pac",
         "organizationType": "political action committee",
         "foundedOn": "2024"
+    },
+    {
+        "entityId": "org-americans-for-prosperity",
+        "organizationType": "advocacy group"
+    },
+    {
+        "entityId": "org-andreessen-horowitz",
+        "organizationType": "investment firm"
+    },
+    {
+        "entityId": "org-anthropic",
+        "organizationType": "company"
     },
     {
         "entityId": "org-apple",
         "organizationType": "company"
     },
     {
+        "entityId": "org-bank-of-america",
+        "organizationType": "bank"
+    },
+    {
         "entityId": "org-berkshire",
+        "organizationType": "company"
+    },
+    {
+        "entityId": "org-blackrock",
+        "organizationType": "investment firm"
+    },
+    {
+        "entityId": "org-blackstone",
+        "organizationType": "investment firm"
+    },
+    {
+        "entityId": "org-bloomberg-lp",
         "organizationType": "company"
     },
     {
@@ -27,16 +67,52 @@
         "foundedOn": "2000"
     },
     {
+        "entityId": "org-bridgewater",
+        "organizationType": "investment firm"
+    },
+    {
+        "entityId": "org-cantor-fitzgerald",
+        "organizationType": "investment firm"
+    },
+    {
         "entityId": "org-cardinal-health",
         "organizationType": "company"
+    },
+    {
+        "entityId": "org-cbs-news",
+        "organizationType": "news organization"
     },
     {
         "entityId": "org-cencora",
         "organizationType": "company"
     },
     {
+        "entityId": "org-cia",
+        "organizationType": "federal agency"
+    },
+    {
         "entityId": "org-cigna",
         "organizationType": "company"
+    },
+    {
+        "entityId": "org-citadel",
+        "organizationType": "investment firm"
+    },
+    {
+        "entityId": "org-citigroup",
+        "organizationType": "bank"
+    },
+    {
+        "entityId": "org-club-for-growth",
+        "organizationType": "advocacy group"
+    },
+    {
+        "entityId": "org-comcast",
+        "organizationType": "media company"
+    },
+    {
+        "entityId": "org-congressional-leadership-fund",
+        "organizationType": "political action committee"
     },
     {
         "entityId": "org-costco",
@@ -60,12 +136,136 @@
         "organizationType": "sports team"
     },
     {
+        "entityId": "org-dept-agriculture",
+        "organizationType": "federal department"
+    },
+    {
+        "entityId": "org-dept-commerce",
+        "organizationType": "federal department"
+    },
+    {
+        "entityId": "org-dept-dhs",
+        "organizationType": "federal department"
+    },
+    {
+        "entityId": "org-dept-education",
+        "organizationType": "federal department"
+    },
+    {
+        "entityId": "org-dept-energy",
+        "organizationType": "federal department"
+    },
+    {
+        "entityId": "org-dept-hhs",
+        "organizationType": "federal department"
+    },
+    {
+        "entityId": "org-dept-hud",
+        "organizationType": "federal department"
+    },
+    {
+        "entityId": "org-dept-interior",
+        "organizationType": "federal department"
+    },
+    {
+        "entityId": "org-dept-justice",
+        "organizationType": "federal department"
+    },
+    {
+        "entityId": "org-dept-labor",
+        "organizationType": "federal department"
+    },
+    {
+        "entityId": "org-dept-state",
+        "organizationType": "federal department"
+    },
+    {
+        "entityId": "org-dept-transportation",
+        "organizationType": "federal department"
+    },
+    {
+        "entityId": "org-dept-treasury",
+        "organizationType": "federal department"
+    },
+    {
+        "entityId": "org-dept-va",
+        "organizationType": "federal department"
+    },
+    {
+        "entityId": "org-dept-war",
+        "organizationType": "federal department"
+    },
+    {
+        "entityId": "org-disney",
+        "organizationType": "media company"
+    },
+    {
         "entityId": "org-doge",
         "organizationType": "federal government initiative",
         "foundedOn": "2025-01-20"
     },
     {
+        "entityId": "org-elliott",
+        "organizationType": "investment firm"
+    },
+    {
+        "entityId": "org-epa",
+        "organizationType": "federal agency"
+    },
+    {
         "entityId": "org-exxonmobil",
+        "organizationType": "company"
+    },
+    {
+        "entityId": "org-fairshake",
+        "organizationType": "political action committee"
+    },
+    {
+        "entityId": "org-fbi",
+        "organizationType": "federal agency"
+    },
+    {
+        "entityId": "org-fcc",
+        "organizationType": "federal agency"
+    },
+    {
+        "entityId": "org-federal-reserve",
+        "organizationType": "central bank"
+    },
+    {
+        "entityId": "org-founders-fund",
+        "organizationType": "investment firm"
+    },
+    {
+        "entityId": "org-fox-corp",
+        "organizationType": "media company"
+    },
+    {
+        "entityId": "org-future-forward",
+        "organizationType": "political action committee"
+    },
+    {
+        "entityId": "org-gates-foundation",
+        "organizationType": "foundation"
+    },
+    {
+        "entityId": "org-goldman-sachs",
+        "organizationType": "bank"
+    },
+    {
+        "entityId": "org-google-deepmind",
+        "organizationType": "company"
+    },
+    {
+        "entityId": "org-heritage-foundation",
+        "organizationType": "think tank"
+    },
+    {
+        "entityId": "org-intel",
+        "organizationType": "company"
+    },
+    {
+        "entityId": "org-interactive-brokers",
         "organizationType": "company"
     },
     {
@@ -73,8 +273,28 @@
         "organizationType": "company"
     },
     {
+        "entityId": "org-koch-inc",
+        "organizationType": "company"
+    },
+    {
         "entityId": "org-la-clippers",
         "organizationType": "sports team"
+    },
+    {
+        "entityId": "org-la-times",
+        "organizationType": "news organization"
+    },
+    {
+        "entityId": "org-linkedin",
+        "organizationType": "company"
+    },
+    {
+        "entityId": "org-maga-inc",
+        "organizationType": "political action committee"
+    },
+    {
+        "entityId": "org-mars-inc",
+        "organizationType": "company"
     },
     {
         "entityId": "org-mckesson",
@@ -91,13 +311,81 @@
         "foundedOn": "1975"
     },
     {
+        "entityId": "org-morgan-stanley",
+        "organizationType": "bank"
+    },
+    {
+        "entityId": "org-news-corp",
+        "organizationType": "media company"
+    },
+    {
+        "entityId": "org-nike",
+        "organizationType": "company"
+    },
+    {
+        "entityId": "org-nvidia",
+        "organizationType": "company"
+    },
+    {
+        "entityId": "org-nyt",
+        "organizationType": "news organization"
+    },
+    {
+        "entityId": "org-odni",
+        "organizationType": "federal agency"
+    },
+    {
+        "entityId": "org-omb",
+        "organizationType": "federal agency"
+    },
+    {
+        "entityId": "org-open-society",
+        "organizationType": "foundation"
+    },
+    {
+        "entityId": "org-openai",
+        "organizationType": "company"
+    },
+    {
         "entityId": "org-oracle",
         "organizationType": "company",
         "foundedOn": "1977"
     },
     {
+        "entityId": "org-palantir",
+        "organizationType": "company"
+    },
+    {
+        "entityId": "org-paramount",
+        "organizationType": "media company"
+    },
+    {
+        "entityId": "org-pershing-square",
+        "organizationType": "investment firm"
+    },
+    {
         "entityId": "org-republican-party",
         "organizationType": "political party"
+    },
+    {
+        "entityId": "org-restoration-pac",
+        "organizationType": "political action committee"
+    },
+    {
+        "entityId": "org-sba",
+        "organizationType": "federal agency"
+    },
+    {
+        "entityId": "org-senate-leadership-fund",
+        "organizationType": "political action committee"
+    },
+    {
+        "entityId": "org-softbank",
+        "organizationType": "company"
+    },
+    {
+        "entityId": "org-soros-fund",
+        "organizationType": "investment firm"
     },
     {
         "entityId": "org-spacex",
@@ -110,6 +398,10 @@
         "foundedOn": "2025-01"
     },
     {
+        "entityId": "org-state-az",
+        "organizationType": "state government"
+    },
+    {
         "entityId": "org-state-ca",
         "organizationType": "state government"
     },
@@ -118,7 +410,27 @@
         "organizationType": "state government"
     },
     {
+        "entityId": "org-state-ga",
+        "organizationType": "state government"
+    },
+    {
         "entityId": "org-state-il",
+        "organizationType": "state government"
+    },
+    {
+        "entityId": "org-state-mi",
+        "organizationType": "state government"
+    },
+    {
+        "entityId": "org-state-nc",
+        "organizationType": "state government"
+    },
+    {
+        "entityId": "org-state-nd",
+        "organizationType": "state government"
+    },
+    {
+        "entityId": "org-state-nj",
         "organizationType": "state government"
     },
     {
@@ -138,8 +450,28 @@
         "organizationType": "state government"
     },
     {
+        "entityId": "org-state-va",
+        "organizationType": "state government"
+    },
+    {
+        "entityId": "org-state-wa",
+        "organizationType": "state government"
+    },
+    {
+        "entityId": "org-supreme-court",
+        "organizationType": "federal court"
+    },
+    {
+        "entityId": "org-susquehanna",
+        "organizationType": "investment firm"
+    },
+    {
         "entityId": "org-tesla",
         "organizationType": "company"
+    },
+    {
+        "entityId": "org-thrive-capital",
+        "organizationType": "investment firm"
     },
     {
         "entityId": "org-tmtg",
@@ -160,13 +492,29 @@
         "organizationType": "company"
     },
     {
+        "entityId": "org-us-chamber",
+        "organizationType": "business association"
+    },
+    {
         "entityId": "org-us-executive-office",
         "organizationType": "federal government",
         "website": "https://www.whitehouse.gov"
     },
     {
+        "entityId": "org-us-house",
+        "organizationType": "federal legislature"
+    },
+    {
+        "entityId": "org-us-mission-un",
+        "organizationType": "federal agency"
+    },
+    {
         "entityId": "org-us-senate",
         "organizationType": "federal legislature"
+    },
+    {
+        "entityId": "org-ustr",
+        "organizationType": "federal agency"
     },
     {
         "entityId": "org-walmart",

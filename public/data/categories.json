@@ -7,7 +7,7 @@
     {
         "id": "billionaire",
         "axis": "display",
-        "label": "Top billionaire"
+        "label": "Billionaire"
     },
     {
         "id": "ceo",
@@ -38,5 +38,60 @@
         "id": "financial",
         "axis": "power",
         "label": "Financial"
+    },
+    {
+        "id": "cabinet",
+        "axis": "display",
+        "label": "Cabinet"
+    },
+    {
+        "id": "staff",
+        "axis": "display",
+        "label": "White House staff"
+    },
+    {
+        "id": "representative",
+        "axis": "display",
+        "label": "U.S. representative"
+    },
+    {
+        "id": "justice",
+        "axis": "display",
+        "label": "Supreme Court justice"
+    },
+    {
+        "id": "regulator",
+        "axis": "display",
+        "label": "Central bank and regulators"
+    },
+    {
+        "id": "family",
+        "axis": "display",
+        "label": "Trump family"
+    },
+    {
+        "id": "donor",
+        "axis": "display",
+        "label": "Major donor"
+    },
+    {
+        "id": "media",
+        "axis": "display",
+        "label": "Media leader"
+    },
+    {
+        "id": "tech",
+        "axis": "display",
+        "label": "Tech and AI leader"
+    },
+    {
+        "id": "finance",
+        "axis": "display",
+        "label": "Finance leader"
+    },
+    {
+        "id": "advocacy",
+        "axis": "display",
+        "label": "Advocacy leader"
     }
 ]
