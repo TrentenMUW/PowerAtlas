@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useState } from "react";
-import { Filter, Focus, Network, RotateCcw, Search, Settings, X } from "lucide-react";
+import { Filter, Focus, MessageSquareText, Network, RotateCcw, Search, Settings, X } from "lucide-react";
+import { ChatPanel } from "./components/ChatPanel";
 import { DetailPanel, type Selection } from "./components/DetailPanel";
 import { FilterPanel, defaultFilters } from "./components/FilterPanel";
 import { GraphCanvas } from "./components/GraphCanvas";
@@ -42,6 +43,7 @@ export default function App() {
     const [history, setHistory] = useState<Selection[]>([]);
     const [leftOpen, setLeftOpen] = useState(false);
     const [rightOpen, setRightOpen] = useState(false);
+    const [rightTab, setRightTab] = useState<"details" | "chat">("details");
     const [connectionOpen, setConnectionOpen] = useState(false);
     const [fromId, setFromId] = useState("");
     const [toId, setToId] = useState("");
@@ -84,6 +86,8 @@ export default function App() {
     const people = snapshot.entities.filter((item) => item.kind === "person").sort((a, b) => a.displayName.localeCompare(b.displayName));
 
     const navigate = (next: Selection) => { if (selection) setHistory((items) => [...items, selection]); setSelection(next); setRightOpen(true); };
+    const showDetails = (next: Selection) => { navigate(next); setRightTab("details"); };
+    const openChat = () => { setRightTab("chat"); setRightOpen(true); };
     const clearSelection = () => { setSelection(undefined); setRightOpen(false); };
     const findPath = () => {
         const ids = shortestPath(graph, fromId, toId);
@@ -101,10 +105,11 @@ export default function App() {
                 <input value={query} onChange={(event) => setQuery(event.target.value)} placeholder="Search people, roles, topics…" aria-label="Search directory" />
                 {query && <button className="clear-search" onClick={() => setQuery("")} aria-label="Clear search"><X size={14} /></button>}
                 <div className={`search-results ${query ? "visible" : ""}`}>
-                    {results.length ? results.map((result) => <button key={result.entityId} onClick={() => { navigate({ kind: "entity", id: result.entityId }); setQuery(""); }}><span>{result.label}</span><small>Matched {result.reason}</small></button>) : <p className="no-results">No matches.</p>}
+                    {results.length ? results.map((result) => <button key={result.entityId} onClick={() => { showDetails({ kind: "entity", id: result.entityId }); setQuery(""); }}><span>{result.label}</span><small>Matched {result.reason}</small></button>) : <p className="no-results">No matches.</p>}
                 </div>
             </div>
             <div className="snapshot-meta"><span>Snapshot {snapshot.manifest.snapshotDate}</span><small className={demo || preview || autoApproved ? "demo" : ""}>{demo ? "Fictional demo" : preview ? "Draft preview" : autoApproved ? "Test data" : "Reviewed records"}</small></div>
+            <button className={`tool-button ask-button ${rightTab === "chat" && rightOpen ? "active" : ""}`} onClick={openChat} aria-label="Ask the AI assistant"><MessageSquareText size={16} /><span>Ask</span></button>
             <button className="icon-button" onClick={() => setLeftOpen(true)} aria-label="Open settings"><Settings size={18} /></button>
         </header>
         {autoApproved && <div className="demo-banner" role="status"><strong>Test data.</strong> These records about real people were approved automatically while the site is being tested. They have not been reviewed by a person and may contain errors.</div>}
@@ -121,7 +126,7 @@ export default function App() {
                     </div>
                     <button className="icon-button" onClick={() => setResetToken((value) => value + 1)} title="Reset layout" aria-label="Reset layout"><RotateCcw size={16} /></button>
                 </div>
-                <GraphCanvas graph={displayGraph} selectedId={focusId} path={path} scaleByDegree={scaleByDegree} resetToken={resetToken} onSelectNode={(id) => navigate({ kind: "entity", id })} onSelectEdge={(edge) => navigate({ kind: "edge", edge })} />
+                <GraphCanvas graph={displayGraph} selectedId={focusId} path={path} scaleByDegree={scaleByDegree} resetToken={resetToken} onSelectNode={(id) => showDetails({ kind: "entity", id })} onSelectEdge={(edge) => showDetails({ kind: "edge", edge })} />
                 <div className="legend">
                     {legend.map((item) => <span key={item.id}><i className="dot" style={{ background: item.color }} />{item.label}</span>)}
                     {hasOrganizations && <span><i className="square" />Organization</span>}
@@ -131,8 +136,20 @@ export default function App() {
                 {!snapshot.entities.length ? <div className="empty-graph"><h2>No published records yet</h2><p>Approved records will appear here once they pass review.</p></div>
                     : !displayGraph.nodes.length && <div className="empty-graph"><h2>No records match</h2><p>Clear filters to restore eligible records.</p><button className="secondary-button" onClick={() => setFilters(defaultFilters)}>Reset filters</button></div>}
             </main>
-            <DetailPanel snapshot={snapshot} graph={graph} warning={recordWarning} selection={selection} open={rightOpen} close={clearSelection} canBack={history.length > 0}
-                back={() => { const prior = history.at(-1); if (prior) { setSelection(prior); setHistory((items) => items.slice(0, -1)); } }} selectEntity={(id) => navigate({ kind: "entity", id })} />
+            <aside className={`right-panel ${rightOpen ? "panel-open" : ""}`} aria-label="Details and assistant">
+                <div className="panel-tabs" role="tablist">
+                    <button role="tab" aria-selected={rightTab === "details"} className={rightTab === "details" ? "active" : ""} onClick={() => setRightTab("details")}>Details</button>
+                    <button role="tab" aria-selected={rightTab === "chat"} className={rightTab === "chat" ? "active" : ""} onClick={() => setRightTab("chat")}><MessageSquareText size={14} /> Ask AI</button>
+                </div>
+                <div className="panel-tab-body" hidden={rightTab !== "details"}>
+                    <DetailPanel snapshot={snapshot} graph={graph} warning={recordWarning} selection={selection} open={rightOpen} close={clearSelection} canBack={history.length > 0}
+                        back={() => { const prior = history.at(-1); if (prior) { setSelection(prior); setHistory((items) => items.slice(0, -1)); } }} selectEntity={(id) => navigate({ kind: "entity", id })} />
+                </div>
+                {/* Kept mounted while hidden so the conversation survives switching tabs. */}
+                <div className="panel-tab-body chat-tab" hidden={rightTab !== "chat"}>
+                    <ChatPanel snapshot={snapshot} selectEntity={(id) => navigate({ kind: "entity", id })} />
+                </div>
+            </aside>
         </div>
         {connectionOpen && <div className="modal-backdrop" onMouseDown={(event) => { if (event.target === event.currentTarget) setConnectionOpen(false); }}>
             <section className="connection-modal" role="dialog" aria-modal="true" aria-labelledby="connection-title">

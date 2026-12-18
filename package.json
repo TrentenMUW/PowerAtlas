@@ -9,6 +9,7 @@
     "scripts": {
         "dev": "vite",
         "build": "tsc -b && vite build && node scripts/package-pwa.mjs",
+        "build:worker": "node scripts/build-worker.mjs",
         "preview": "vite preview",
         "export": "tsx scripts/export-data.ts",
         "drafts": "tsx scripts/drafts.ts",
@@ -34,6 +35,7 @@
         "autoprefixer": "^10.7.1",
         "electron": "^45.8.2",
         "electron-builder": "^26.18.0",
+        "esbuild": "^0.28.2",
         "postcss": "^8.5.35",
         "tailwindcss": "3.4.17",
         "tsx": "^4.23.16",

@@ -43,6 +43,29 @@ npm run package:win
 
 That writes `release/Power Atlas.exe` (portable) and `release/Power Atlas Setup.exe` (an installer with Start-menu and desktop shortcuts). `npm run desktop` builds the app and opens it in a window without packaging. The desktop shell lives in `electron/main.cjs`; it serves the built `dist/` folder over a private `app://` address so the app behaves exactly as it does on a web host.
 
+## AI assistant
+
+The **Ask** button opens a chat tab in the side panel. Claude answers questions using only the published dataset: every person, organization, relationship, event and statement, sent as a compact text briefing (about 30,000 tokens, cached between questions). Names in answers are links that highlight the node on the graph. The assistant is told that a connection is not evidence of influence or wrongdoing, and to say when the data doesn't cover a question.
+
+There are two modes, chosen in the assistant's settings:
+
+- **Power Atlas assistant (hosted):** the site calls a small Cloudflare Worker (`worker/`) that holds the Anthropic API key, reads the *published* data from the live site, and limits who can call it (allowed origins, message size, about 10 questions per minute per visitor). The key never reaches the browser or this repository.
+- **Your own API key:** a visitor pastes their own Anthropic key. The browser calls Anthropic directly; the key is kept for the tab only unless "Remember" is ticked, and is never sent anywhere else.
+
+Shared code: `src/chat/context.ts` (dataset → briefing), `src/chat/prompt.ts` (instructions, models, limits), `src/chat/anthropic.ts` (API call), `src/chat/client.ts` (browser), `worker/src/index.ts` (Worker).
+
+### Setting up the hosted assistant (no command line)
+
+1. **Anthropic:** create an API key at console.anthropic.com. Setting a monthly spend limit there is recommended.
+2. **Cloudflare:** in the dashboard, go to **Workers & Pages → Create → Create Worker**, name it `power-atlas-chat`, and deploy the starter. Choose **Edit code**, replace everything with the contents of `worker/dist/worker.js`, and **Deploy**.
+3. In the Worker's **Settings → Variables and Secrets**, add a **Secret** named `ANTHROPIC_API_KEY` with your key. Optional plain-text variables: `MODEL` (default `claude-haiku-5-5`), `ALLOWED_ORIGINS`, `DATA_URL`.
+4. Copy the Worker's address (`https://power-atlas-chat.<your-subdomain>.workers.dev`).
+5. **GitHub:** in this repository, **Settings → Secrets and variables → Actions → Variables → New repository variable**: name `CHAT_ENDPOINT`, value the Worker address. Then re-run the **Deploy to GitHub Pages** workflow (or push any change).
+
+With the command line instead: `cd worker`, `npx wrangler login`, `npx wrangler secret put ANTHROPIC_API_KEY`, `npx wrangler deploy`. After changing `worker/src`, run `npm run build:worker` to refresh the paste-in bundle.
+
+For the desktop app, set `VITE_CHAT_ENDPOINT` to the Worker address before `npm run package:win` to enable hosted mode; own-key mode works either way.
+
 ## Using the graph
 
 - **Drag** a person or organization to rearrange the layout; **drag the background** to pan; **scroll** to zoom.

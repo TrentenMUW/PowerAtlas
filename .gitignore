@@ -22,3 +22,6 @@ scripts/*.d.ts
 .DS_Store
 Thumbs.db
 *.log
+
+# The bundled Worker is committed so it can be pasted into the Cloudflare dashboard
+!worker/dist/

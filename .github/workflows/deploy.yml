@@ -20,6 +20,8 @@ jobs:
     env:
       # The website build does not need the desktop (Electron) runtime.
       ELECTRON_SKIP_BINARY_DOWNLOAD: "1"
+      # URL of the Cloudflare Worker chat proxy (repository variable). Empty = own-key mode only.
+      VITE_CHAT_ENDPOINT: ${{ vars.CHAT_ENDPOINT }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
