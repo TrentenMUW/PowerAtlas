@@ -1,1 +1,490 @@
-[]
+[
+    {
+        "id": "org-alphabet",
+        "kind": "organization",
+        "displayName": "Alphabet",
+        "aliases": [
+            "Google",
+            "Alphabet Inc."
+        ]
+    },
+    {
+        "id": "org-amazon",
+        "kind": "organization",
+        "displayName": "Amazon",
+        "aliases": [
+            "Amazon.com"
+        ]
+    },
+    {
+        "id": "org-america-pac",
+        "kind": "organization",
+        "displayName": "America PAC",
+        "aliases": []
+    },
+    {
+        "id": "org-berkshire",
+        "kind": "organization",
+        "displayName": "Berkshire Hathaway",
+        "aliases": []
+    },
+    {
+        "id": "org-blue-origin",
+        "kind": "organization",
+        "displayName": "Blue Origin",
+        "aliases": []
+    },
+    {
+        "id": "org-dell",
+        "kind": "organization",
+        "displayName": "Dell Technologies",
+        "aliases": [
+            "Dell"
+        ]
+    },
+    {
+        "id": "org-democratic-party",
+        "kind": "organization",
+        "displayName": "Democratic Party",
+        "aliases": []
+    },
+    {
+        "id": "org-denver-broncos",
+        "kind": "organization",
+        "displayName": "Denver Broncos",
+        "aliases": [
+            "Broncos"
+        ]
+    },
+    {
+        "id": "org-doge",
+        "kind": "organization",
+        "displayName": "Department of Government Efficiency",
+        "aliases": [
+            "DOGE"
+        ]
+    },
+    {
+        "id": "org-la-clippers",
+        "kind": "organization",
+        "displayName": "Los Angeles Clippers",
+        "aliases": [
+            "Clippers"
+        ]
+    },
+    {
+        "id": "org-meta",
+        "kind": "organization",
+        "displayName": "Meta Platforms",
+        "aliases": [
+            "Meta",
+            "Facebook"
+        ]
+    },
+    {
+        "id": "org-microsoft",
+        "kind": "organization",
+        "displayName": "Microsoft",
+        "aliases": []
+    },
+    {
+        "id": "org-oracle",
+        "kind": "organization",
+        "displayName": "Oracle",
+        "aliases": [
+            "Oracle Corporation"
+        ]
+    },
+    {
+        "id": "org-republican-party",
+        "kind": "organization",
+        "displayName": "Republican Party",
+        "aliases": [
+            "GOP"
+        ]
+    },
+    {
+        "id": "org-spacex",
+        "kind": "organization",
+        "displayName": "SpaceX",
+        "aliases": [
+            "Space Exploration Technologies"
+        ]
+    },
+    {
+        "id": "org-stargate",
+        "kind": "organization",
+        "displayName": "Stargate LLC",
+        "aliases": [
+            "Stargate",
+            "Stargate Project"
+        ]
+    },
+    {
+        "id": "org-state-ca",
+        "kind": "organization",
+        "displayName": "State of California",
+        "aliases": [
+            "California state government"
+        ]
+    },
+    {
+        "id": "org-state-fl",
+        "kind": "organization",
+        "displayName": "State of Florida",
+        "aliases": [
+            "Florida state government"
+        ]
+    },
+    {
+        "id": "org-state-il",
+        "kind": "organization",
+        "displayName": "State of Illinois",
+        "aliases": [
+            "Illinois state government"
+        ]
+    },
+    {
+        "id": "org-state-ny",
+        "kind": "organization",
+        "displayName": "State of New York",
+        "aliases": [
+            "New York state government"
+        ]
+    },
+    {
+        "id": "org-state-oh",
+        "kind": "organization",
+        "displayName": "State of Ohio",
+        "aliases": [
+            "Ohio state government"
+        ]
+    },
+    {
+        "id": "org-state-pa",
+        "kind": "organization",
+        "displayName": "State of Pennsylvania",
+        "aliases": [
+            "Pennsylvania state government"
+        ]
+    },
+    {
+        "id": "org-state-tx",
+        "kind": "organization",
+        "displayName": "State of Texas",
+        "aliases": [
+            "Texas state government"
+        ]
+    },
+    {
+        "id": "org-tesla",
+        "kind": "organization",
+        "displayName": "Tesla",
+        "aliases": [
+            "Tesla, Inc."
+        ]
+    },
+    {
+        "id": "org-tmtg",
+        "kind": "organization",
+        "displayName": "Trump Media & Technology Group",
+        "aliases": [
+            "TMTG",
+            "Truth Social"
+        ]
+    },
+    {
+        "id": "org-trump-organization",
+        "kind": "organization",
+        "displayName": "The Trump Organization",
+        "aliases": []
+    },
+    {
+        "id": "org-trump-vance-inaugural",
+        "kind": "organization",
+        "displayName": "Trump Vance Inaugural Committee",
+        "aliases": []
+    },
+    {
+        "id": "org-us-executive-office",
+        "kind": "organization",
+        "displayName": "Executive Office of the President",
+        "aliases": [
+            "White House"
+        ]
+    },
+    {
+        "id": "org-us-senate",
+        "kind": "organization",
+        "displayName": "United States Senate",
+        "aliases": [
+            "U.S. Senate",
+            "Senate"
+        ]
+    },
+    {
+        "id": "org-walmart",
+        "kind": "organization",
+        "displayName": "Walmart",
+        "aliases": []
+    },
+    {
+        "id": "org-washington-post",
+        "kind": "organization",
+        "displayName": "The Washington Post",
+        "aliases": [
+            "WaPo"
+        ]
+    },
+    {
+        "id": "org-x-corp",
+        "kind": "organization",
+        "displayName": "X Corp.",
+        "aliases": [
+            "X",
+            "Twitter"
+        ]
+    },
+    {
+        "id": "org-xai",
+        "kind": "organization",
+        "displayName": "xAI",
+        "aliases": []
+    },
+    {
+        "id": "person-adam-schiff",
+        "kind": "person",
+        "displayName": "Adam Schiff",
+        "aliases": []
+    },
+    {
+        "id": "person-alex-padilla",
+        "kind": "person",
+        "displayName": "Alex Padilla",
+        "aliases": []
+    },
+    {
+        "id": "person-amy-acton",
+        "kind": "person",
+        "displayName": "Amy Acton",
+        "aliases": []
+    },
+    {
+        "id": "person-ashley-moody",
+        "kind": "person",
+        "displayName": "Ashley Moody",
+        "aliases": []
+    },
+    {
+        "id": "person-bernie-moreno",
+        "kind": "person",
+        "displayName": "Bernie Moreno",
+        "aliases": []
+    },
+    {
+        "id": "person-byron-donalds",
+        "kind": "person",
+        "displayName": "Byron Donalds",
+        "aliases": []
+    },
+    {
+        "id": "person-chuck-schumer",
+        "kind": "person",
+        "displayName": "Chuck Schumer",
+        "aliases": []
+    },
+    {
+        "id": "person-dave-mccormick",
+        "kind": "person",
+        "displayName": "Dave McCormick",
+        "aliases": []
+    },
+    {
+        "id": "person-dick-durbin",
+        "kind": "person",
+        "displayName": "Dick Durbin",
+        "aliases": []
+    },
+    {
+        "id": "person-donald-trump",
+        "kind": "person",
+        "displayName": "Donald Trump",
+        "aliases": []
+    },
+    {
+        "id": "person-elon-musk",
+        "kind": "person",
+        "displayName": "Elon Musk",
+        "aliases": []
+    },
+    {
+        "id": "person-gavin-newsom",
+        "kind": "person",
+        "displayName": "Gavin Newsom",
+        "aliases": []
+    },
+    {
+        "id": "person-gina-hinojosa",
+        "kind": "person",
+        "displayName": "Gina Hinojosa",
+        "aliases": []
+    },
+    {
+        "id": "person-greg-abbott",
+        "kind": "person",
+        "displayName": "Greg Abbott",
+        "aliases": []
+    },
+    {
+        "id": "person-james-talarico",
+        "kind": "person",
+        "displayName": "James Talarico",
+        "aliases": []
+    },
+    {
+        "id": "person-jb-pritzker",
+        "kind": "person",
+        "displayName": "JB Pritzker",
+        "aliases": [
+            "J. B. Pritzker"
+        ]
+    },
+    {
+        "id": "person-jeff-bezos",
+        "kind": "person",
+        "displayName": "Jeff Bezos",
+        "aliases": []
+    },
+    {
+        "id": "person-john-cornyn",
+        "kind": "person",
+        "displayName": "John Cornyn",
+        "aliases": []
+    },
+    {
+        "id": "person-john-fetterman",
+        "kind": "person",
+        "displayName": "John Fetterman",
+        "aliases": []
+    },
+    {
+        "id": "person-jon-husted",
+        "kind": "person",
+        "displayName": "Jon Husted",
+        "aliases": []
+    },
+    {
+        "id": "person-josh-shapiro",
+        "kind": "person",
+        "displayName": "Josh Shapiro",
+        "aliases": []
+    },
+    {
+        "id": "person-juliana-stratton",
+        "kind": "person",
+        "displayName": "Juliana Stratton",
+        "aliases": []
+    },
+    {
+        "id": "person-kathy-hochul",
+        "kind": "person",
+        "displayName": "Kathy Hochul",
+        "aliases": []
+    },
+    {
+        "id": "person-kirsten-gillibrand",
+        "kind": "person",
+        "displayName": "Kirsten Gillibrand",
+        "aliases": []
+    },
+    {
+        "id": "person-larry-ellison",
+        "kind": "person",
+        "displayName": "Larry Ellison",
+        "aliases": []
+    },
+    {
+        "id": "person-larry-page",
+        "kind": "person",
+        "displayName": "Larry Page",
+        "aliases": []
+    },
+    {
+        "id": "person-mark-zuckerberg",
+        "kind": "person",
+        "displayName": "Mark Zuckerberg",
+        "aliases": []
+    },
+    {
+        "id": "person-michael-dell",
+        "kind": "person",
+        "displayName": "Michael Dell",
+        "aliases": []
+    },
+    {
+        "id": "person-mike-dewine",
+        "kind": "person",
+        "displayName": "Mike DeWine",
+        "aliases": []
+    },
+    {
+        "id": "person-rick-scott",
+        "kind": "person",
+        "displayName": "Rick Scott",
+        "aliases": []
+    },
+    {
+        "id": "person-rob-walton",
+        "kind": "person",
+        "displayName": "Rob Walton",
+        "aliases": []
+    },
+    {
+        "id": "person-ron-desantis",
+        "kind": "person",
+        "displayName": "Ron DeSantis",
+        "aliases": []
+    },
+    {
+        "id": "person-sergey-brin",
+        "kind": "person",
+        "displayName": "Sergey Brin",
+        "aliases": []
+    },
+    {
+        "id": "person-sherrod-brown",
+        "kind": "person",
+        "displayName": "Sherrod Brown",
+        "aliases": []
+    },
+    {
+        "id": "person-steve-ballmer",
+        "kind": "person",
+        "displayName": "Steve Ballmer",
+        "aliases": []
+    },
+    {
+        "id": "person-tammy-duckworth",
+        "kind": "person",
+        "displayName": "Tammy Duckworth",
+        "aliases": []
+    },
+    {
+        "id": "person-ted-cruz",
+        "kind": "person",
+        "displayName": "Ted Cruz",
+        "aliases": []
+    },
+    {
+        "id": "person-warren-buffett",
+        "kind": "person",
+        "displayName": "Warren Buffett",
+        "aliases": []
+    },
+    {
+        "id": "person-xavier-becerra",
+        "kind": "person",
+        "displayName": "Xavier Becerra",
+        "aliases": []
+    }
+]

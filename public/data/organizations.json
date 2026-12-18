@@ -1,1 +1,149 @@
-[]
+[
+    {
+        "entityId": "org-alphabet",
+        "organizationType": "company"
+    },
+    {
+        "entityId": "org-amazon",
+        "organizationType": "company",
+        "foundedOn": "1994"
+    },
+    {
+        "entityId": "org-america-pac",
+        "organizationType": "political action committee",
+        "foundedOn": "2024"
+    },
+    {
+        "entityId": "org-berkshire",
+        "organizationType": "company"
+    },
+    {
+        "entityId": "org-blue-origin",
+        "organizationType": "company",
+        "foundedOn": "2000"
+    },
+    {
+        "entityId": "org-dell",
+        "organizationType": "company",
+        "foundedOn": "1984"
+    },
+    {
+        "entityId": "org-democratic-party",
+        "organizationType": "political party"
+    },
+    {
+        "entityId": "org-denver-broncos",
+        "organizationType": "sports team"
+    },
+    {
+        "entityId": "org-doge",
+        "organizationType": "federal government initiative",
+        "foundedOn": "2025-01-20"
+    },
+    {
+        "entityId": "org-la-clippers",
+        "organizationType": "sports team"
+    },
+    {
+        "entityId": "org-meta",
+        "organizationType": "company",
+        "foundedOn": "2004"
+    },
+    {
+        "entityId": "org-microsoft",
+        "organizationType": "company",
+        "foundedOn": "1975"
+    },
+    {
+        "entityId": "org-oracle",
+        "organizationType": "company",
+        "foundedOn": "1977"
+    },
+    {
+        "entityId": "org-republican-party",
+        "organizationType": "political party"
+    },
+    {
+        "entityId": "org-spacex",
+        "organizationType": "company",
+        "foundedOn": "2002"
+    },
+    {
+        "entityId": "org-stargate",
+        "organizationType": "company",
+        "foundedOn": "2025-01"
+    },
+    {
+        "entityId": "org-state-ca",
+        "organizationType": "state government"
+    },
+    {
+        "entityId": "org-state-fl",
+        "organizationType": "state government"
+    },
+    {
+        "entityId": "org-state-il",
+        "organizationType": "state government"
+    },
+    {
+        "entityId": "org-state-ny",
+        "organizationType": "state government"
+    },
+    {
+        "entityId": "org-state-oh",
+        "organizationType": "state government"
+    },
+    {
+        "entityId": "org-state-pa",
+        "organizationType": "state government"
+    },
+    {
+        "entityId": "org-state-tx",
+        "organizationType": "state government"
+    },
+    {
+        "entityId": "org-tesla",
+        "organizationType": "company"
+    },
+    {
+        "entityId": "org-tmtg",
+        "organizationType": "company",
+        "foundedOn": "2021"
+    },
+    {
+        "entityId": "org-trump-organization",
+        "organizationType": "company"
+    },
+    {
+        "entityId": "org-trump-vance-inaugural",
+        "organizationType": "inaugural committee",
+        "foundedOn": "2024"
+    },
+    {
+        "entityId": "org-us-executive-office",
+        "organizationType": "federal government",
+        "website": "https://www.whitehouse.gov"
+    },
+    {
+        "entityId": "org-us-senate",
+        "organizationType": "federal legislature"
+    },
+    {
+        "entityId": "org-walmart",
+        "organizationType": "company",
+        "foundedOn": "1962"
+    },
+    {
+        "entityId": "org-washington-post",
+        "organizationType": "news organization"
+    },
+    {
+        "entityId": "org-x-corp",
+        "organizationType": "company"
+    },
+    {
+        "entityId": "org-xai",
+        "organizationType": "company",
+        "foundedOn": "2023"
+    }
+]

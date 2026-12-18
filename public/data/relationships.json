@@ -1,1 +1,1159 @@
-[]
+[
+    {
+        "id": "rel-acton-health-director",
+        "typeId": "advises",
+        "sourceEntityId": "person-amy-acton",
+        "targetEntityId": "person-mike-dewine",
+        "roleTitle": "Director of the Ohio Department of Health",
+        "description": "Served as Ohio Department of Health director under Governor DeWine, including early in the COVID-19 pandemic.",
+        "validFrom": "2019-02",
+        "validTo": "2020-06",
+        "endState": "ended"
+    },
+    {
+        "id": "rel-adam-schiff-party",
+        "typeId": "member_of",
+        "sourceEntityId": "person-adam-schiff",
+        "targetEntityId": "org-democratic-party",
+        "description": "Democratic Party member.",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-adam-schiff-represents",
+        "typeId": "represents",
+        "sourceEntityId": "person-adam-schiff",
+        "targetEntityId": "org-state-ca",
+        "roleTitle": "U.S. Senator from California",
+        "description": "Represents California in the U.S. Senate.",
+        "validFrom": "2024-12-09",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-adam-schiff-senate",
+        "typeId": "holds_office",
+        "sourceEntityId": "person-adam-schiff",
+        "targetEntityId": "org-us-senate",
+        "roleTitle": "U.S. Senator from California",
+        "description": "U.S. senator from California.",
+        "validFrom": "2024-12-09",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-alex-padilla-party",
+        "typeId": "member_of",
+        "sourceEntityId": "person-alex-padilla",
+        "targetEntityId": "org-democratic-party",
+        "description": "Democratic Party member.",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-alex-padilla-represents",
+        "typeId": "represents",
+        "sourceEntityId": "person-alex-padilla",
+        "targetEntityId": "org-state-ca",
+        "roleTitle": "U.S. Senator from California",
+        "description": "Represents California in the U.S. Senate.",
+        "validFrom": "2021-01-20",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-alex-padilla-senate",
+        "typeId": "holds_office",
+        "sourceEntityId": "person-alex-padilla",
+        "targetEntityId": "org-us-senate",
+        "roleTitle": "U.S. Senator from California",
+        "description": "U.S. senator from California.",
+        "validFrom": "2021-01-20",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-amazon-donated-inaugural",
+        "typeId": "donated_to",
+        "sourceEntityId": "org-amazon",
+        "targetEntityId": "org-trump-vance-inaugural",
+        "description": "Amazon donated $1 million to the Trump inaugural fund.",
+        "validFrom": "2024-12",
+        "validTo": "2024-12",
+        "endState": "ended"
+    },
+    {
+        "id": "rel-amy-acton-governor",
+        "typeId": "holds_office",
+        "sourceEntityId": "person-amy-acton",
+        "targetEntityId": "org-state-oh",
+        "roleTitle": "Governor of Ohio",
+        "description": "Elected Governor of Ohio in November 2026; takes office in January 2027.",
+        "validFrom": "2027-01",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-amy-acton-party",
+        "typeId": "member_of",
+        "sourceEntityId": "person-amy-acton",
+        "targetEntityId": "org-democratic-party",
+        "description": "Democratic Party member.",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-ashley-moody-party",
+        "typeId": "member_of",
+        "sourceEntityId": "person-ashley-moody",
+        "targetEntityId": "org-republican-party",
+        "description": "Republican Party member.",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-ashley-moody-represents",
+        "typeId": "represents",
+        "sourceEntityId": "person-ashley-moody",
+        "targetEntityId": "org-state-fl",
+        "roleTitle": "U.S. Senator from Florida",
+        "description": "Represents Florida in the U.S. Senate.",
+        "validFrom": "2025-01-21",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-ashley-moody-senate",
+        "typeId": "holds_office",
+        "sourceEntityId": "person-ashley-moody",
+        "targetEntityId": "org-us-senate",
+        "roleTitle": "U.S. Senator from Florida",
+        "description": "U.S. senator from Florida.",
+        "validFrom": "2025-01-21",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-ballmer-leads-microsoft",
+        "typeId": "leads",
+        "sourceEntityId": "person-steve-ballmer",
+        "targetEntityId": "org-microsoft",
+        "roleTitle": "CEO",
+        "description": "Chief executive of Microsoft.",
+        "validFrom": "2000-01",
+        "validTo": "2014-02",
+        "endState": "ended"
+    },
+    {
+        "id": "rel-ballmer-owns-clippers",
+        "typeId": "owns",
+        "sourceEntityId": "person-steve-ballmer",
+        "targetEntityId": "org-la-clippers",
+        "description": "Bought the Los Angeles Clippers.",
+        "validFrom": "2014-08",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-bernie-moreno-party",
+        "typeId": "member_of",
+        "sourceEntityId": "person-bernie-moreno",
+        "targetEntityId": "org-republican-party",
+        "description": "Republican Party member.",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-bernie-moreno-represents",
+        "typeId": "represents",
+        "sourceEntityId": "person-bernie-moreno",
+        "targetEntityId": "org-state-oh",
+        "roleTitle": "U.S. Senator from Ohio",
+        "description": "Represents Ohio in the U.S. Senate.",
+        "validFrom": "2025-01-03",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-bernie-moreno-senate",
+        "typeId": "holds_office",
+        "sourceEntityId": "person-bernie-moreno",
+        "targetEntityId": "org-us-senate",
+        "roleTitle": "U.S. Senator from Ohio",
+        "description": "U.S. senator from Ohio.",
+        "validFrom": "2025-01-03",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-bezos-founded-amazon",
+        "typeId": "founded",
+        "sourceEntityId": "person-jeff-bezos",
+        "targetEntityId": "org-amazon",
+        "description": "Founded Amazon.",
+        "validFrom": "1994",
+        "endState": "unknown"
+    },
+    {
+        "id": "rel-bezos-founded-blue-origin",
+        "typeId": "founded",
+        "sourceEntityId": "person-jeff-bezos",
+        "targetEntityId": "org-blue-origin",
+        "description": "Founded Blue Origin.",
+        "validFrom": "2000",
+        "endState": "unknown"
+    },
+    {
+        "id": "rel-bezos-leads-amazon",
+        "typeId": "leads",
+        "sourceEntityId": "person-jeff-bezos",
+        "targetEntityId": "org-amazon",
+        "roleTitle": "Executive chair",
+        "description": "Executive chair of Amazon after stepping down as CEO in 2021.",
+        "validFrom": "2021-07-05",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-bezos-owns-wapo",
+        "typeId": "owns",
+        "sourceEntityId": "person-jeff-bezos",
+        "targetEntityId": "org-washington-post",
+        "description": "Bought The Washington Post.",
+        "validFrom": "2013-10",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-brin-board-alphabet",
+        "typeId": "board_member",
+        "sourceEntityId": "person-sergey-brin",
+        "targetEntityId": "org-alphabet",
+        "description": "Alphabet board member; returned to day-to-day work on Google's AI efforts.",
+        "validFrom": "2019-12",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-brin-founded-alphabet",
+        "typeId": "founded",
+        "sourceEntityId": "person-sergey-brin",
+        "targetEntityId": "org-alphabet",
+        "description": "Co-founded Google with Larry Page.",
+        "validFrom": "1998",
+        "endState": "unknown"
+    },
+    {
+        "id": "rel-buffett-leads-berkshire-ceo",
+        "typeId": "leads",
+        "sourceEntityId": "person-warren-buffett",
+        "targetEntityId": "org-berkshire",
+        "roleTitle": "CEO",
+        "description": "Chief executive of Berkshire Hathaway until handing the role to Greg Abel.",
+        "validFrom": "1970",
+        "validTo": "2025-12-31",
+        "endState": "ended"
+    },
+    {
+        "id": "rel-buffett-leads-berkshire-chair",
+        "typeId": "leads",
+        "sourceEntityId": "person-warren-buffett",
+        "targetEntityId": "org-berkshire",
+        "roleTitle": "Chairman",
+        "description": "Chairman of Berkshire Hathaway.",
+        "validFrom": "1970",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-buffett-owns-berkshire",
+        "typeId": "owns",
+        "sourceEntityId": "person-warren-buffett",
+        "targetEntityId": "org-berkshire",
+        "description": "Largest individual shareholder of Berkshire Hathaway.",
+        "validFrom": "1965",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-byron-donalds-governor",
+        "typeId": "holds_office",
+        "sourceEntityId": "person-byron-donalds",
+        "targetEntityId": "org-state-fl",
+        "roleTitle": "Governor of Florida",
+        "description": "Elected Governor of Florida in November 2026; takes office in January 2027.",
+        "validFrom": "2027-01",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-byron-donalds-party",
+        "typeId": "member_of",
+        "sourceEntityId": "person-byron-donalds",
+        "targetEntityId": "org-republican-party",
+        "description": "Republican Party member.",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-chuck-schumer-party",
+        "typeId": "member_of",
+        "sourceEntityId": "person-chuck-schumer",
+        "targetEntityId": "org-democratic-party",
+        "description": "Democratic Party member.",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-chuck-schumer-represents",
+        "typeId": "represents",
+        "sourceEntityId": "person-chuck-schumer",
+        "targetEntityId": "org-state-ny",
+        "roleTitle": "U.S. Senator from New York",
+        "description": "Represents New York in the U.S. Senate.",
+        "validFrom": "1999-01-03",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-chuck-schumer-senate",
+        "typeId": "holds_office",
+        "sourceEntityId": "person-chuck-schumer",
+        "targetEntityId": "org-us-senate",
+        "roleTitle": "U.S. Senator from New York",
+        "description": "U.S. senator from New York.",
+        "validFrom": "1999-01-03",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-dave-mccormick-party",
+        "typeId": "member_of",
+        "sourceEntityId": "person-dave-mccormick",
+        "targetEntityId": "org-republican-party",
+        "description": "Republican Party member.",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-dave-mccormick-represents",
+        "typeId": "represents",
+        "sourceEntityId": "person-dave-mccormick",
+        "targetEntityId": "org-state-pa",
+        "roleTitle": "U.S. Senator from Pennsylvania",
+        "description": "Represents Pennsylvania in the U.S. Senate.",
+        "validFrom": "2025-01-03",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-dave-mccormick-senate",
+        "typeId": "holds_office",
+        "sourceEntityId": "person-dave-mccormick",
+        "targetEntityId": "org-us-senate",
+        "roleTitle": "U.S. Senator from Pennsylvania",
+        "description": "U.S. senator from Pennsylvania.",
+        "validFrom": "2025-01-03",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-dell-founded-dell",
+        "typeId": "founded",
+        "sourceEntityId": "person-michael-dell",
+        "targetEntityId": "org-dell",
+        "description": "Founded Dell.",
+        "validFrom": "1984",
+        "endState": "unknown"
+    },
+    {
+        "id": "rel-dell-leads-dell",
+        "typeId": "leads",
+        "sourceEntityId": "person-michael-dell",
+        "targetEntityId": "org-dell",
+        "roleTitle": "Chair and CEO",
+        "description": "Chair and chief executive of Dell Technologies.",
+        "validFrom": "1984",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-dewine-senate",
+        "typeId": "holds_office",
+        "sourceEntityId": "person-mike-dewine",
+        "targetEntityId": "org-us-senate",
+        "roleTitle": "U.S. Senator from Ohio",
+        "description": "U.S. senator from Ohio before becoming governor.",
+        "validFrom": "1995-01-03",
+        "validTo": "2007-01-03",
+        "endState": "ended"
+    },
+    {
+        "id": "rel-dick-durbin-party",
+        "typeId": "member_of",
+        "sourceEntityId": "person-dick-durbin",
+        "targetEntityId": "org-democratic-party",
+        "description": "Democratic Party member.",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-dick-durbin-represents",
+        "typeId": "represents",
+        "sourceEntityId": "person-dick-durbin",
+        "targetEntityId": "org-state-il",
+        "roleTitle": "U.S. Senator from Illinois",
+        "description": "Represents Illinois in the U.S. Senate.",
+        "validFrom": "1997-01-03",
+        "validTo": "2027-01-03",
+        "endState": "ended"
+    },
+    {
+        "id": "rel-dick-durbin-senate",
+        "typeId": "holds_office",
+        "sourceEntityId": "person-dick-durbin",
+        "targetEntityId": "org-us-senate",
+        "roleTitle": "U.S. Senator from Illinois",
+        "description": "U.S. senator from Illinois. Leaves office 2027-01-03.",
+        "validFrom": "1997-01-03",
+        "validTo": "2027-01-03",
+        "endState": "ended"
+    },
+    {
+        "id": "rel-ellison-founded-oracle",
+        "typeId": "founded",
+        "sourceEntityId": "person-larry-ellison",
+        "targetEntityId": "org-oracle",
+        "description": "Co-founded Oracle.",
+        "validFrom": "1977",
+        "endState": "unknown"
+    },
+    {
+        "id": "rel-ellison-leads-oracle",
+        "typeId": "leads",
+        "sourceEntityId": "person-larry-ellison",
+        "targetEntityId": "org-oracle",
+        "roleTitle": "Chairman and CTO",
+        "description": "Chairman and chief technology officer of Oracle (CEO until 2014).",
+        "validFrom": "2014-09",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-gavin-newsom-governor",
+        "typeId": "holds_office",
+        "sourceEntityId": "person-gavin-newsom",
+        "targetEntityId": "org-state-ca",
+        "roleTitle": "Governor of California",
+        "description": "Governor of California. Leaves office in January 2027.",
+        "validFrom": "2019-01-07",
+        "validTo": "2027-01",
+        "endState": "ended"
+    },
+    {
+        "id": "rel-gavin-newsom-party",
+        "typeId": "member_of",
+        "sourceEntityId": "person-gavin-newsom",
+        "targetEntityId": "org-democratic-party",
+        "description": "Democratic Party member.",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-gina-hinojosa-governor",
+        "typeId": "holds_office",
+        "sourceEntityId": "person-gina-hinojosa",
+        "targetEntityId": "org-state-tx",
+        "roleTitle": "Governor of Texas",
+        "description": "Elected Governor of Texas in November 2026; takes office in January 2027.",
+        "validFrom": "2027-01",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-gina-hinojosa-party",
+        "typeId": "member_of",
+        "sourceEntityId": "person-gina-hinojosa",
+        "targetEntityId": "org-democratic-party",
+        "description": "Democratic Party member.",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-greg-abbott-governor",
+        "typeId": "holds_office",
+        "sourceEntityId": "person-greg-abbott",
+        "targetEntityId": "org-state-tx",
+        "roleTitle": "Governor of Texas",
+        "description": "Governor of Texas. Leaves office in January 2027.",
+        "validFrom": "2015-01-20",
+        "validTo": "2027-01",
+        "endState": "ended"
+    },
+    {
+        "id": "rel-greg-abbott-party",
+        "typeId": "member_of",
+        "sourceEntityId": "person-greg-abbott",
+        "targetEntityId": "org-republican-party",
+        "description": "Republican Party member.",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-husted-appointed-by-dewine",
+        "typeId": "appointed",
+        "sourceEntityId": "person-jon-husted",
+        "targetEntityId": "person-mike-dewine",
+        "description": "Appointed by Governor DeWine to fill JD Vance's seat; lost the 2026 special election to Sherrod Brown.",
+        "validFrom": "2025-01",
+        "endState": "unknown"
+    },
+    {
+        "id": "rel-james-talarico-party",
+        "typeId": "member_of",
+        "sourceEntityId": "person-james-talarico",
+        "targetEntityId": "org-democratic-party",
+        "description": "Democratic Party member.",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-james-talarico-represents",
+        "typeId": "represents",
+        "sourceEntityId": "person-james-talarico",
+        "targetEntityId": "org-state-tx",
+        "roleTitle": "U.S. Senator from Texas",
+        "description": "Represents Texas in the U.S. Senate.",
+        "validFrom": "2027-01-03",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-james-talarico-senate",
+        "typeId": "holds_office",
+        "sourceEntityId": "person-james-talarico",
+        "targetEntityId": "org-us-senate",
+        "roleTitle": "U.S. Senator from Texas",
+        "description": "Elected to the U.S. Senate from Texas in November 2026; term begins 2027-01-03.",
+        "validFrom": "2027-01-03",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-jb-pritzker-governor",
+        "typeId": "holds_office",
+        "sourceEntityId": "person-jb-pritzker",
+        "targetEntityId": "org-state-il",
+        "roleTitle": "Governor of Illinois",
+        "description": "Governor of Illinois.",
+        "validFrom": "2019-01-14",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-jb-pritzker-party",
+        "typeId": "member_of",
+        "sourceEntityId": "person-jb-pritzker",
+        "targetEntityId": "org-democratic-party",
+        "description": "Democratic Party member.",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-john-cornyn-party",
+        "typeId": "member_of",
+        "sourceEntityId": "person-john-cornyn",
+        "targetEntityId": "org-republican-party",
+        "description": "Republican Party member.",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-john-cornyn-represents",
+        "typeId": "represents",
+        "sourceEntityId": "person-john-cornyn",
+        "targetEntityId": "org-state-tx",
+        "roleTitle": "U.S. Senator from Texas",
+        "description": "Represents Texas in the U.S. Senate.",
+        "validFrom": "2002-12-02",
+        "validTo": "2027-01-03",
+        "endState": "ended"
+    },
+    {
+        "id": "rel-john-cornyn-senate",
+        "typeId": "holds_office",
+        "sourceEntityId": "person-john-cornyn",
+        "targetEntityId": "org-us-senate",
+        "roleTitle": "U.S. Senator from Texas",
+        "description": "U.S. senator from Texas. Leaves office 2027-01-03.",
+        "validFrom": "2002-12-02",
+        "validTo": "2027-01-03",
+        "endState": "ended"
+    },
+    {
+        "id": "rel-john-fetterman-party",
+        "typeId": "member_of",
+        "sourceEntityId": "person-john-fetterman",
+        "targetEntityId": "org-democratic-party",
+        "description": "Democratic Party member.",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-john-fetterman-represents",
+        "typeId": "represents",
+        "sourceEntityId": "person-john-fetterman",
+        "targetEntityId": "org-state-pa",
+        "roleTitle": "U.S. Senator from Pennsylvania",
+        "description": "Represents Pennsylvania in the U.S. Senate.",
+        "validFrom": "2023-01-03",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-john-fetterman-senate",
+        "typeId": "holds_office",
+        "sourceEntityId": "person-john-fetterman",
+        "targetEntityId": "org-us-senate",
+        "roleTitle": "U.S. Senator from Pennsylvania",
+        "description": "U.S. senator from Pennsylvania.",
+        "validFrom": "2023-01-03",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-jon-husted-party",
+        "typeId": "member_of",
+        "sourceEntityId": "person-jon-husted",
+        "targetEntityId": "org-republican-party",
+        "description": "Republican Party member.",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-jon-husted-represents",
+        "typeId": "represents",
+        "sourceEntityId": "person-jon-husted",
+        "targetEntityId": "org-state-oh",
+        "roleTitle": "U.S. Senator from Ohio",
+        "description": "Represents Ohio in the U.S. Senate.",
+        "validFrom": "2025-01-21",
+        "validTo": "2027-01",
+        "endState": "ended"
+    },
+    {
+        "id": "rel-jon-husted-senate",
+        "typeId": "holds_office",
+        "sourceEntityId": "person-jon-husted",
+        "targetEntityId": "org-us-senate",
+        "roleTitle": "U.S. Senator from Ohio",
+        "description": "U.S. senator from Ohio. Leaves office 2027-01.",
+        "validFrom": "2025-01-21",
+        "validTo": "2027-01",
+        "endState": "ended"
+    },
+    {
+        "id": "rel-josh-shapiro-governor",
+        "typeId": "holds_office",
+        "sourceEntityId": "person-josh-shapiro",
+        "targetEntityId": "org-state-pa",
+        "roleTitle": "Governor of Pennsylvania",
+        "description": "Governor of Pennsylvania.",
+        "validFrom": "2023-01-17",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-josh-shapiro-party",
+        "typeId": "member_of",
+        "sourceEntityId": "person-josh-shapiro",
+        "targetEntityId": "org-democratic-party",
+        "description": "Democratic Party member.",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-juliana-stratton-party",
+        "typeId": "member_of",
+        "sourceEntityId": "person-juliana-stratton",
+        "targetEntityId": "org-democratic-party",
+        "description": "Democratic Party member.",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-juliana-stratton-represents",
+        "typeId": "represents",
+        "sourceEntityId": "person-juliana-stratton",
+        "targetEntityId": "org-state-il",
+        "roleTitle": "U.S. Senator from Illinois",
+        "description": "Represents Illinois in the U.S. Senate.",
+        "validFrom": "2027-01-03",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-juliana-stratton-senate",
+        "typeId": "holds_office",
+        "sourceEntityId": "person-juliana-stratton",
+        "targetEntityId": "org-us-senate",
+        "roleTitle": "U.S. Senator from Illinois",
+        "description": "Elected to the U.S. Senate from Illinois in November 2026; term begins 2027-01-03.",
+        "validFrom": "2027-01-03",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-kathy-hochul-governor",
+        "typeId": "holds_office",
+        "sourceEntityId": "person-kathy-hochul",
+        "targetEntityId": "org-state-ny",
+        "roleTitle": "Governor of New York",
+        "description": "Governor of New York.",
+        "validFrom": "2021-08-24",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-kathy-hochul-party",
+        "typeId": "member_of",
+        "sourceEntityId": "person-kathy-hochul",
+        "targetEntityId": "org-democratic-party",
+        "description": "Democratic Party member.",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-kirsten-gillibrand-party",
+        "typeId": "member_of",
+        "sourceEntityId": "person-kirsten-gillibrand",
+        "targetEntityId": "org-democratic-party",
+        "description": "Democratic Party member.",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-kirsten-gillibrand-represents",
+        "typeId": "represents",
+        "sourceEntityId": "person-kirsten-gillibrand",
+        "targetEntityId": "org-state-ny",
+        "roleTitle": "U.S. Senator from New York",
+        "description": "Represents New York in the U.S. Senate.",
+        "validFrom": "2009-01-26",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-kirsten-gillibrand-senate",
+        "typeId": "holds_office",
+        "sourceEntityId": "person-kirsten-gillibrand",
+        "targetEntityId": "org-us-senate",
+        "roleTitle": "U.S. Senator from New York",
+        "description": "U.S. senator from New York.",
+        "validFrom": "2009-01-26",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-meta-donated-inaugural",
+        "typeId": "donated_to",
+        "sourceEntityId": "org-meta",
+        "targetEntityId": "org-trump-vance-inaugural",
+        "description": "Meta donated $1 million to the Trump inaugural fund.",
+        "validFrom": "2024-12",
+        "validTo": "2024-12",
+        "endState": "ended"
+    },
+    {
+        "id": "rel-mike-dewine-governor",
+        "typeId": "holds_office",
+        "sourceEntityId": "person-mike-dewine",
+        "targetEntityId": "org-state-oh",
+        "roleTitle": "Governor of Ohio",
+        "description": "Governor of Ohio. Leaves office in January 2027.",
+        "validFrom": "2019-01-14",
+        "validTo": "2027-01",
+        "endState": "ended"
+    },
+    {
+        "id": "rel-mike-dewine-party",
+        "typeId": "member_of",
+        "sourceEntityId": "person-mike-dewine",
+        "targetEntityId": "org-republican-party",
+        "description": "Republican Party member.",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-moody-appointed-by-desantis",
+        "typeId": "appointed",
+        "sourceEntityId": "person-ashley-moody",
+        "targetEntityId": "person-ron-desantis",
+        "description": "Appointed by Governor DeSantis to fill Marco Rubio's seat; won the 2026 special election.",
+        "validFrom": "2025-01",
+        "endState": "unknown"
+    },
+    {
+        "id": "rel-musk-advises-trump",
+        "typeId": "advises",
+        "sourceEntityId": "person-elon-musk",
+        "targetEntityId": "person-donald-trump",
+        "description": "Served as a senior adviser to President Trump.",
+        "validFrom": "2025-01-20",
+        "validTo": "2025-05-30",
+        "endState": "ended"
+    },
+    {
+        "id": "rel-musk-donated-america-pac",
+        "typeId": "donated_to",
+        "sourceEntityId": "person-elon-musk",
+        "targetEntityId": "org-america-pac",
+        "description": "Contributed roughly a quarter of a billion dollars to America PAC in the 2024 cycle.",
+        "validFrom": "2024",
+        "validTo": "2024-12",
+        "endState": "ended"
+    },
+    {
+        "id": "rel-musk-founded-america-pac",
+        "typeId": "founded",
+        "sourceEntityId": "person-elon-musk",
+        "targetEntityId": "org-america-pac",
+        "description": "Founded and funded America PAC to support Trump's 2024 campaign.",
+        "validFrom": "2024",
+        "endState": "unknown"
+    },
+    {
+        "id": "rel-musk-founded-spacex",
+        "typeId": "founded",
+        "sourceEntityId": "person-elon-musk",
+        "targetEntityId": "org-spacex",
+        "description": "Founded SpaceX.",
+        "validFrom": "2002",
+        "endState": "unknown"
+    },
+    {
+        "id": "rel-musk-founded-xai",
+        "typeId": "founded",
+        "sourceEntityId": "person-elon-musk",
+        "targetEntityId": "org-xai",
+        "description": "Founded xAI.",
+        "validFrom": "2023",
+        "endState": "unknown"
+    },
+    {
+        "id": "rel-musk-leads-doge",
+        "typeId": "leads",
+        "sourceEntityId": "person-elon-musk",
+        "targetEntityId": "org-doge",
+        "roleTitle": "Senior adviser",
+        "description": "Led the Department of Government Efficiency as a special government employee.",
+        "validFrom": "2025-01-20",
+        "validTo": "2025-05-30",
+        "endState": "ended"
+    },
+    {
+        "id": "rel-musk-leads-spacex",
+        "typeId": "leads",
+        "sourceEntityId": "person-elon-musk",
+        "targetEntityId": "org-spacex",
+        "roleTitle": "CEO",
+        "description": "Chief executive and chief engineer of SpaceX.",
+        "validFrom": "2002",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-musk-leads-tesla",
+        "typeId": "leads",
+        "sourceEntityId": "person-elon-musk",
+        "targetEntityId": "org-tesla",
+        "roleTitle": "CEO",
+        "description": "Chief executive of Tesla.",
+        "validFrom": "2008-10",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-musk-owns-x",
+        "typeId": "owns",
+        "sourceEntityId": "person-elon-musk",
+        "targetEntityId": "org-x-corp",
+        "description": "Acquired Twitter (now X) in 2022; later folded into xAI.",
+        "validFrom": "2022-10",
+        "validTo": "2025-03",
+        "endState": "ended"
+    },
+    {
+        "id": "rel-oracle-stargate",
+        "typeId": "owns",
+        "sourceEntityId": "org-oracle",
+        "targetEntityId": "org-stargate",
+        "description": "Equity partner in the Stargate AI infrastructure venture.",
+        "validFrom": "2025-01",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-padilla-appointed-by-newsom",
+        "typeId": "appointed",
+        "sourceEntityId": "person-alex-padilla",
+        "targetEntityId": "person-gavin-newsom",
+        "description": "Appointed to the Senate by Governor Newsom to fill Kamala Harris's seat.",
+        "validFrom": "2021-01",
+        "endState": "unknown"
+    },
+    {
+        "id": "rel-page-board-alphabet",
+        "typeId": "board_member",
+        "sourceEntityId": "person-larry-page",
+        "targetEntityId": "org-alphabet",
+        "description": "Alphabet board member and controlling shareholder after stepping down as CEO in 2019.",
+        "validFrom": "2019-12",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-page-founded-alphabet",
+        "typeId": "founded",
+        "sourceEntityId": "person-larry-page",
+        "targetEntityId": "org-alphabet",
+        "description": "Co-founded Google with Sergey Brin.",
+        "validFrom": "1998",
+        "endState": "unknown"
+    },
+    {
+        "id": "rel-rick-scott-governor",
+        "typeId": "holds_office",
+        "sourceEntityId": "person-rick-scott",
+        "targetEntityId": "org-state-fl",
+        "roleTitle": "Governor of Florida",
+        "description": "Governor of Florida before entering the Senate.",
+        "validFrom": "2011-01-04",
+        "validTo": "2019-01-07",
+        "endState": "ended"
+    },
+    {
+        "id": "rel-rick-scott-party",
+        "typeId": "member_of",
+        "sourceEntityId": "person-rick-scott",
+        "targetEntityId": "org-republican-party",
+        "description": "Republican Party member.",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-rick-scott-represents",
+        "typeId": "represents",
+        "sourceEntityId": "person-rick-scott",
+        "targetEntityId": "org-state-fl",
+        "roleTitle": "U.S. Senator from Florida",
+        "description": "Represents Florida in the U.S. Senate.",
+        "validFrom": "2019-01-08",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-rick-scott-senate",
+        "typeId": "holds_office",
+        "sourceEntityId": "person-rick-scott",
+        "targetEntityId": "org-us-senate",
+        "roleTitle": "U.S. Senator from Florida",
+        "description": "U.S. senator from Florida.",
+        "validFrom": "2019-01-08",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-ron-desantis-governor",
+        "typeId": "holds_office",
+        "sourceEntityId": "person-ron-desantis",
+        "targetEntityId": "org-state-fl",
+        "roleTitle": "Governor of Florida",
+        "description": "Governor of Florida. Leaves office in January 2027.",
+        "validFrom": "2019-01-08",
+        "validTo": "2027-01",
+        "endState": "ended"
+    },
+    {
+        "id": "rel-ron-desantis-party",
+        "typeId": "member_of",
+        "sourceEntityId": "person-ron-desantis",
+        "targetEntityId": "org-republican-party",
+        "description": "Republican Party member.",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-sherrod-brown-party",
+        "typeId": "member_of",
+        "sourceEntityId": "person-sherrod-brown",
+        "targetEntityId": "org-democratic-party",
+        "description": "Democratic Party member.",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-sherrod-brown-represents",
+        "typeId": "represents",
+        "sourceEntityId": "person-sherrod-brown",
+        "targetEntityId": "org-state-oh",
+        "roleTitle": "U.S. Senator from Ohio",
+        "description": "Represents Ohio in the U.S. Senate.",
+        "validFrom": "2027-01",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-sherrod-brown-senate",
+        "typeId": "holds_office",
+        "sourceEntityId": "person-sherrod-brown",
+        "targetEntityId": "org-us-senate",
+        "roleTitle": "U.S. Senator from Ohio",
+        "description": "Elected to the U.S. Senate from Ohio in November 2026; term begins 2027-01.",
+        "validFrom": "2027-01",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-sherrod-brown-senate-2007",
+        "typeId": "holds_office",
+        "sourceEntityId": "person-sherrod-brown",
+        "targetEntityId": "org-us-senate",
+        "roleTitle": "U.S. Senator from Ohio",
+        "description": "Previously U.S. senator from Ohio for three terms.",
+        "validFrom": "2007-01-03",
+        "validTo": "2025-01-03",
+        "endState": "ended"
+    },
+    {
+        "id": "rel-spacex-owns-xai",
+        "typeId": "owns",
+        "sourceEntityId": "org-spacex",
+        "targetEntityId": "org-xai",
+        "description": "SpaceX combined with xAI in 2026.",
+        "validFrom": "2026",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-stratton-lt-governor",
+        "typeId": "holds_office",
+        "sourceEntityId": "person-juliana-stratton",
+        "targetEntityId": "org-state-il",
+        "roleTitle": "Lieutenant Governor of Illinois",
+        "description": "Lieutenant Governor of Illinois under JB Pritzker.",
+        "validFrom": "2019-01-14",
+        "validTo": "2027-01",
+        "endState": "ended"
+    },
+    {
+        "id": "rel-stratton-running-mate-pritzker",
+        "typeId": "running_mate",
+        "sourceEntityId": "person-juliana-stratton",
+        "targetEntityId": "person-jb-pritzker",
+        "description": "Pritzker's running mate in 2018 and 2022.",
+        "validFrom": "2018",
+        "validTo": "2023-01",
+        "endState": "ended"
+    },
+    {
+        "id": "rel-tammy-duckworth-party",
+        "typeId": "member_of",
+        "sourceEntityId": "person-tammy-duckworth",
+        "targetEntityId": "org-democratic-party",
+        "description": "Democratic Party member.",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-tammy-duckworth-represents",
+        "typeId": "represents",
+        "sourceEntityId": "person-tammy-duckworth",
+        "targetEntityId": "org-state-il",
+        "roleTitle": "U.S. Senator from Illinois",
+        "description": "Represents Illinois in the U.S. Senate.",
+        "validFrom": "2017-01-03",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-tammy-duckworth-senate",
+        "typeId": "holds_office",
+        "sourceEntityId": "person-tammy-duckworth",
+        "targetEntityId": "org-us-senate",
+        "roleTitle": "U.S. Senator from Illinois",
+        "description": "U.S. senator from Illinois.",
+        "validFrom": "2017-01-03",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-ted-cruz-party",
+        "typeId": "member_of",
+        "sourceEntityId": "person-ted-cruz",
+        "targetEntityId": "org-republican-party",
+        "description": "Republican Party member.",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-ted-cruz-represents",
+        "typeId": "represents",
+        "sourceEntityId": "person-ted-cruz",
+        "targetEntityId": "org-state-tx",
+        "roleTitle": "U.S. Senator from Texas",
+        "description": "Represents Texas in the U.S. Senate.",
+        "validFrom": "2013-01-03",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-ted-cruz-senate",
+        "typeId": "holds_office",
+        "sourceEntityId": "person-ted-cruz",
+        "targetEntityId": "org-us-senate",
+        "roleTitle": "U.S. Senator from Texas",
+        "description": "U.S. senator from Texas.",
+        "validFrom": "2013-01-03",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-trump-gop",
+        "typeId": "member_of",
+        "sourceEntityId": "person-donald-trump",
+        "targetEntityId": "org-republican-party",
+        "description": "Republican Party member and its 2016, 2020 and 2024 presidential nominee.",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-trump-owns-tmtg",
+        "typeId": "owns",
+        "sourceEntityId": "person-donald-trump",
+        "targetEntityId": "org-tmtg",
+        "description": "Majority shareholder of Trump Media & Technology Group (shares held in a trust).",
+        "validFrom": "2021",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-trump-owns-trump-org",
+        "typeId": "owns",
+        "sourceEntityId": "person-donald-trump",
+        "targetEntityId": "org-trump-organization",
+        "description": "Owner of The Trump Organization; day-to-day control passed to his sons while in office.",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-trump-president-2017",
+        "typeId": "holds_office",
+        "sourceEntityId": "person-donald-trump",
+        "targetEntityId": "org-us-executive-office",
+        "roleTitle": "President of the United States",
+        "description": "Served as the 45th President of the United States.",
+        "validFrom": "2017-01-20",
+        "validTo": "2021-01-20",
+        "endState": "ended"
+    },
+    {
+        "id": "rel-trump-president-2025",
+        "typeId": "holds_office",
+        "sourceEntityId": "person-donald-trump",
+        "targetEntityId": "org-us-executive-office",
+        "roleTitle": "President of the United States",
+        "description": "Serving as the 47th President of the United States.",
+        "validFrom": "2025-01-20",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-walton-leads-walmart",
+        "typeId": "leads",
+        "sourceEntityId": "person-rob-walton",
+        "targetEntityId": "org-walmart",
+        "roleTitle": "Chairman",
+        "description": "Chairman of Walmart.",
+        "validFrom": "1992",
+        "validTo": "2015-06",
+        "endState": "ended"
+    },
+    {
+        "id": "rel-walton-owns-broncos",
+        "typeId": "owns",
+        "sourceEntityId": "person-rob-walton",
+        "targetEntityId": "org-denver-broncos",
+        "description": "Leads the ownership group that bought the Denver Broncos.",
+        "validFrom": "2022-08",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-xai-owns-x",
+        "typeId": "owns",
+        "sourceEntityId": "org-xai",
+        "targetEntityId": "org-x-corp",
+        "description": "xAI acquired X Corp. in an all-stock deal.",
+        "validFrom": "2025-03",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-xavier-becerra-governor",
+        "typeId": "holds_office",
+        "sourceEntityId": "person-xavier-becerra",
+        "targetEntityId": "org-state-ca",
+        "roleTitle": "Governor of California",
+        "description": "Elected Governor of California in November 2026; takes office in January 2027.",
+        "validFrom": "2027-01",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-xavier-becerra-party",
+        "typeId": "member_of",
+        "sourceEntityId": "person-xavier-becerra",
+        "targetEntityId": "org-democratic-party",
+        "description": "Democratic Party member.",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-zuckerberg-founded-meta",
+        "typeId": "founded",
+        "sourceEntityId": "person-mark-zuckerberg",
+        "targetEntityId": "org-meta",
+        "description": "Founded Facebook, now Meta Platforms.",
+        "validFrom": "2004-02",
+        "endState": "unknown"
+    },
+    {
+        "id": "rel-zuckerberg-leads-meta",
+        "typeId": "leads",
+        "sourceEntityId": "person-mark-zuckerberg",
+        "targetEntityId": "org-meta",
+        "roleTitle": "Chair and CEO",
+        "description": "Chair and chief executive of Meta.",
+        "validFrom": "2004",
+        "endState": "ongoing"
+    }
+]

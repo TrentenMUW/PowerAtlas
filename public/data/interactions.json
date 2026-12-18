@@ -1,1 +1,56 @@
-[]
+[
+    {
+        "id": "event-2024-11-27-zuckerberg-trump:meeting",
+        "eventId": "event-2024-11-27-zuckerberg-trump",
+        "type": "meeting",
+        "sourceEntityId": "person-mark-zuckerberg",
+        "targetEntityId": "person-donald-trump",
+        "directed": false,
+        "description": "Zuckerberg met Trump over dinner at Mar-a-Lago after the 2024 election."
+    },
+    {
+        "id": "event-2024-12-18-bezos-trump:meeting",
+        "eventId": "event-2024-12-18-bezos-trump",
+        "type": "meeting",
+        "sourceEntityId": "person-jeff-bezos",
+        "targetEntityId": "person-donald-trump",
+        "directed": false,
+        "description": "Bezos met Trump at Mar-a-Lago in December 2024."
+    },
+    {
+        "id": "event-2025-01-21-stargate-announcement:appearance",
+        "eventId": "event-2025-01-21-stargate-announcement",
+        "type": "joint appearance",
+        "sourceEntityId": "person-donald-trump",
+        "targetEntityId": "person-larry-ellison",
+        "directed": false,
+        "description": "Appeared together at the White House to announce Stargate."
+    },
+    {
+        "id": "event-2025-01-24-trump-newsom-la:meeting",
+        "eventId": "event-2025-01-24-trump-newsom-la",
+        "type": "meeting",
+        "sourceEntityId": "person-donald-trump",
+        "targetEntityId": "person-gavin-newsom",
+        "directed": false,
+        "description": "Newsom greeted Trump on arrival in Los Angeles and discussed the wildfire response."
+    },
+    {
+        "id": "event-2025-05-30-musk-oval-office:meeting",
+        "eventId": "event-2025-05-30-musk-oval-office",
+        "type": "meeting",
+        "sourceEntityId": "person-donald-trump",
+        "targetEntityId": "person-elon-musk",
+        "directed": false,
+        "description": "Trump hosted Musk in the Oval Office to mark the end of his government role."
+    },
+    {
+        "id": "event-2026-10-23-trump-donalds-rally:appearance",
+        "eventId": "event-2026-10-23-trump-donalds-rally",
+        "type": "joint appearance",
+        "sourceEntityId": "person-donald-trump",
+        "targetEntityId": "person-byron-donalds",
+        "directed": false,
+        "description": "Appeared together on stage at a campaign rally."
+    }
+]

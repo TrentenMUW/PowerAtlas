@@ -1,1 +1,152 @@
-[]
+[
+    {
+        "id": "event-2025-01-20-inauguration:topic:elections",
+        "topicId": "elections",
+        "eventId": "event-2025-01-20-inauguration"
+    },
+    {
+        "id": "event-2025-01-21-stargate-announcement:topic:ai",
+        "topicId": "ai",
+        "eventId": "event-2025-01-21-stargate-announcement"
+    },
+    {
+        "id": "event-2025-01-24-trump-newsom-la:topic:disaster-response",
+        "topicId": "disaster-response",
+        "eventId": "event-2025-01-24-trump-newsom-la"
+    },
+    {
+        "id": "event-2025-05-30-musk-oval-office:topic:government-efficiency",
+        "topicId": "government-efficiency",
+        "eventId": "event-2025-05-30-musk-oval-office"
+    },
+    {
+        "id": "event-2026-10-23-trump-donalds-rally:topic:elections",
+        "topicId": "elections",
+        "eventId": "event-2026-10-23-trump-donalds-rally"
+    },
+    {
+        "id": "rel-amazon-donated-inaugural:topic:elections",
+        "topicId": "elections",
+        "relationshipId": "rel-amazon-donated-inaugural"
+    },
+    {
+        "id": "rel-bezos-founded-blue-origin:topic:space",
+        "topicId": "space",
+        "relationshipId": "rel-bezos-founded-blue-origin"
+    },
+    {
+        "id": "rel-bezos-owns-wapo:topic:media",
+        "topicId": "media",
+        "relationshipId": "rel-bezos-owns-wapo"
+    },
+    {
+        "id": "rel-brin-board-alphabet:topic:ai",
+        "topicId": "ai",
+        "relationshipId": "rel-brin-board-alphabet"
+    },
+    {
+        "id": "rel-meta-donated-inaugural:topic:elections",
+        "topicId": "elections",
+        "relationshipId": "rel-meta-donated-inaugural"
+    },
+    {
+        "id": "rel-musk-advises-trump:topic:government-efficiency",
+        "topicId": "government-efficiency",
+        "relationshipId": "rel-musk-advises-trump"
+    },
+    {
+        "id": "rel-musk-donated-america-pac:topic:elections",
+        "topicId": "elections",
+        "relationshipId": "rel-musk-donated-america-pac"
+    },
+    {
+        "id": "rel-musk-founded-america-pac:topic:elections",
+        "topicId": "elections",
+        "relationshipId": "rel-musk-founded-america-pac"
+    },
+    {
+        "id": "rel-musk-founded-spacex:topic:space",
+        "topicId": "space",
+        "relationshipId": "rel-musk-founded-spacex"
+    },
+    {
+        "id": "rel-musk-founded-xai:topic:ai",
+        "topicId": "ai",
+        "relationshipId": "rel-musk-founded-xai"
+    },
+    {
+        "id": "rel-musk-leads-doge:topic:government-efficiency",
+        "topicId": "government-efficiency",
+        "relationshipId": "rel-musk-leads-doge"
+    },
+    {
+        "id": "rel-musk-leads-spacex:topic:space",
+        "topicId": "space",
+        "relationshipId": "rel-musk-leads-spacex"
+    },
+    {
+        "id": "rel-musk-owns-x:topic:media",
+        "topicId": "media",
+        "relationshipId": "rel-musk-owns-x"
+    },
+    {
+        "id": "rel-oracle-stargate:topic:ai",
+        "topicId": "ai",
+        "relationshipId": "rel-oracle-stargate"
+    },
+    {
+        "id": "rel-spacex-owns-xai:topic:ai",
+        "topicId": "ai",
+        "relationshipId": "rel-spacex-owns-xai"
+    },
+    {
+        "id": "rel-spacex-owns-xai:topic:space",
+        "topicId": "space",
+        "relationshipId": "rel-spacex-owns-xai"
+    },
+    {
+        "id": "rel-trump-owns-tmtg:topic:media",
+        "topicId": "media",
+        "relationshipId": "rel-trump-owns-tmtg"
+    },
+    {
+        "id": "rel-xai-owns-x:topic:ai",
+        "topicId": "ai",
+        "relationshipId": "rel-xai-owns-x"
+    },
+    {
+        "id": "rel-xai-owns-x:topic:media",
+        "topicId": "media",
+        "relationshipId": "rel-xai-owns-x"
+    },
+    {
+        "id": "stmt-cornyn-concedes-runoff-2026:topic:elections",
+        "topicId": "elections",
+        "statementId": "stmt-cornyn-concedes-runoff-2026"
+    },
+    {
+        "id": "stmt-desantis-endorses-trump-2024:topic:elections",
+        "topicId": "elections",
+        "statementId": "stmt-desantis-endorses-trump-2024"
+    },
+    {
+        "id": "stmt-musk-endorses-trump-2024:topic:elections",
+        "topicId": "elections",
+        "statementId": "stmt-musk-endorses-trump-2024"
+    },
+    {
+        "id": "stmt-schumer-midterm-2026:topic:elections",
+        "topicId": "elections",
+        "statementId": "stmt-schumer-midterm-2026"
+    },
+    {
+        "id": "stmt-trump-backs-donalds-2026:topic:elections",
+        "topicId": "elections",
+        "statementId": "stmt-trump-backs-donalds-2026"
+    },
+    {
+        "id": "stmt-trump-endorses-paxton-2026:topic:elections",
+        "topicId": "elections",
+        "statementId": "stmt-trump-endorses-paxton-2026"
+    }
+]

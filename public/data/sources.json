@@ -1,1 +1,620 @@
-[]
+[
+    {
+        "id": "src-forbes-top10-2026-12",
+        "title": "Ranked: The top 10 richest people in the world (December 2026)",
+        "publisher": "Forbes Australia",
+        "url": "https://www.forbes.com.au/news/billionaires/top-10-richest-people-in-the-world-february-2025/",
+        "publishedAt": "2026-12-01",
+        "accessedAt": "2026-12-18T21:00:00Z",
+        "sourceType": "ranking"
+    },
+    {
+        "id": "src-census-2025-states",
+        "title": "Vintage 2025 state population estimates (press release)",
+        "publisher": "U.S. Census Bureau",
+        "url": "https://census.gov/newsroom/press-releases/2026/population-growth-slows.html",
+        "publishedAt": "2026-01-27",
+        "accessedAt": "2026-12-18T21:00:00Z",
+        "sourceType": "government"
+    },
+    {
+        "id": "src-kff-governors",
+        "title": "Governors by state",
+        "publisher": "KFF",
+        "url": "https://www.kff.org/other-health/state-indicator/governors/",
+        "accessedAt": "2026-12-18T21:00:00Z",
+        "sourceType": "reference"
+    },
+    {
+        "id": "src-governing-new-governors-2026",
+        "title": "Meet the new governors",
+        "publisher": "Governing",
+        "url": "https://www.governing.com/politics/meet-the-new-governors",
+        "publishedAt": "2026-11-04",
+        "accessedAt": "2026-12-18T21:00:00Z",
+        "sourceType": "news"
+    },
+    {
+        "id": "src-ap-governors-2026",
+        "title": "Democrats capture governorships in Texas, other GOP-controlled states",
+        "publisher": "Associated Press (via FOX19)",
+        "url": "https://www.fox19.com/2026/11/04/democrats-press-win-majority-governors-offices-midterms-after-power-struggles-with-trump/",
+        "publishedAt": "2026-11-04",
+        "accessedAt": "2026-12-18T21:00:00Z",
+        "sourceType": "news"
+    },
+    {
+        "id": "src-rcp-governors-2026",
+        "title": "Dem governors get shot in the arm as 2028 begins",
+        "publisher": "RealClearPolitics",
+        "url": "https://www.realclearpolitics.com/democratic-party/articles/dem-governors-get-shot-in-the-arm-as-2028-begins-2026-11-04",
+        "publishedAt": "2026-11-04",
+        "accessedAt": "2026-12-18T21:00:00Z",
+        "sourceType": "news"
+    },
+    {
+        "id": "src-wiki-donald-trump",
+        "title": "Donald Trump — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Donald_Trump",
+        "accessedAt": "2026-12-18T21:00:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-elon-musk",
+        "title": "Elon Musk — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Elon_Musk",
+        "accessedAt": "2026-12-18T21:00:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-jeff-bezos",
+        "title": "Jeff Bezos — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jeff_Bezos",
+        "accessedAt": "2026-12-18T21:00:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-larry-page",
+        "title": "Larry Page — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Larry_Page",
+        "accessedAt": "2026-12-18T21:00:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-sergey-brin",
+        "title": "Sergey Brin — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sergey_Brin",
+        "accessedAt": "2026-12-18T21:00:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-mark-zuckerberg",
+        "title": "Mark Zuckerberg — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mark_Zuckerberg",
+        "accessedAt": "2026-12-18T21:00:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-michael-dell",
+        "title": "Michael Dell — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Michael_Dell",
+        "accessedAt": "2026-12-18T21:00:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-warren-buffett",
+        "title": "Warren Buffett — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Warren_Buffett",
+        "accessedAt": "2026-12-18T21:00:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-gavin-newsom",
+        "title": "Gavin Newsom — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gavin_Newsom",
+        "accessedAt": "2026-12-18T21:00:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-greg-abbott",
+        "title": "Greg Abbott — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Greg_Abbott",
+        "accessedAt": "2026-12-18T21:00:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-ron-desantis",
+        "title": "Ron DeSantis — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ron_DeSantis",
+        "accessedAt": "2026-12-18T21:00:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-kathy-hochul",
+        "title": "Kathy Hochul — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kathy_Hochul",
+        "accessedAt": "2026-12-18T21:00:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-josh-shapiro",
+        "title": "Josh Shapiro — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Josh_Shapiro",
+        "accessedAt": "2026-12-18T21:00:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-jb-pritzker",
+        "title": "JB Pritzker — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/JB_Pritzker",
+        "accessedAt": "2026-12-18T21:00:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-mike-dewine",
+        "title": "Mike DeWine — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mike_DeWine",
+        "accessedAt": "2026-12-18T21:00:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-tesla,-inc",
+        "title": "Tesla, Inc. — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tesla,_Inc.",
+        "accessedAt": "2026-12-18T21:00:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-spacex",
+        "title": "SpaceX — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/SpaceX",
+        "accessedAt": "2026-12-18T21:00:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-xai-(company)",
+        "title": "XAI (company) — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/XAI_(company)",
+        "accessedAt": "2026-12-18T21:00:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-x-corp",
+        "title": "X Corp. — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/X_Corp.",
+        "accessedAt": "2026-12-18T21:00:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-department-of-government-efficiency",
+        "title": "Department of Government Efficiency — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Department_of_Government_Efficiency",
+        "accessedAt": "2026-12-18T21:00:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-america-pac",
+        "title": "America PAC — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/America_PAC",
+        "accessedAt": "2026-12-18T21:00:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-amazon-(company)",
+        "title": "Amazon (company) — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Amazon_(company)",
+        "accessedAt": "2026-12-18T21:00:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-blue-origin",
+        "title": "Blue Origin — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Blue_Origin",
+        "accessedAt": "2026-12-18T21:00:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-the-washington-post",
+        "title": "The Washington Post — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/The_Washington_Post",
+        "accessedAt": "2026-12-18T21:00:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-alphabet-inc",
+        "title": "Alphabet Inc. — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Alphabet_Inc.",
+        "accessedAt": "2026-12-18T21:00:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-meta-platforms",
+        "title": "Meta Platforms — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Meta_Platforms",
+        "accessedAt": "2026-12-18T21:00:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-dell-technologies",
+        "title": "Dell Technologies — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Dell_Technologies",
+        "accessedAt": "2026-12-18T21:00:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-berkshire-hathaway",
+        "title": "Berkshire Hathaway — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Berkshire_Hathaway",
+        "accessedAt": "2026-12-18T21:00:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-the-trump-organization",
+        "title": "The Trump Organization — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/The_Trump_Organization",
+        "accessedAt": "2026-12-18T21:00:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-trump-media-and-technology-group",
+        "title": "Trump Media & Technology Group — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Trump_Media_&_Technology_Group",
+        "accessedAt": "2026-12-18T21:00:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-second-inauguration-of-donald-trump",
+        "title": "Second inauguration of Donald Trump — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Second_inauguration_of_Donald_Trump",
+        "accessedAt": "2026-12-18T21:00:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-executive-office-of-the-president-of-the-united-states",
+        "title": "Executive Office of the President of the United States — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Executive_Office_of_the_President_of_the_United_States",
+        "accessedAt": "2026-12-18T21:00:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-ballotpedia-tx-senate-2026",
+        "title": "James Talarico (D) defeated Ken Paxton (R) to win the general election for U.S. Senate in Texas",
+        "publisher": "Ballotpedia News",
+        "url": "https://news.ballotpedia.org/2026/11/06/james-talarico-d-defeated-ken-paxton-r-and-five-other-candidates-to-win-the-general-election-for-u-s-senate-in-texas/",
+        "publishedAt": "2026-11-06",
+        "sourceType": "reference",
+        "accessedAt": "2026-12-18T22:30:00Z"
+    },
+    {
+        "id": "src-cbs-tx-runoff-2026",
+        "title": "Paxton projected to win Texas Senate GOP runoff after last-minute Trump endorsement",
+        "publisher": "CBS News",
+        "url": "https://www.cbsnews.com/news/texas-senate-gop-runoff-results-paxton-cornyn-trump-talarico/",
+        "publishedAt": "2026-05-26",
+        "sourceType": "news",
+        "accessedAt": "2026-12-18T22:30:00Z"
+    },
+    {
+        "id": "src-wttw-il-senate-2026",
+        "title": "Juliana Stratton wins race to replace Dick Durbin in US Senate",
+        "publisher": "WTTW News",
+        "url": "https://news.wttw.com/2026/11/03/stratton-tracy-vie-replace-dick-durbin-us-senate",
+        "publishedAt": "2026-11-03",
+        "sourceType": "news",
+        "accessedAt": "2026-12-18T22:30:00Z"
+    },
+    {
+        "id": "src-wion-senate-2026",
+        "title": "US Senate election results: Democrats flip Texas, Carolinas",
+        "publisher": "WION",
+        "url": "https://www.wionews.com/world/us-senate-election-results-democrats-flip-texas-carolinas-1793760142890",
+        "publishedAt": "2026-11-04",
+        "sourceType": "news",
+        "accessedAt": "2026-12-18T22:30:00Z"
+    },
+    {
+        "id": "src-cbs-senate-2026",
+        "title": "2026 Senate midterm election results as Democrats win control",
+        "publisher": "CBS News",
+        "url": "https://www.cbsnews.com/live-updates/senate-election-results-2026/",
+        "publishedAt": "2026-11-04",
+        "sourceType": "news",
+        "accessedAt": "2026-12-18T22:30:00Z"
+    },
+    {
+        "id": "src-wiki-alex-padilla",
+        "title": "Alex Padilla — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Alex_Padilla",
+        "sourceType": "encyclopedia",
+        "accessedAt": "2026-12-18T22:30:00Z"
+    },
+    {
+        "id": "src-wiki-adam-schiff",
+        "title": "Adam Schiff — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Adam_Schiff",
+        "sourceType": "encyclopedia",
+        "accessedAt": "2026-12-18T22:30:00Z"
+    },
+    {
+        "id": "src-wiki-john-cornyn",
+        "title": "John Cornyn — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/John_Cornyn",
+        "sourceType": "encyclopedia",
+        "accessedAt": "2026-12-18T22:30:00Z"
+    },
+    {
+        "id": "src-wiki-ted-cruz",
+        "title": "Ted Cruz — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ted_Cruz",
+        "sourceType": "encyclopedia",
+        "accessedAt": "2026-12-18T22:30:00Z"
+    },
+    {
+        "id": "src-wiki-rick-scott",
+        "title": "Rick Scott — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rick_Scott",
+        "sourceType": "encyclopedia",
+        "accessedAt": "2026-12-18T22:30:00Z"
+    },
+    {
+        "id": "src-wiki-ashley-moody",
+        "title": "Ashley Moody — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ashley_Moody",
+        "sourceType": "encyclopedia",
+        "accessedAt": "2026-12-18T22:30:00Z"
+    },
+    {
+        "id": "src-wiki-chuck-schumer",
+        "title": "Chuck Schumer — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chuck_Schumer",
+        "sourceType": "encyclopedia",
+        "accessedAt": "2026-12-18T22:30:00Z"
+    },
+    {
+        "id": "src-wiki-kirsten-gillibrand",
+        "title": "Kirsten Gillibrand — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kirsten_Gillibrand",
+        "sourceType": "encyclopedia",
+        "accessedAt": "2026-12-18T22:30:00Z"
+    },
+    {
+        "id": "src-wiki-john-fetterman",
+        "title": "John Fetterman — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/John_Fetterman",
+        "sourceType": "encyclopedia",
+        "accessedAt": "2026-12-18T22:30:00Z"
+    },
+    {
+        "id": "src-wiki-dave-mccormick",
+        "title": "Dave McCormick — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Dave_McCormick",
+        "sourceType": "encyclopedia",
+        "accessedAt": "2026-12-18T22:30:00Z"
+    },
+    {
+        "id": "src-wiki-dick-durbin",
+        "title": "Dick Durbin — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Dick_Durbin",
+        "sourceType": "encyclopedia",
+        "accessedAt": "2026-12-18T22:30:00Z"
+    },
+    {
+        "id": "src-wiki-tammy-duckworth",
+        "title": "Tammy Duckworth — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tammy_Duckworth",
+        "sourceType": "encyclopedia",
+        "accessedAt": "2026-12-18T22:30:00Z"
+    },
+    {
+        "id": "src-wiki-bernie-moreno",
+        "title": "Bernie Moreno — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bernie_Moreno",
+        "sourceType": "encyclopedia",
+        "accessedAt": "2026-12-18T22:30:00Z"
+    },
+    {
+        "id": "src-wiki-jon-husted",
+        "title": "Jon Husted — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jon_Husted",
+        "sourceType": "encyclopedia",
+        "accessedAt": "2026-12-18T22:30:00Z"
+    },
+    {
+        "id": "src-wiki-james-talarico",
+        "title": "James Talarico — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/James_Talarico",
+        "sourceType": "encyclopedia",
+        "accessedAt": "2026-12-18T22:30:00Z"
+    },
+    {
+        "id": "src-wiki-juliana-stratton",
+        "title": "Juliana Stratton — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Juliana_Stratton",
+        "sourceType": "encyclopedia",
+        "accessedAt": "2026-12-18T22:30:00Z"
+    },
+    {
+        "id": "src-wiki-sherrod-brown",
+        "title": "Sherrod Brown — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sherrod_Brown",
+        "sourceType": "encyclopedia",
+        "accessedAt": "2026-12-18T22:30:00Z"
+    },
+    {
+        "id": "src-wiki-xavier-becerra",
+        "title": "Xavier Becerra — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Xavier_Becerra",
+        "sourceType": "encyclopedia",
+        "accessedAt": "2026-12-18T22:30:00Z"
+    },
+    {
+        "id": "src-wiki-gina-hinojosa",
+        "title": "Gina Hinojosa — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gina_Hinojosa",
+        "sourceType": "encyclopedia",
+        "accessedAt": "2026-12-18T22:30:00Z"
+    },
+    {
+        "id": "src-wiki-byron-donalds",
+        "title": "Byron Donalds — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Byron_Donalds",
+        "sourceType": "encyclopedia",
+        "accessedAt": "2026-12-18T22:30:00Z"
+    },
+    {
+        "id": "src-wiki-amy-acton",
+        "title": "Amy Acton — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Amy_Acton",
+        "sourceType": "encyclopedia",
+        "accessedAt": "2026-12-18T22:30:00Z"
+    },
+    {
+        "id": "src-wiki-steve-ballmer",
+        "title": "Steve Ballmer — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Steve_Ballmer",
+        "sourceType": "encyclopedia",
+        "accessedAt": "2026-12-18T22:30:00Z"
+    },
+    {
+        "id": "src-wiki-rob-walton",
+        "title": "Rob Walton — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rob_Walton",
+        "sourceType": "encyclopedia",
+        "accessedAt": "2026-12-18T22:30:00Z"
+    },
+    {
+        "id": "src-wiki-larry-ellison",
+        "title": "Larry Ellison — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Larry_Ellison",
+        "sourceType": "encyclopedia",
+        "accessedAt": "2026-12-18T22:30:00Z"
+    },
+    {
+        "id": "src-wiki-united-states-senate",
+        "title": "United States Senate — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/United_States_Senate",
+        "sourceType": "encyclopedia",
+        "accessedAt": "2026-12-18T22:30:00Z"
+    },
+    {
+        "id": "src-wiki-microsoft",
+        "title": "Microsoft — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Microsoft",
+        "sourceType": "encyclopedia",
+        "accessedAt": "2026-12-18T22:30:00Z"
+    },
+    {
+        "id": "src-wiki-los-angeles-clippers",
+        "title": "Los Angeles Clippers — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Los_Angeles_Clippers",
+        "sourceType": "encyclopedia",
+        "accessedAt": "2026-12-18T22:30:00Z"
+    },
+    {
+        "id": "src-wiki-walmart",
+        "title": "Walmart — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Walmart",
+        "sourceType": "encyclopedia",
+        "accessedAt": "2026-12-18T22:30:00Z"
+    },
+    {
+        "id": "src-wiki-denver-broncos",
+        "title": "Denver Broncos — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Denver_Broncos",
+        "sourceType": "encyclopedia",
+        "accessedAt": "2026-12-18T22:30:00Z"
+    },
+    {
+        "id": "src-wiki-oracle-corporation",
+        "title": "Oracle Corporation — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Oracle_Corporation",
+        "sourceType": "encyclopedia",
+        "accessedAt": "2026-12-18T22:30:00Z"
+    },
+    {
+        "id": "src-wiki-stargate-llc",
+        "title": "Stargate LLC — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Stargate_LLC",
+        "sourceType": "encyclopedia",
+        "accessedAt": "2026-12-18T22:30:00Z"
+    },
+    {
+        "id": "src-wiki-democratic-party-united-states",
+        "title": "Democratic Party (United States) — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Democratic_Party_(United_States)",
+        "accessedAt": "2026-12-18T22:40:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-republican-party-united-states",
+        "title": "Republican Party (United States) — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Republican_Party_(United_States)",
+        "accessedAt": "2026-12-18T22:40:00Z",
+        "sourceType": "encyclopedia"
+    }
+]

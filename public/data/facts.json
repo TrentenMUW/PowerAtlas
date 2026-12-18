@@ -1,1 +1,130 @@
-[]
+[
+    {
+        "id": "fact-ballmer-forbes-rank",
+        "entityId": "person-steve-ballmer",
+        "field": "Forbes real-time rank",
+        "value": "#8 worldwide",
+        "asOf": "2026-12-01"
+    },
+    {
+        "id": "fact-bezos-forbes-rank",
+        "entityId": "person-jeff-bezos",
+        "field": "Forbes real-time rank",
+        "value": "#2 worldwide",
+        "asOf": "2026-12-01"
+    },
+    {
+        "id": "fact-brin-forbes-rank",
+        "entityId": "person-sergey-brin",
+        "field": "Forbes real-time rank",
+        "value": "#4 worldwide",
+        "asOf": "2026-12-01"
+    },
+    {
+        "id": "fact-buffett-forbes-rank",
+        "entityId": "person-warren-buffett",
+        "field": "Forbes real-time rank",
+        "value": "#7 worldwide",
+        "asOf": "2026-12-01"
+    },
+    {
+        "id": "fact-ca-governor-elect",
+        "entityId": "org-state-ca",
+        "field": "Governor-elect",
+        "value": "Xavier Becerra (D), elected November 2026; takes office January 2027",
+        "asOf": "2026-11-04"
+    },
+    {
+        "id": "fact-dell-forbes-rank",
+        "entityId": "person-michael-dell",
+        "field": "Forbes real-time rank",
+        "value": "#6 worldwide",
+        "asOf": "2026-12-01"
+    },
+    {
+        "id": "fact-ellison-forbes-rank",
+        "entityId": "person-larry-ellison",
+        "field": "Forbes real-time rank",
+        "value": "#10 worldwide",
+        "asOf": "2026-12-01"
+    },
+    {
+        "id": "fact-fl-governor-elect",
+        "entityId": "org-state-fl",
+        "field": "Governor-elect",
+        "value": "Byron Donalds (R), elected November 2026; takes office January 2027",
+        "asOf": "2026-11-04"
+    },
+    {
+        "id": "fact-il-governor-elect",
+        "entityId": "org-state-il",
+        "field": "Governor-elect",
+        "value": "JB Pritzker (D), re-elected November 2026 to a third term",
+        "asOf": "2026-11-04"
+    },
+    {
+        "id": "fact-musk-forbes-rank",
+        "entityId": "person-elon-musk",
+        "field": "Forbes real-time rank",
+        "value": "#1 worldwide",
+        "asOf": "2026-12-01"
+    },
+    {
+        "id": "fact-musk-net-worth",
+        "entityId": "person-elon-musk",
+        "field": "Net worth",
+        "value": "890",
+        "unit": "billion",
+        "currency": "USD",
+        "asOf": "2026-12-01"
+    },
+    {
+        "id": "fact-ny-governor-elect",
+        "entityId": "org-state-ny",
+        "field": "Governor-elect",
+        "value": "Kathy Hochul (D), re-elected November 2026",
+        "asOf": "2026-11-04"
+    },
+    {
+        "id": "fact-oh-governor-elect",
+        "entityId": "org-state-oh",
+        "field": "Governor-elect",
+        "value": "Amy Acton (D), elected November 2026; takes office January 2027",
+        "asOf": "2026-11-04"
+    },
+    {
+        "id": "fact-pa-governor-elect",
+        "entityId": "org-state-pa",
+        "field": "Governor-elect",
+        "value": "Josh Shapiro (D), re-elected November 2026",
+        "asOf": "2026-11-04"
+    },
+    {
+        "id": "fact-page-forbes-rank",
+        "entityId": "person-larry-page",
+        "field": "Forbes real-time rank",
+        "value": "#3 worldwide",
+        "asOf": "2026-12-01"
+    },
+    {
+        "id": "fact-tx-governor-elect",
+        "entityId": "org-state-tx",
+        "field": "Governor-elect",
+        "value": "Gina Hinojosa (D), elected November 2026; takes office January 2027",
+        "asOf": "2026-11-04"
+    },
+    {
+        "id": "fact-walton-forbes-rank",
+        "entityId": "person-rob-walton",
+        "field": "Forbes real-time rank",
+        "value": "#9 worldwide",
+        "asOf": "2026-12-01"
+    },
+    {
+        "id": "fact-zuckerberg-forbes-rank",
+        "entityId": "person-mark-zuckerberg",
+        "field": "Forbes real-time rank",
+        "value": "#5 worldwide",
+        "asOf": "2026-12-01"
+    }
+]

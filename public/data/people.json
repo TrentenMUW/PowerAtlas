@@ -1,1 +1,232 @@
-[]
+[
+    {
+        "entityId": "person-adam-schiff",
+        "givenName": "Adam",
+        "familyName": "Schiff",
+        "birthDate": "1960-06-22"
+    },
+    {
+        "entityId": "person-alex-padilla",
+        "givenName": "Alex",
+        "familyName": "Padilla",
+        "birthDate": "1973-03-22"
+    },
+    {
+        "entityId": "person-amy-acton",
+        "givenName": "Amy",
+        "familyName": "Acton"
+    },
+    {
+        "entityId": "person-ashley-moody",
+        "givenName": "Ashley",
+        "familyName": "Moody",
+        "birthDate": "1975-03-28"
+    },
+    {
+        "entityId": "person-bernie-moreno",
+        "givenName": "Bernie",
+        "familyName": "Moreno",
+        "birthDate": "1967-02-14"
+    },
+    {
+        "entityId": "person-byron-donalds",
+        "givenName": "Byron",
+        "familyName": "Donalds",
+        "birthDate": "1978-10-28"
+    },
+    {
+        "entityId": "person-chuck-schumer",
+        "givenName": "Chuck",
+        "familyName": "Schumer",
+        "birthDate": "1950-11-23"
+    },
+    {
+        "entityId": "person-dave-mccormick",
+        "givenName": "Dave",
+        "familyName": "McCormick",
+        "birthDate": "1965-08-17"
+    },
+    {
+        "entityId": "person-dick-durbin",
+        "givenName": "Dick",
+        "familyName": "Durbin",
+        "birthDate": "1944-11-21"
+    },
+    {
+        "entityId": "person-donald-trump",
+        "givenName": "Donald",
+        "familyName": "Trump",
+        "birthDate": "1946-06-14"
+    },
+    {
+        "entityId": "person-elon-musk",
+        "givenName": "Elon",
+        "familyName": "Musk",
+        "birthDate": "1971-06-28"
+    },
+    {
+        "entityId": "person-gavin-newsom",
+        "givenName": "Gavin",
+        "familyName": "Newsom",
+        "birthDate": "1967-10-10"
+    },
+    {
+        "entityId": "person-gina-hinojosa",
+        "givenName": "Gina",
+        "familyName": "Hinojosa"
+    },
+    {
+        "entityId": "person-greg-abbott",
+        "givenName": "Greg",
+        "familyName": "Abbott",
+        "birthDate": "1957-11-13"
+    },
+    {
+        "entityId": "person-james-talarico",
+        "givenName": "James",
+        "familyName": "Talarico"
+    },
+    {
+        "entityId": "person-jb-pritzker",
+        "givenName": "Jay Robert",
+        "familyName": "Pritzker",
+        "birthDate": "1965-01-19"
+    },
+    {
+        "entityId": "person-jeff-bezos",
+        "givenName": "Jeff",
+        "familyName": "Bezos",
+        "birthDate": "1964-01-12"
+    },
+    {
+        "entityId": "person-john-cornyn",
+        "givenName": "John",
+        "familyName": "Cornyn",
+        "birthDate": "1952-02-02"
+    },
+    {
+        "entityId": "person-john-fetterman",
+        "givenName": "John",
+        "familyName": "Fetterman",
+        "birthDate": "1969-08-15"
+    },
+    {
+        "entityId": "person-jon-husted",
+        "givenName": "Jon",
+        "familyName": "Husted",
+        "birthDate": "1967-08-24"
+    },
+    {
+        "entityId": "person-josh-shapiro",
+        "givenName": "Josh",
+        "familyName": "Shapiro",
+        "birthDate": "1973-06-20"
+    },
+    {
+        "entityId": "person-juliana-stratton",
+        "givenName": "Juliana",
+        "familyName": "Stratton"
+    },
+    {
+        "entityId": "person-kathy-hochul",
+        "givenName": "Kathy",
+        "familyName": "Hochul",
+        "birthDate": "1958-08-27"
+    },
+    {
+        "entityId": "person-kirsten-gillibrand",
+        "givenName": "Kirsten",
+        "familyName": "Gillibrand",
+        "birthDate": "1966-12-09"
+    },
+    {
+        "entityId": "person-larry-ellison",
+        "givenName": "Larry",
+        "familyName": "Ellison",
+        "birthDate": "1944-08-17"
+    },
+    {
+        "entityId": "person-larry-page",
+        "givenName": "Larry",
+        "familyName": "Page",
+        "birthDate": "1973-03-26"
+    },
+    {
+        "entityId": "person-mark-zuckerberg",
+        "givenName": "Mark",
+        "familyName": "Zuckerberg",
+        "birthDate": "1984-05-14"
+    },
+    {
+        "entityId": "person-michael-dell",
+        "givenName": "Michael",
+        "familyName": "Dell",
+        "birthDate": "1965-02-23"
+    },
+    {
+        "entityId": "person-mike-dewine",
+        "givenName": "Mike",
+        "familyName": "DeWine",
+        "birthDate": "1947-01-05"
+    },
+    {
+        "entityId": "person-rick-scott",
+        "givenName": "Rick",
+        "familyName": "Scott",
+        "birthDate": "1952-12-01"
+    },
+    {
+        "entityId": "person-rob-walton",
+        "givenName": "Rob",
+        "familyName": "Walton",
+        "birthDate": "1944-10-28"
+    },
+    {
+        "entityId": "person-ron-desantis",
+        "givenName": "Ron",
+        "familyName": "DeSantis",
+        "birthDate": "1978-09-14"
+    },
+    {
+        "entityId": "person-sergey-brin",
+        "givenName": "Sergey",
+        "familyName": "Brin",
+        "birthDate": "1973-08-21"
+    },
+    {
+        "entityId": "person-sherrod-brown",
+        "givenName": "Sherrod",
+        "familyName": "Brown",
+        "birthDate": "1952-11-09"
+    },
+    {
+        "entityId": "person-steve-ballmer",
+        "givenName": "Steve",
+        "familyName": "Ballmer",
+        "birthDate": "1956-03-24"
+    },
+    {
+        "entityId": "person-tammy-duckworth",
+        "givenName": "Tammy",
+        "familyName": "Duckworth",
+        "birthDate": "1968-03-12"
+    },
+    {
+        "entityId": "person-ted-cruz",
+        "givenName": "Ted",
+        "familyName": "Cruz",
+        "birthDate": "1970-12-22"
+    },
+    {
+        "entityId": "person-warren-buffett",
+        "givenName": "Warren",
+        "familyName": "Buffett",
+        "birthDate": "1930-08-30"
+    },
+    {
+        "entityId": "person-xavier-becerra",
+        "givenName": "Xavier",
+        "familyName": "Becerra",
+        "birthDate": "1958-01-26"
+    }
+]

@@ -1,1 +1,56 @@
-[]
+[
+    {
+        "id": "stmt-cornyn-concedes-runoff-2026",
+        "speakerEntityId": "person-john-cornyn",
+        "issuedOn": "2026-05-26",
+        "summary": "Conceded the Republican Senate runoff to Ken Paxton after Trump endorsed Paxton.",
+        "kind": "other"
+    },
+    {
+        "id": "stmt-desantis-endorses-trump-2024",
+        "speakerEntityId": "person-ron-desantis",
+        "issuedOn": "2024-01-21",
+        "summary": "Ended his presidential campaign and endorsed Donald Trump.",
+        "kind": "endorsement",
+        "targetEntityId": "person-donald-trump"
+    },
+    {
+        "id": "stmt-musk-criticizes-budget-bill-2025",
+        "speakerEntityId": "person-elon-musk",
+        "issuedOn": "2025-06-03",
+        "summary": "Sharply criticised the administration's budget bill, the start of a public falling-out with Trump.",
+        "kind": "criticism",
+        "targetEntityId": "person-donald-trump"
+    },
+    {
+        "id": "stmt-musk-endorses-trump-2024",
+        "speakerEntityId": "person-elon-musk",
+        "issuedOn": "2024-07-13",
+        "summary": "Publicly endorsed Donald Trump for president.",
+        "kind": "endorsement",
+        "targetEntityId": "person-donald-trump"
+    },
+    {
+        "id": "stmt-schumer-midterm-2026",
+        "speakerEntityId": "person-chuck-schumer",
+        "issuedOn": "2026-11-04",
+        "summary": "After Democrats won the Senate majority, vowed to use it to block Trump's agenda.",
+        "kind": "intention",
+        "targetEntityId": "person-donald-trump"
+    },
+    {
+        "id": "stmt-trump-backs-donalds-2026",
+        "speakerEntityId": "person-donald-trump",
+        "issuedOn": "2026-10-23",
+        "summary": "Campaigned with Byron Donalds at a rally in Fort Myers before the Florida governor's race.",
+        "kind": "endorsement",
+        "targetEntityId": "person-byron-donalds"
+    },
+    {
+        "id": "stmt-trump-endorses-paxton-2026",
+        "speakerEntityId": "person-donald-trump",
+        "issuedOn": "2026-05",
+        "summary": "Endorsed Ken Paxton over Sen. John Cornyn days before the Texas Republican Senate runoff.",
+        "kind": "endorsement"
+    }
+]

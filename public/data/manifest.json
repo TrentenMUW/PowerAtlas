@@ -1,7 +1,7 @@
 {
     "schemaVersion": "1.0.0",
     "snapshotDate": "2026-12-18",
-    "builtAt": "2026-12-18T22:33:30.691Z",
+    "builtAt": "2026-12-18T22:38:15.685Z",
     "coveragePeriod": {
         "from": "1965-01-01",
         "to": "2026-12-18"
@@ -16,16 +16,17 @@
         "src-forbes-top10-2026-12"
     ],
     "approvedRecordCounts": {
-        "people": 0,
-        "organizations": 0,
-        "events": 0,
-        "relationships": 0,
-        "citations": 0
+        "people": 39,
+        "organizations": 33,
+        "events": 7,
+        "relationships": 122,
+        "citations": 481
     },
     "knownGaps": [
         "Drafts only: every claim needs human review before publication.",
         "Officials-elect are drafted with January 2027 start dates; confirm exact swearing-in dates when they occur.",
         "Ohio special-election timing (when Sherrod Brown replaces Jon Husted) is a guess.",
         "Other states' governors and senators, and billionaires beyond Forbes #10, are not yet included."
-    ]
+    ],
+    "autoApproved": true
 }

@@ -1,1 +1,704 @@
-[]
+[
+    {
+        "id": "org-alphabet:category:organization",
+        "entityId": "org-alphabet",
+        "categoryId": "organization",
+        "basis": "Entity kind."
+    },
+    {
+        "id": "org-amazon:category:organization",
+        "entityId": "org-amazon",
+        "categoryId": "organization",
+        "basis": "Entity kind."
+    },
+    {
+        "id": "org-america-pac:category:organization",
+        "entityId": "org-america-pac",
+        "categoryId": "organization",
+        "basis": "Entity kind."
+    },
+    {
+        "id": "org-berkshire:category:organization",
+        "entityId": "org-berkshire",
+        "categoryId": "organization",
+        "basis": "Entity kind."
+    },
+    {
+        "id": "org-blue-origin:category:organization",
+        "entityId": "org-blue-origin",
+        "categoryId": "organization",
+        "basis": "Entity kind."
+    },
+    {
+        "id": "org-dell:category:organization",
+        "entityId": "org-dell",
+        "categoryId": "organization",
+        "basis": "Entity kind."
+    },
+    {
+        "id": "org-democratic-party:category:organization",
+        "entityId": "org-democratic-party",
+        "categoryId": "organization",
+        "basis": "Entity kind."
+    },
+    {
+        "id": "org-denver-broncos:category:organization",
+        "entityId": "org-denver-broncos",
+        "categoryId": "organization",
+        "basis": "Entity kind."
+    },
+    {
+        "id": "org-doge:category:organization",
+        "entityId": "org-doge",
+        "categoryId": "organization",
+        "basis": "Entity kind."
+    },
+    {
+        "id": "org-la-clippers:category:organization",
+        "entityId": "org-la-clippers",
+        "categoryId": "organization",
+        "basis": "Entity kind."
+    },
+    {
+        "id": "org-meta:category:organization",
+        "entityId": "org-meta",
+        "categoryId": "organization",
+        "basis": "Entity kind."
+    },
+    {
+        "id": "org-microsoft:category:organization",
+        "entityId": "org-microsoft",
+        "categoryId": "organization",
+        "basis": "Entity kind."
+    },
+    {
+        "id": "org-oracle:category:organization",
+        "entityId": "org-oracle",
+        "categoryId": "organization",
+        "basis": "Entity kind."
+    },
+    {
+        "id": "org-republican-party:category:organization",
+        "entityId": "org-republican-party",
+        "categoryId": "organization",
+        "basis": "Entity kind."
+    },
+    {
+        "id": "org-spacex:category:organization",
+        "entityId": "org-spacex",
+        "categoryId": "organization",
+        "basis": "Entity kind."
+    },
+    {
+        "id": "org-stargate:category:organization",
+        "entityId": "org-stargate",
+        "categoryId": "organization",
+        "basis": "Entity kind."
+    },
+    {
+        "id": "org-state-ca:category:organization",
+        "entityId": "org-state-ca",
+        "categoryId": "organization",
+        "basis": "Entity kind."
+    },
+    {
+        "id": "org-state-fl:category:organization",
+        "entityId": "org-state-fl",
+        "categoryId": "organization",
+        "basis": "Entity kind."
+    },
+    {
+        "id": "org-state-il:category:organization",
+        "entityId": "org-state-il",
+        "categoryId": "organization",
+        "basis": "Entity kind."
+    },
+    {
+        "id": "org-state-ny:category:organization",
+        "entityId": "org-state-ny",
+        "categoryId": "organization",
+        "basis": "Entity kind."
+    },
+    {
+        "id": "org-state-oh:category:organization",
+        "entityId": "org-state-oh",
+        "categoryId": "organization",
+        "basis": "Entity kind."
+    },
+    {
+        "id": "org-state-pa:category:organization",
+        "entityId": "org-state-pa",
+        "categoryId": "organization",
+        "basis": "Entity kind."
+    },
+    {
+        "id": "org-state-tx:category:organization",
+        "entityId": "org-state-tx",
+        "categoryId": "organization",
+        "basis": "Entity kind."
+    },
+    {
+        "id": "org-tesla:category:organization",
+        "entityId": "org-tesla",
+        "categoryId": "organization",
+        "basis": "Entity kind."
+    },
+    {
+        "id": "org-tmtg:category:organization",
+        "entityId": "org-tmtg",
+        "categoryId": "organization",
+        "basis": "Entity kind."
+    },
+    {
+        "id": "org-trump-organization:category:organization",
+        "entityId": "org-trump-organization",
+        "categoryId": "organization",
+        "basis": "Entity kind."
+    },
+    {
+        "id": "org-trump-vance-inaugural:category:organization",
+        "entityId": "org-trump-vance-inaugural",
+        "categoryId": "organization",
+        "basis": "Entity kind."
+    },
+    {
+        "id": "org-us-executive-office:category:organization",
+        "entityId": "org-us-executive-office",
+        "categoryId": "organization",
+        "basis": "Entity kind."
+    },
+    {
+        "id": "org-us-senate:category:organization",
+        "entityId": "org-us-senate",
+        "categoryId": "organization",
+        "basis": "Entity kind."
+    },
+    {
+        "id": "org-walmart:category:organization",
+        "entityId": "org-walmart",
+        "categoryId": "organization",
+        "basis": "Entity kind."
+    },
+    {
+        "id": "org-washington-post:category:organization",
+        "entityId": "org-washington-post",
+        "categoryId": "organization",
+        "basis": "Entity kind."
+    },
+    {
+        "id": "org-x-corp:category:organization",
+        "entityId": "org-x-corp",
+        "categoryId": "organization",
+        "basis": "Entity kind."
+    },
+    {
+        "id": "org-xai:category:organization",
+        "entityId": "org-xai",
+        "categoryId": "organization",
+        "basis": "Entity kind."
+    },
+    {
+        "id": "person-adam-schiff:category:positional",
+        "entityId": "person-adam-schiff",
+        "categoryId": "positional",
+        "basis": "Federal legislator."
+    },
+    {
+        "id": "person-adam-schiff:category:senator",
+        "entityId": "person-adam-schiff",
+        "categoryId": "senator",
+        "validFrom": "2024-12-09",
+        "basis": "U.S. senator from California."
+    },
+    {
+        "id": "person-alex-padilla:category:positional",
+        "entityId": "person-alex-padilla",
+        "categoryId": "positional",
+        "basis": "Federal legislator."
+    },
+    {
+        "id": "person-alex-padilla:category:senator",
+        "entityId": "person-alex-padilla",
+        "categoryId": "senator",
+        "validFrom": "2021-01-20",
+        "basis": "U.S. senator from California."
+    },
+    {
+        "id": "person-amy-acton:category:governor",
+        "entityId": "person-amy-acton",
+        "categoryId": "governor",
+        "validFrom": "2027-01",
+        "basis": "Governor-elect of Ohio."
+    },
+    {
+        "id": "person-amy-acton:category:positional",
+        "entityId": "person-amy-acton",
+        "categoryId": "positional",
+        "basis": "Incoming state chief executive."
+    },
+    {
+        "id": "person-ashley-moody:category:positional",
+        "entityId": "person-ashley-moody",
+        "categoryId": "positional",
+        "basis": "Federal legislator."
+    },
+    {
+        "id": "person-ashley-moody:category:senator",
+        "entityId": "person-ashley-moody",
+        "categoryId": "senator",
+        "validFrom": "2025-01-21",
+        "basis": "U.S. senator from Florida."
+    },
+    {
+        "id": "person-bernie-moreno:category:positional",
+        "entityId": "person-bernie-moreno",
+        "categoryId": "positional",
+        "basis": "Federal legislator."
+    },
+    {
+        "id": "person-bernie-moreno:category:senator",
+        "entityId": "person-bernie-moreno",
+        "categoryId": "senator",
+        "validFrom": "2025-01-03",
+        "basis": "U.S. senator from Ohio."
+    },
+    {
+        "id": "person-byron-donalds:category:governor",
+        "entityId": "person-byron-donalds",
+        "categoryId": "governor",
+        "validFrom": "2027-01",
+        "basis": "Governor-elect of Florida."
+    },
+    {
+        "id": "person-byron-donalds:category:positional",
+        "entityId": "person-byron-donalds",
+        "categoryId": "positional",
+        "basis": "Incoming state chief executive."
+    },
+    {
+        "id": "person-chuck-schumer:category:positional",
+        "entityId": "person-chuck-schumer",
+        "categoryId": "positional",
+        "basis": "Federal legislator."
+    },
+    {
+        "id": "person-chuck-schumer:category:senator",
+        "entityId": "person-chuck-schumer",
+        "categoryId": "senator",
+        "validFrom": "1999-01-03",
+        "basis": "U.S. senator from New York."
+    },
+    {
+        "id": "person-dave-mccormick:category:positional",
+        "entityId": "person-dave-mccormick",
+        "categoryId": "positional",
+        "basis": "Federal legislator."
+    },
+    {
+        "id": "person-dave-mccormick:category:senator",
+        "entityId": "person-dave-mccormick",
+        "categoryId": "senator",
+        "validFrom": "2025-01-03",
+        "basis": "U.S. senator from Pennsylvania."
+    },
+    {
+        "id": "person-dick-durbin:category:positional",
+        "entityId": "person-dick-durbin",
+        "categoryId": "positional",
+        "basis": "Federal legislator."
+    },
+    {
+        "id": "person-dick-durbin:category:senator",
+        "entityId": "person-dick-durbin",
+        "categoryId": "senator",
+        "validFrom": "1997-01-03",
+        "validTo": "2027-01-03",
+        "basis": "U.S. senator from Illinois."
+    },
+    {
+        "id": "person-donald-trump:category:executive",
+        "entityId": "person-donald-trump",
+        "categoryId": "executive",
+        "validFrom": "2025-01-20",
+        "basis": "47th President of the United States."
+    },
+    {
+        "id": "person-donald-trump:category:positional",
+        "entityId": "person-donald-trump",
+        "categoryId": "positional",
+        "basis": "Head of the executive branch."
+    },
+    {
+        "id": "person-elon-musk:category:billionaire",
+        "entityId": "person-elon-musk",
+        "categoryId": "billionaire",
+        "basis": "#1 on Forbes real-time ranking, December 1, 2026."
+    },
+    {
+        "id": "person-elon-musk:category:financial",
+        "entityId": "person-elon-musk",
+        "categoryId": "financial",
+        "basis": "Net worth."
+    },
+    {
+        "id": "person-gavin-newsom:category:governor",
+        "entityId": "person-gavin-newsom",
+        "categoryId": "governor",
+        "validFrom": "2019-01-07",
+        "validTo": "2027-01",
+        "basis": "Governor of California."
+    },
+    {
+        "id": "person-gavin-newsom:category:positional",
+        "entityId": "person-gavin-newsom",
+        "categoryId": "positional",
+        "basis": "State chief executive."
+    },
+    {
+        "id": "person-gina-hinojosa:category:governor",
+        "entityId": "person-gina-hinojosa",
+        "categoryId": "governor",
+        "validFrom": "2027-01",
+        "basis": "Governor-elect of Texas."
+    },
+    {
+        "id": "person-gina-hinojosa:category:positional",
+        "entityId": "person-gina-hinojosa",
+        "categoryId": "positional",
+        "basis": "Incoming state chief executive."
+    },
+    {
+        "id": "person-greg-abbott:category:governor",
+        "entityId": "person-greg-abbott",
+        "categoryId": "governor",
+        "validFrom": "2015-01-20",
+        "validTo": "2027-01",
+        "basis": "Governor of Texas."
+    },
+    {
+        "id": "person-greg-abbott:category:positional",
+        "entityId": "person-greg-abbott",
+        "categoryId": "positional",
+        "basis": "State chief executive."
+    },
+    {
+        "id": "person-james-talarico:category:positional",
+        "entityId": "person-james-talarico",
+        "categoryId": "positional",
+        "basis": "Federal legislator."
+    },
+    {
+        "id": "person-james-talarico:category:senator",
+        "entityId": "person-james-talarico",
+        "categoryId": "senator",
+        "validFrom": "2027-01-03",
+        "basis": "U.S. senator-elect from Texas."
+    },
+    {
+        "id": "person-jb-pritzker:category:governor",
+        "entityId": "person-jb-pritzker",
+        "categoryId": "governor",
+        "validFrom": "2019-01-14",
+        "basis": "Governor of Illinois."
+    },
+    {
+        "id": "person-jb-pritzker:category:positional",
+        "entityId": "person-jb-pritzker",
+        "categoryId": "positional",
+        "basis": "State chief executive."
+    },
+    {
+        "id": "person-jeff-bezos:category:billionaire",
+        "entityId": "person-jeff-bezos",
+        "categoryId": "billionaire",
+        "basis": "#2 on Forbes real-time ranking, December 1, 2026."
+    },
+    {
+        "id": "person-jeff-bezos:category:financial",
+        "entityId": "person-jeff-bezos",
+        "categoryId": "financial",
+        "basis": "Net worth."
+    },
+    {
+        "id": "person-john-cornyn:category:positional",
+        "entityId": "person-john-cornyn",
+        "categoryId": "positional",
+        "basis": "Federal legislator."
+    },
+    {
+        "id": "person-john-cornyn:category:senator",
+        "entityId": "person-john-cornyn",
+        "categoryId": "senator",
+        "validFrom": "2002-12-02",
+        "validTo": "2027-01-03",
+        "basis": "U.S. senator from Texas."
+    },
+    {
+        "id": "person-john-fetterman:category:positional",
+        "entityId": "person-john-fetterman",
+        "categoryId": "positional",
+        "basis": "Federal legislator."
+    },
+    {
+        "id": "person-john-fetterman:category:senator",
+        "entityId": "person-john-fetterman",
+        "categoryId": "senator",
+        "validFrom": "2023-01-03",
+        "basis": "U.S. senator from Pennsylvania."
+    },
+    {
+        "id": "person-jon-husted:category:positional",
+        "entityId": "person-jon-husted",
+        "categoryId": "positional",
+        "basis": "Federal legislator."
+    },
+    {
+        "id": "person-jon-husted:category:senator",
+        "entityId": "person-jon-husted",
+        "categoryId": "senator",
+        "validFrom": "2025-01-21",
+        "validTo": "2027-01",
+        "basis": "U.S. senator from Ohio."
+    },
+    {
+        "id": "person-josh-shapiro:category:governor",
+        "entityId": "person-josh-shapiro",
+        "categoryId": "governor",
+        "validFrom": "2023-01-17",
+        "basis": "Governor of Pennsylvania."
+    },
+    {
+        "id": "person-josh-shapiro:category:positional",
+        "entityId": "person-josh-shapiro",
+        "categoryId": "positional",
+        "basis": "State chief executive."
+    },
+    {
+        "id": "person-juliana-stratton:category:positional",
+        "entityId": "person-juliana-stratton",
+        "categoryId": "positional",
+        "basis": "Federal legislator."
+    },
+    {
+        "id": "person-juliana-stratton:category:senator",
+        "entityId": "person-juliana-stratton",
+        "categoryId": "senator",
+        "validFrom": "2027-01-03",
+        "basis": "U.S. senator-elect from Illinois."
+    },
+    {
+        "id": "person-kathy-hochul:category:governor",
+        "entityId": "person-kathy-hochul",
+        "categoryId": "governor",
+        "validFrom": "2021-08-24",
+        "basis": "Governor of New York."
+    },
+    {
+        "id": "person-kathy-hochul:category:positional",
+        "entityId": "person-kathy-hochul",
+        "categoryId": "positional",
+        "basis": "State chief executive."
+    },
+    {
+        "id": "person-kirsten-gillibrand:category:positional",
+        "entityId": "person-kirsten-gillibrand",
+        "categoryId": "positional",
+        "basis": "Federal legislator."
+    },
+    {
+        "id": "person-kirsten-gillibrand:category:senator",
+        "entityId": "person-kirsten-gillibrand",
+        "categoryId": "senator",
+        "validFrom": "2009-01-26",
+        "basis": "U.S. senator from New York."
+    },
+    {
+        "id": "person-larry-ellison:category:billionaire",
+        "entityId": "person-larry-ellison",
+        "categoryId": "billionaire",
+        "basis": "#10 on Forbes real-time ranking, December 1, 2026."
+    },
+    {
+        "id": "person-larry-ellison:category:financial",
+        "entityId": "person-larry-ellison",
+        "categoryId": "financial",
+        "basis": "Net worth."
+    },
+    {
+        "id": "person-larry-page:category:billionaire",
+        "entityId": "person-larry-page",
+        "categoryId": "billionaire",
+        "basis": "#3 on Forbes real-time ranking, December 1, 2026."
+    },
+    {
+        "id": "person-larry-page:category:financial",
+        "entityId": "person-larry-page",
+        "categoryId": "financial",
+        "basis": "Net worth."
+    },
+    {
+        "id": "person-mark-zuckerberg:category:billionaire",
+        "entityId": "person-mark-zuckerberg",
+        "categoryId": "billionaire",
+        "basis": "#5 on Forbes real-time ranking, December 1, 2026."
+    },
+    {
+        "id": "person-mark-zuckerberg:category:financial",
+        "entityId": "person-mark-zuckerberg",
+        "categoryId": "financial",
+        "basis": "Net worth."
+    },
+    {
+        "id": "person-michael-dell:category:billionaire",
+        "entityId": "person-michael-dell",
+        "categoryId": "billionaire",
+        "basis": "#6 on Forbes real-time ranking, December 1, 2026."
+    },
+    {
+        "id": "person-michael-dell:category:financial",
+        "entityId": "person-michael-dell",
+        "categoryId": "financial",
+        "basis": "Net worth."
+    },
+    {
+        "id": "person-mike-dewine:category:governor",
+        "entityId": "person-mike-dewine",
+        "categoryId": "governor",
+        "validFrom": "2019-01-14",
+        "validTo": "2027-01",
+        "basis": "Governor of Ohio."
+    },
+    {
+        "id": "person-mike-dewine:category:positional",
+        "entityId": "person-mike-dewine",
+        "categoryId": "positional",
+        "basis": "State chief executive."
+    },
+    {
+        "id": "person-rick-scott:category:positional",
+        "entityId": "person-rick-scott",
+        "categoryId": "positional",
+        "basis": "Federal legislator."
+    },
+    {
+        "id": "person-rick-scott:category:senator",
+        "entityId": "person-rick-scott",
+        "categoryId": "senator",
+        "validFrom": "2019-01-08",
+        "basis": "U.S. senator from Florida."
+    },
+    {
+        "id": "person-rob-walton:category:billionaire",
+        "entityId": "person-rob-walton",
+        "categoryId": "billionaire",
+        "basis": "#9 on Forbes real-time ranking, December 1, 2026."
+    },
+    {
+        "id": "person-rob-walton:category:financial",
+        "entityId": "person-rob-walton",
+        "categoryId": "financial",
+        "basis": "Net worth."
+    },
+    {
+        "id": "person-ron-desantis:category:governor",
+        "entityId": "person-ron-desantis",
+        "categoryId": "governor",
+        "validFrom": "2019-01-08",
+        "validTo": "2027-01",
+        "basis": "Governor of Florida."
+    },
+    {
+        "id": "person-ron-desantis:category:positional",
+        "entityId": "person-ron-desantis",
+        "categoryId": "positional",
+        "basis": "State chief executive."
+    },
+    {
+        "id": "person-sergey-brin:category:billionaire",
+        "entityId": "person-sergey-brin",
+        "categoryId": "billionaire",
+        "basis": "#4 on Forbes real-time ranking, December 1, 2026."
+    },
+    {
+        "id": "person-sergey-brin:category:financial",
+        "entityId": "person-sergey-brin",
+        "categoryId": "financial",
+        "basis": "Net worth."
+    },
+    {
+        "id": "person-sherrod-brown:category:positional",
+        "entityId": "person-sherrod-brown",
+        "categoryId": "positional",
+        "basis": "Federal legislator."
+    },
+    {
+        "id": "person-sherrod-brown:category:senator",
+        "entityId": "person-sherrod-brown",
+        "categoryId": "senator",
+        "validFrom": "2027-01",
+        "basis": "U.S. senator-elect from Ohio."
+    },
+    {
+        "id": "person-steve-ballmer:category:billionaire",
+        "entityId": "person-steve-ballmer",
+        "categoryId": "billionaire",
+        "basis": "#8 on Forbes real-time ranking, December 1, 2026."
+    },
+    {
+        "id": "person-steve-ballmer:category:financial",
+        "entityId": "person-steve-ballmer",
+        "categoryId": "financial",
+        "basis": "Net worth."
+    },
+    {
+        "id": "person-tammy-duckworth:category:positional",
+        "entityId": "person-tammy-duckworth",
+        "categoryId": "positional",
+        "basis": "Federal legislator."
+    },
+    {
+        "id": "person-tammy-duckworth:category:senator",
+        "entityId": "person-tammy-duckworth",
+        "categoryId": "senator",
+        "validFrom": "2017-01-03",
+        "basis": "U.S. senator from Illinois."
+    },
+    {
+        "id": "person-ted-cruz:category:positional",
+        "entityId": "person-ted-cruz",
+        "categoryId": "positional",
+        "basis": "Federal legislator."
+    },
+    {
+        "id": "person-ted-cruz:category:senator",
+        "entityId": "person-ted-cruz",
+        "categoryId": "senator",
+        "validFrom": "2013-01-03",
+        "basis": "U.S. senator from Texas."
+    },
+    {
+        "id": "person-warren-buffett:category:billionaire",
+        "entityId": "person-warren-buffett",
+        "categoryId": "billionaire",
+        "basis": "#7 on Forbes real-time ranking, December 1, 2026."
+    },
+    {
+        "id": "person-warren-buffett:category:financial",
+        "entityId": "person-warren-buffett",
+        "categoryId": "financial",
+        "basis": "Net worth."
+    },
+    {
+        "id": "person-xavier-becerra:category:governor",
+        "entityId": "person-xavier-becerra",
+        "categoryId": "governor",
+        "validFrom": "2027-01",
+        "basis": "Governor-elect of California."
+    },
+    {
+        "id": "person-xavier-becerra:category:positional",
+        "entityId": "person-xavier-becerra",
+        "categoryId": "positional",
+        "basis": "Incoming state chief executive."
+    }
+]

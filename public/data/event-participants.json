@@ -1,1 +1,104 @@
-[]
+[
+    {
+        "id": "event-2024-11-27-zuckerberg-trump:person-donald-trump:participant",
+        "eventId": "event-2024-11-27-zuckerberg-trump",
+        "entityId": "person-donald-trump",
+        "role": "participant"
+    },
+    {
+        "id": "event-2024-11-27-zuckerberg-trump:person-mark-zuckerberg:participant",
+        "eventId": "event-2024-11-27-zuckerberg-trump",
+        "entityId": "person-mark-zuckerberg",
+        "role": "participant"
+    },
+    {
+        "id": "event-2024-12-18-bezos-trump:person-donald-trump:participant",
+        "eventId": "event-2024-12-18-bezos-trump",
+        "entityId": "person-donald-trump",
+        "role": "participant"
+    },
+    {
+        "id": "event-2024-12-18-bezos-trump:person-jeff-bezos:participant",
+        "eventId": "event-2024-12-18-bezos-trump",
+        "entityId": "person-jeff-bezos",
+        "role": "participant"
+    },
+    {
+        "id": "event-2025-01-20-inauguration:person-donald-trump:inaugurated",
+        "eventId": "event-2025-01-20-inauguration",
+        "entityId": "person-donald-trump",
+        "role": "inaugurated"
+    },
+    {
+        "id": "event-2025-01-20-inauguration:person-elon-musk:guest",
+        "eventId": "event-2025-01-20-inauguration",
+        "entityId": "person-elon-musk",
+        "role": "guest"
+    },
+    {
+        "id": "event-2025-01-20-inauguration:person-jeff-bezos:guest",
+        "eventId": "event-2025-01-20-inauguration",
+        "entityId": "person-jeff-bezos",
+        "role": "guest"
+    },
+    {
+        "id": "event-2025-01-20-inauguration:person-mark-zuckerberg:guest",
+        "eventId": "event-2025-01-20-inauguration",
+        "entityId": "person-mark-zuckerberg",
+        "role": "guest"
+    },
+    {
+        "id": "event-2025-01-20-inauguration:person-sergey-brin:guest",
+        "eventId": "event-2025-01-20-inauguration",
+        "entityId": "person-sergey-brin",
+        "role": "guest"
+    },
+    {
+        "id": "event-2025-01-21-stargate-announcement:person-donald-trump:host",
+        "eventId": "event-2025-01-21-stargate-announcement",
+        "entityId": "person-donald-trump",
+        "role": "host"
+    },
+    {
+        "id": "event-2025-01-21-stargate-announcement:person-larry-ellison:speaker",
+        "eventId": "event-2025-01-21-stargate-announcement",
+        "entityId": "person-larry-ellison",
+        "role": "speaker"
+    },
+    {
+        "id": "event-2025-01-24-trump-newsom-la:person-donald-trump:participant",
+        "eventId": "event-2025-01-24-trump-newsom-la",
+        "entityId": "person-donald-trump",
+        "role": "participant"
+    },
+    {
+        "id": "event-2025-01-24-trump-newsom-la:person-gavin-newsom:participant",
+        "eventId": "event-2025-01-24-trump-newsom-la",
+        "entityId": "person-gavin-newsom",
+        "role": "participant"
+    },
+    {
+        "id": "event-2025-05-30-musk-oval-office:person-donald-trump:participant",
+        "eventId": "event-2025-05-30-musk-oval-office",
+        "entityId": "person-donald-trump",
+        "role": "participant"
+    },
+    {
+        "id": "event-2025-05-30-musk-oval-office:person-elon-musk:participant",
+        "eventId": "event-2025-05-30-musk-oval-office",
+        "entityId": "person-elon-musk",
+        "role": "participant"
+    },
+    {
+        "id": "event-2026-10-23-trump-donalds-rally:person-byron-donalds:speaker",
+        "eventId": "event-2026-10-23-trump-donalds-rally",
+        "entityId": "person-byron-donalds",
+        "role": "speaker"
+    },
+    {
+        "id": "event-2026-10-23-trump-donalds-rally:person-donald-trump:speaker",
+        "eventId": "event-2026-10-23-trump-donalds-rally",
+        "entityId": "person-donald-trump",
+        "role": "speaker"
+    }
+]

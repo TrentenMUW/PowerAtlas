@@ -1,1 +1,58 @@
-[]
+[
+    {
+        "id": "event-2024-11-27-zuckerberg-trump",
+        "type": "meeting",
+        "title": "Zuckerberg dinner with Trump at Mar-a-Lago",
+        "description": "Zuckerberg met Trump over dinner at Mar-a-Lago after the 2024 election.",
+        "start": "2024-11-27",
+        "location": "Palm Beach, Florida"
+    },
+    {
+        "id": "event-2024-12-18-bezos-trump",
+        "type": "meeting",
+        "title": "Bezos meeting with Trump at Mar-a-Lago",
+        "description": "Bezos met Trump at Mar-a-Lago in December 2024.",
+        "start": "2024-12",
+        "location": "Palm Beach, Florida"
+    },
+    {
+        "id": "event-2025-01-20-inauguration",
+        "type": "ceremony",
+        "title": "Second inauguration of Donald Trump",
+        "description": "Presidential inauguration in Washington, D.C. Attendance alone creates no connection.",
+        "start": "2025-01-20",
+        "location": "Washington, D.C."
+    },
+    {
+        "id": "event-2025-01-21-stargate-announcement",
+        "type": "announcement",
+        "title": "Stargate AI infrastructure announcement",
+        "description": "White House announcement of the Stargate AI infrastructure venture.",
+        "start": "2025-01-21",
+        "location": "White House, Washington, D.C."
+    },
+    {
+        "id": "event-2025-01-24-trump-newsom-la",
+        "type": "meeting",
+        "title": "Trump and Newsom meet over Los Angeles wildfires",
+        "description": "Newsom greeted Trump on arrival in Los Angeles and discussed the wildfire response.",
+        "start": "2025-01-24",
+        "location": "Los Angeles, California"
+    },
+    {
+        "id": "event-2025-05-30-musk-oval-office",
+        "type": "meeting",
+        "title": "Musk's Oval Office send-off",
+        "description": "Trump hosted Musk in the Oval Office to mark the end of his government role.",
+        "start": "2025-05-30",
+        "location": "White House, Washington, D.C."
+    },
+    {
+        "id": "event-2026-10-23-trump-donalds-rally",
+        "type": "campaign rally",
+        "title": "Trump rally with Byron Donalds in Fort Myers",
+        "description": "Trump welcomed Donalds on stage at a midterm rally at Florida Gulf Coast University.",
+        "start": "2026-10-23",
+        "location": "Fort Myers, Florida"
+    }
+]
