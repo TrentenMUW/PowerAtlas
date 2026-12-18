@@ -60,3 +60,5 @@ fieldset { border: 0; border-top: 1px solid #2a2e32; padding: 16px 0 8px; margin
 @media (max-width: 720px) { .graph-tools { top: 10px; left: 10px; right: 10px; gap: 6px; } .tool-button { padding: 7px 9px; } }
 @media (max-width: 720px) { .tool-button.mobile-only { display: inline-flex; } .legend .legend-hint { display: none; } }
 .left-panel, .right-panel, .search-results { scrollbar-width: thin; scrollbar-color: #3a4046 transparent; }
+.preview-banner { color: #f1b9a8; background: #2a1712; border-bottom-color: #6b3427; }
+.source-item { display: flex; flex-direction: column; gap: 1px; }.source-item small { color: #7f878f; font-size: 10px; }.source-missing { color: #e0a58f; font-size: 11px; }

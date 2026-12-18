@@ -29,7 +29,7 @@ const governed = [
 export function publishedSnapshot(snapshot: Snapshot, cutoff?: string): Snapshot {
     const approved = resolveApprovedRevisions(snapshot.revisions, snapshot.evidence, cutoff);
     const byKind = new Map<RecordKind, Revision[]>();
-    for (const revision of approved) byKind.set(revision.recordKind, [...(byKind.get(revision.recordKind) ?? []), revision]);
+    for (const revision of approved) { const list = byKind.get(revision.recordKind); if (list) list.push(revision); else byKind.set(revision.recordKind, [revision]); }
     const payloads = <T>(kind: RecordKind) => (byKind.get(kind) ?? []).sort((a, b) => a.recordId.localeCompare(b.recordId)).map((revision) => revision.payload as T);
 
     const result: Snapshot = { ...snapshot };

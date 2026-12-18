@@ -27,6 +27,7 @@ report("Fictional demo fixture", () => {
 // 2. The public collections must load, contain only publishable records, and match the manifest.
 const raw = await readSnapshot(async (file) => JSON.parse(await readFile(new URL(file, dataDirectory), "utf8")));
 report("Public data collections", () => {
+    if (raw.manifest.preview) throw new ValidationError(["public/data contains a draft preview (manifest.preview is true). Re-export with `npm run export`; previews must never be published."]);
     validateSnapshot(raw);
     const published = publishedSnapshot(raw);
     const expected = approvedRecordCounts(published);

@@ -100,16 +100,15 @@ Fictional test/demo fixture:
 
 Snapshot date: **2026-12-18**. The demo's fictional valid-time coverage is 2024-01-01 through 2025-02-28.
 
-## Adding and reviewing a sourced record
+## Data workflow
 
-1. Add or reuse stable IDs for the entity and relevant controlled vocabulary. IDs must not depend on names, URLs, or array position.
-2. Add the logical record to the appropriate maintainer collection. Keep relationships, events, interactions, statements, and topics separate.
-3. Add immutable source metadata with publication and access timestamps. A materially changed source gets a new source ID.
-4. Append a revision containing the complete payload. New proposals use `pending`; do not edit an approved payload in place.
-5. Attach field-level evidence to that exact revision. Describe precisely what the source establishes and add a locator or short excerpt where practical.
-6. A human reviewer checks identity, claim support, endpoint participation, dates, source quality, and privacy scope. The reviewer appends a `verified`, `disputed`, `unverified`, or `retracted` decision.
-7. Run `npm run validate` and `npm test`. Only the latest supported `verified` decision may be exported to the public collections; `validate` fails if `public/data/` contains anything else.
-8. Update `manifest.json` counts (`validate` reports the expected numbers) and `builtAt`, then run `npm run build` and test the configured base path.
+Records are written and reviewed in the private **PowerAtlas-data** repository: one YAML file per person, organization or event, each claim with its own review block (status, confidence, sources, reviewer). See that repository's README for the format and the review checklist.
+
+- `npm run drafts -- ../PowerAtlas-data` builds a **private** preview showing every draft, guesses included, under a red "Private draft preview" banner, and serves it locally. It never touches `public/data`.
+- `npm run export -- ../PowerAtlas-data` writes only verified, cited records into `public/data` and updates the manifest counts. The data repository's workflow runs this automatically and pushes the result here.
+- `npm run validate` fails if `public/data` ever contains a draft preview or anything without an approved, cited current revision.
+
+Scale testing: add `?synthetic=500` (up to 5000) to the app's address to load a generated fictional network, and `tests/scale.test.ts` checks that publishing, filtering, search and path-finding stay fast at 100, 500 and 1,000 people.
 
 ### Corrections
 

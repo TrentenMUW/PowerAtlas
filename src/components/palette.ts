@@ -3,6 +3,8 @@ import type { GraphNode } from "../domain/types";
 /** Node colours by display category, in priority order. */
 export const categoryColors: [categoryId: string, color: string][] = [
     ["executive", "#d7b55b"],
+    ["governor", "#ef8f6b"],
+    ["senator", "#5ec8d8"],
     ["staff", "#6ea8fe"],
     ["cabinet", "#a78bfa"],
     ["billionaire", "#61c78b"]

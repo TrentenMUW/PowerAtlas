@@ -64,6 +64,8 @@ export default function App() {
 
     if (!loaded || !snapshot) return <main className="loading">Loading Power Atlas…</main>;
     const demo = loaded.mode === "demo";
+    const preview = loaded.mode === "preview";
+    const recordWarning = demo ? "Fictional demonstration record — not a real-world claim." : preview ? "Unreviewed draft — may be a guess. Not for publication." : undefined;
     const people = snapshot.entities.filter((item) => item.kind === "person").sort((a, b) => a.displayName.localeCompare(b.displayName));
 
     const navigate = (next: Selection) => { if (selection) setHistory((items) => [...items, selection]); setSelection(next); setRightOpen(true); };
@@ -87,9 +89,10 @@ export default function App() {
                     {results.length ? results.map((result) => <button key={result.entityId} onClick={() => { navigate({ kind: "entity", id: result.entityId }); setQuery(""); }}><span>{result.label}</span><small>Matched {result.reason}</small></button>) : <p className="no-results">No matches.</p>}
                 </div>
             </div>
-            <div className="snapshot-meta"><span>Snapshot {snapshot.manifest.snapshotDate}</span><small className={demo ? "demo" : ""}>{demo ? "Fictional demo" : "Reviewed records"}</small></div>
+            <div className="snapshot-meta"><span>Snapshot {snapshot.manifest.snapshotDate}</span><small className={demo || preview ? "demo" : ""}>{demo ? "Fictional demo" : preview ? "Draft preview" : "Reviewed records"}</small></div>
             <button className="icon-button" onClick={() => setLeftOpen(true)} aria-label="Open settings"><Settings size={18} /></button>
         </header>
+        {preview && <div className="demo-banner preview-banner" role="status"><strong>Private draft preview.</strong> These records are unreviewed and some are guesses. Do not share or publish this view.</div>}
         {demo && <div className="demo-banner" role="status"><strong>Demonstration mode.</strong> All names and claims are fictional acceptance-test fixtures.{loaded.notice ? ` ${loaded.notice}` : " No human-reviewed real dataset is published."}</div>}
         <div className="workspace">
             <FilterPanel snapshot={snapshot} filters={filters} update={setFilters} open={leftOpen} close={() => setLeftOpen(false)} scaleByDegree={scaleByDegree} setScaleByDegree={setScaleByDegree} />
@@ -112,7 +115,7 @@ export default function App() {
                 {!snapshot.entities.length ? <div className="empty-graph"><h2>No published records yet</h2><p>Approved records will appear here once they pass review.</p></div>
                     : !displayGraph.nodes.length && <div className="empty-graph"><h2>No records match</h2><p>Clear filters to restore eligible records.</p><button className="secondary-button" onClick={() => setFilters(defaultFilters)}>Reset filters</button></div>}
             </main>
-            <DetailPanel snapshot={snapshot} graph={graph} demo={demo} selection={selection} open={rightOpen} close={clearSelection} canBack={history.length > 0}
+            <DetailPanel snapshot={snapshot} graph={graph} warning={recordWarning} selection={selection} open={rightOpen} close={clearSelection} canBack={history.length > 0}
                 back={() => { const prior = history.at(-1); if (prior) { setSelection(prior); setHistory((items) => items.slice(0, -1)); } }} selectEntity={(id) => navigate({ kind: "entity", id })} />
         </div>
         {connectionOpen && <div className="modal-backdrop" onMouseDown={(event) => { if (event.target === event.currentTarget) setConnectionOpen(false); }}>

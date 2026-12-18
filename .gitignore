@@ -3,6 +3,7 @@ node_modules/
 dist/
 release/
 outputs/
+.drafts/
 *.tsbuildinfo
 
 # Local QA scratch: browser profiles, screenshots, Playwright install

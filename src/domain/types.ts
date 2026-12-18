@@ -21,7 +21,7 @@ export interface Source { id: string; title: string; publisher: string; author?:
 export type RecordKind = "entity" | "person" | "organization" | "entityCategory" | "fact" | "relationship" | "event" | "eventParticipant" | "interaction" | "statement" | "topicJunction";
 export interface Revision<T = unknown> { id: string; recordKind: RecordKind; recordId: string; recordedAt: string; sequence: number; status: ReviewStatus; verifiedAt?: string; lastCheckedAt?: string; changeReason?: string; payload: T }
 export interface Evidence { id: string; revisionId: string; fieldPath: string; sourceId: string; supportType: "supports" | "contradicts" | "context"; locator?: string; excerpt?: string; explanation: string }
-export interface Manifest { schemaVersion: string; snapshotDate: string; builtAt: string; coveragePeriod: { from: string; to: string }; selectionMethod: string; rosterSourceIds: string[]; rankingSourceIds: string[]; approvedRecordCounts: Record<string, number>; knownGaps: string[] }
+export interface Manifest { schemaVersion: string; snapshotDate: string; builtAt: string; coveragePeriod: { from: string; to: string }; selectionMethod: string; rosterSourceIds: string[]; rankingSourceIds: string[]; approvedRecordCounts: Record<string, number>; knownGaps: string[]; /** Set on private draft previews; such data must never be published. */ preview?: boolean }
 
 export interface Snapshot {
     manifest: Manifest;

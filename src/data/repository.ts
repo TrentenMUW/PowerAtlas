@@ -3,8 +3,9 @@ import { publishedSnapshot } from "../domain/publication";
 import { validateSnapshot } from "../domain/validation";
 import { readSnapshot } from "./collections";
 import { demoSnapshot } from "./demo";
+import { syntheticSnapshot } from "./synthetic";
 
-export type SnapshotMode = "published" | "demo";
+export type SnapshotMode = "published" | "preview" | "demo";
 export interface LoadedSnapshot { snapshot: Snapshot; mode: SnapshotMode; notice?: string }
 export interface SnapshotRepository { load(): Promise<LoadedSnapshot> }
 
@@ -19,7 +20,7 @@ export class JsonSnapshotRepository implements SnapshotRepository {
         });
         const published = publishedSnapshot(snapshot);
         validateSnapshot(published);
-        return { snapshot: published, mode: "published" };
+        return { snapshot: published, mode: snapshot.manifest.preview ? "preview" : "published" };
     }
 }
 
@@ -37,9 +38,15 @@ export class DemoSnapshotRepository implements SnapshotRepository {
  * falls back to the clearly labelled fictional fixture.
  */
 export class DefaultSnapshotRepository implements SnapshotRepository {
-    constructor(private readonly forceDemo = typeof location !== "undefined" && new URLSearchParams(location.search).has("demo")) {}
+    private readonly params = typeof location !== "undefined" ? new URLSearchParams(location.search) : new URLSearchParams();
     async load(): Promise<LoadedSnapshot> {
-        if (this.forceDemo) return new DemoSnapshotRepository().load();
+        const synthetic = Number(this.params.get("synthetic"));
+        if (synthetic > 0) {
+            // Scale testing: a generated fictional network (?synthetic=500).
+            const snapshot = publishedSnapshot(syntheticSnapshot({ people: Math.min(5000, Math.floor(synthetic)) }));
+            return { snapshot, mode: "demo", notice: `Generated test network with ${snapshot.entities.filter((item) => item.kind === "person").length} fictional people.` };
+        }
+        if (this.params.has("demo")) return new DemoSnapshotRepository().load();
         try {
             const published = await new JsonSnapshotRepository().load();
             if (published.snapshot.entities.length) return published;

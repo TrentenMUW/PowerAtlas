@@ -11,13 +11,14 @@ export class ValidationError extends Error {
  */
 export function resolveApprovedRevisions(revisions: Revision[], evidence: Evidence[], cutoff?: string): Revision[] {
     const eligible = revisions.filter((revision) => revision.status !== "pending" && (!cutoff || revision.recordedAt <= cutoff));
+    const supported = new Set(evidence.filter((item) => item.supportType === "supports").map((item) => item.revisionId));
     const latest = new Map<string, Revision>();
     for (const revision of eligible) {
         const key = `${revision.recordKind}:${revision.recordId}`;
         const existing = latest.get(key);
         if (!existing || revision.recordedAt > existing.recordedAt || (revision.recordedAt === existing.recordedAt && revision.sequence > existing.sequence)) latest.set(key, revision);
     }
-    return [...latest.values()].filter((revision) => revision.status === "verified" && evidence.some((item) => item.revisionId === revision.id && item.supportType === "supports"));
+    return [...latest.values()].filter((revision) => revision.status === "verified" && supported.has(revision.id));
 }
 
 export function validateSnapshot(snapshot: Snapshot): void {

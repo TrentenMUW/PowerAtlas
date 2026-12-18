@@ -26,6 +26,9 @@ export function GraphCanvas({ graph, selectedId, path, scaleByDegree, onSelectNo
     const hoverId = useRef<string>(undefined);
     const frame = useRef(0);
     const lastReset = useRef(resetToken);
+    /** Keep the whole graph in view until the person pans or zooms themselves. */
+    const autoFit = useRef(true);
+    const labelThreshold = useRef(0);
     const latest = useRef({ graph, selectedId, path, scaleByDegree, onSelectNode, onSelectEdge });
     latest.current = { graph, selectedId, path, scaleByDegree, onSelectNode, onSelectEdge };
 
@@ -51,6 +54,8 @@ export function GraphCanvas({ graph, selectedId, path, scaleByDegree, onSelectNo
             for (const edge of currentGraph.edges) if (edge.source === focusId || edge.target === focusId) { focusNodes.add(edge.source); focusNodes.add(edge.target); focusEdges.add(edge.id); }
         } else if (currentPath) { focusNodes = new Set(currentPath); focusEdges = pathEdges; }
 
+        // In large graphs only the best-connected nodes keep a label until zoomed in.
+        const labelDegree = labelThreshold.current;
         const byId = new Map(nodes.current.map((item) => [item.id, item]));
         for (const edge of currentGraph.edges) {
             const a = byId.get(edge.source), b = byId.get(edge.target); if (a?.x == null || a.y == null || b?.x == null || b.y == null) continue;
@@ -71,23 +76,33 @@ export function GraphCanvas({ graph, selectedId, path, scaleByDegree, onSelectNo
             context.fillStyle = colorFor(item.node); context.fill();
             context.lineWidth = emphasised ? 3.5 : 1.5; context.strokeStyle = item.id === selected ? "#ffffff" : emphasised ? "#d7dbe0" : "#202428"; context.stroke();
             // Labels fade out when zoomed far out, except for the focused neighbourhood.
-            if (k >= 0.6 || (focusNodes?.has(item.id) ?? false)) { context.fillStyle = "#e8eaed"; context.font = `${emphasised ? 600 : 400} ${12 / Math.max(k, 0.8)}px Inter, sans-serif`; context.textAlign = "center"; context.fillText(item.node.entity.displayName, item.x, item.y + radius + 16 / Math.max(k, 0.8)); }
+            if (focusNodes?.has(item.id) || emphasised || (k >= 0.6 && (item.node.neighborCount >= labelDegree || k >= 1.6))) { context.fillStyle = "#e8eaed"; context.font = `${emphasised ? 600 : 400} ${12 / Math.max(k, 0.8)}px Inter, sans-serif`; context.textAlign = "center"; const labelY = item.y + radius + 16 / Math.max(k, 0.8); context.lineJoin = "round"; context.lineWidth = 4 / Math.max(k, 0.8); context.strokeStyle = "#121416"; context.strokeText(item.node.entity.displayName, item.x, labelY); context.fillText(item.node.entity.displayName, item.x, labelY); }
         }
         context.globalAlpha = 1;
     };
     const requestDraw = () => { if (!frame.current) frame.current = requestAnimationFrame(draw); };
+    const fitToView = () => {
+        const placed = nodes.current.filter((item) => item.x != null && item.y != null);
+        if (!placed.length) return;
+        const xs = placed.map((item) => item.x!), ys = placed.map((item) => item.y!);
+        const minX = Math.min(...xs) - 70, maxX = Math.max(...xs) + 70, minY = Math.min(...ys) - 40, maxY = Math.max(...ys) + 50;
+        const { width, height } = size.current;
+        const k = Math.max(0.25, Math.min(1.4, width / (maxX - minX), (height - 60) / (maxY - minY)));
+        view.current = { k, x: -((minX + maxX) / 2) * k, y: -((minY + maxY) / 2) * k + 10 };
+    };
+    const onTick = () => { if (autoFit.current) fitToView(); requestDraw(); };
 
     // Track the host size; the layout itself is size-independent.
     useEffect(() => {
         if (!host.current) return;
-        const observer = new ResizeObserver(([entry]) => { size.current = { width: Math.max(1, entry.contentRect.width), height: Math.max(1, entry.contentRect.height) }; requestDraw(); });
+        const observer = new ResizeObserver(([entry]) => { size.current = { width: Math.max(1, entry.contentRect.width), height: Math.max(1, entry.contentRect.height) }; if (autoFit.current) fitToView(); requestDraw(); });
         observer.observe(host.current); return () => observer.disconnect();
     }, []);
 
     // (Re)build the simulation when the projected graph changes, keeping existing positions.
     useEffect(() => {
         const reset = lastReset.current !== resetToken; lastReset.current = resetToken;
-        if (reset) { saved.current.clear(); view.current = { x: 0, y: 0, k: 1 }; }
+        if (reset) { saved.current.clear(); view.current = { x: 0, y: 0, k: 1 }; autoFit.current = true; }
         for (const item of nodes.current) if (item.x != null && item.y != null) saved.current.set(item.id, { x: item.x, y: item.y });
         const adjacency = new Map<string, string[]>();
         for (const edge of graph.edges) { adjacency.set(edge.source, [...(adjacency.get(edge.source) ?? []), edge.target]); adjacency.set(edge.target, [...(adjacency.get(edge.target) ?? []), edge.source]); }
@@ -100,16 +115,18 @@ export function GraphCanvas({ graph, selectedId, path, scaleByDegree, onSelectNo
             const spread = anchor ? 40 : 60 + 18 * Math.sqrt(index);
             return { id: node.id, node, x: (anchor?.x ?? 0) + Math.cos(angle) * spread, y: (anchor?.y ?? 0) + Math.sin(angle) * spread };
         });
+        const degrees = graph.nodes.map((node) => node.neighborCount).sort((a, b) => b - a);
+        labelThreshold.current = degrees.length > 60 ? Math.max(1, degrees[39]) : 0;
         simulation.current?.stop();
         const sim = forceSimulation(nodes.current)
             .force("link", forceLink<PositionedNode, { source: string; target: string }>(graph.edges.map((edge) => ({ source: edge.source, target: edge.target }))).id((node) => node.id).distance(115))
             .force("charge", forceManyBody<PositionedNode>().strength(-320))
-            .force("collision", forceCollide<PositionedNode>(32))
+            .force("collision", forceCollide<PositionedNode>(40))
             .force("x", forceX<PositionedNode>(0).strength(0.05))
             .force("y", forceY<PositionedNode>(0).strength(0.05))
             .alpha(reused === graph.nodes.length && reused > 0 ? 0.15 : reused ? 0.5 : 1)
-            .on("tick", requestDraw);
-        if (reducedMotion()) { sim.stop(); sim.tick(300); }
+            .on("tick", onTick);
+        if (reducedMotion()) { sim.stop(); sim.tick(300); if (autoFit.current) fitToView(); }
         simulation.current = sim; requestDraw();
         return () => { sim.stop(); };
     }, [graph, resetToken]);
@@ -136,7 +153,7 @@ export function GraphCanvas({ graph, selectedId, path, scaleByDegree, onSelectNo
         };
         const setHover = (id: string | undefined) => { if (hoverId.current !== id) { hoverId.current = id; requestDraw(); } };
         const wheel = (event: WheelEvent) => {
-            event.preventDefault();
+            event.preventDefault(); autoFit.current = false;
             const rect = element.getBoundingClientRect(); const old = view.current.k; const next = Math.max(0.25, Math.min(4, old * Math.exp(-event.deltaY * 0.0015)));
             const cx = event.clientX - rect.left - rect.width / 2, cy = event.clientY - rect.top - rect.height / 2;
             view.current = { k: next, x: cx - (cx - view.current.x) * next / old, y: cy - (cy - view.current.y) * next / old }; requestDraw();
@@ -157,7 +174,7 @@ export function GraphCanvas({ graph, selectedId, path, scaleByDegree, onSelectNo
             }
             if (!drag.moved) return;
             if (drag.mode === "node" && drag.node) { const point = toWorld(event); drag.node.fx = point.x; drag.node.fy = point.y; if (reducedMotion()) { drag.node.x = point.x; drag.node.y = point.y; } setHover(drag.node.id); }
-            else { view.current.x += event.clientX - drag.lastX; view.current.y += event.clientY - drag.lastY; }
+            else { autoFit.current = false; view.current.x += event.clientX - drag.lastX; view.current.y += event.clientY - drag.lastY; }
             drag.lastX = event.clientX; drag.lastY = event.clientY; requestDraw();
         };
         const up = (event: PointerEvent) => {
