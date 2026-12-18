@@ -1,7 +1,7 @@
 {
     "schemaVersion": "1.0.0",
     "snapshotDate": "2026-12-18",
-    "builtAt": "2026-12-18T23:12:54.092Z",
+    "builtAt": "2026-12-18T23:27:04.442Z",
     "coveragePeriod": {
         "from": "1965-01-01",
         "to": "2026-12-18"
@@ -28,10 +28,10 @@
         "citations": 1865
     },
     "knownGaps": [
-        "Drafts only: every claim needs human review before publication.",
-        "Officials-elect are drafted with January 2027 start dates; confirm exact swearing-in dates when they occur.",
-        "Ohio special-election timing (when Sherrod Brown replaces Jon Husted) is a guess.",
-        "Other states' governors and senators, and billionaires beyond Forbes #10, are not yet included."
+        "Test release: every claim was approved automatically and still needs human review against a primary source.",
+        "Officials-elect are recorded with January 2027 start dates; exact swearing-in dates are not yet confirmed.",
+        "Many start dates and political donations are drafted from memory; donations should be checked against FEC filings.",
+        "Coverage: governors and senators for 14 large states only; other states, most House members and most of the Forbes 400 are not included."
     ],
     "autoApproved": true
 }
