@@ -1,1 +1,131 @@
-[]
+[
+    {
+        "id": "holds_office",
+        "label": "holds office at",
+        "inverseLabel": "office held by",
+        "directed": true,
+        "allowedEndpointKinds": [
+            [
+                "person",
+                "organization"
+            ]
+        ],
+        "definition": "An elected or appointed public office. Evidence: official government source or certified result."
+    },
+    {
+        "id": "leads",
+        "label": "leads",
+        "inverseLabel": "led by",
+        "directed": true,
+        "allowedEndpointKinds": [
+            [
+                "person",
+                "organization"
+            ]
+        ],
+        "definition": "Chief executive, chair, president or equivalent top role. Evidence: company filing or official site."
+    },
+    {
+        "id": "founded",
+        "label": "founded",
+        "inverseLabel": "founded by",
+        "directed": true,
+        "allowedEndpointKinds": [
+            [
+                "person",
+                "organization"
+            ]
+        ],
+        "definition": "Founder or co-founder. Evidence: company history, filing, or reputable profile."
+    },
+    {
+        "id": "owns",
+        "label": "owns",
+        "inverseLabel": "owned by",
+        "directed": true,
+        "allowedEndpointKinds": [
+            [
+                "person",
+                "organization"
+            ],
+            [
+                "organization",
+                "organization"
+            ]
+        ],
+        "definition": "Controlling or major ownership stake. Evidence: filing, ownership disclosure, or acquisition announcement."
+    },
+    {
+        "id": "board_member",
+        "label": "sits on the board of",
+        "inverseLabel": "has board member",
+        "directed": true,
+        "allowedEndpointKinds": [
+            [
+                "person",
+                "organization"
+            ]
+        ],
+        "definition": "Board seat. Evidence: proxy statement or official board listing."
+    },
+    {
+        "id": "member_of",
+        "label": "member of",
+        "inverseLabel": "has member",
+        "directed": true,
+        "allowedEndpointKinds": [
+            [
+                "person",
+                "organization"
+            ]
+        ],
+        "definition": "Party affiliation or formal membership. Evidence: official roster, ballot listing."
+    },
+    {
+        "id": "advises",
+        "label": "advised",
+        "inverseLabel": "advised by",
+        "directed": true,
+        "allowedEndpointKinds": [
+            [
+                "person",
+                "person"
+            ],
+            [
+                "person",
+                "organization"
+            ]
+        ],
+        "definition": "Formal advisory or appointed government role serving a person or body. Evidence: official announcement."
+    },
+    {
+        "id": "donated_to",
+        "label": "donated to",
+        "inverseLabel": "received donation from",
+        "directed": true,
+        "allowedEndpointKinds": [
+            [
+                "person",
+                "organization"
+            ],
+            [
+                "organization",
+                "organization"
+            ]
+        ],
+        "definition": "Documented contribution. Evidence: FEC/state filing or the recipient's disclosure."
+    },
+    {
+        "id": "family",
+        "label": "family of",
+        "inverseLabel": "family of",
+        "directed": false,
+        "allowedEndpointKinds": [
+            [
+                "person",
+                "person"
+            ]
+        ],
+        "definition": "Immediate family relationship. Evidence: public record or reputable biography."
+    }
+]

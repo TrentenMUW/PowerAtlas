@@ -1,1 +1,37 @@
-[]
+[
+    {
+        "id": "executive",
+        "axis": "display",
+        "label": "President"
+    },
+    {
+        "id": "billionaire",
+        "axis": "display",
+        "label": "Top billionaire"
+    },
+    {
+        "id": "governor",
+        "axis": "display",
+        "label": "Governor"
+    },
+    {
+        "id": "senator",
+        "axis": "display",
+        "label": "U.S. senator"
+    },
+    {
+        "id": "organization",
+        "axis": "display",
+        "label": "Organization"
+    },
+    {
+        "id": "positional",
+        "axis": "power",
+        "label": "Positional"
+    },
+    {
+        "id": "financial",
+        "axis": "power",
+        "label": "Financial"
+    }
+]

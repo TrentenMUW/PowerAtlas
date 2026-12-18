@@ -1,15 +1,29 @@
 {
     "schemaVersion": "1.0.0",
     "snapshotDate": "2026-12-18",
-    "builtAt": "2026-12-18T20:00:00Z",
-    "coveragePeriod": { "from": "2026-01-01", "to": "2026-12-18" },
-    "selectionMethod": "No public records released; real-data selection awaits human review.",
-    "rosterSourceIds": [],
-    "rankingSourceIds": [],
-    "approvedRecordCounts": { "people": 0, "organizations": 0, "events": 0, "relationships": 0, "citations": 0 },
+    "builtAt": "2026-12-18T22:24:10.544Z",
+    "coveragePeriod": {
+        "from": "1965-01-01",
+        "to": "2026-12-18"
+    },
+    "selectionMethod": "Pilot roster: the sitting U.S. president; the 7 richest Americans on Forbes' real-time ranking as of December 1, 2026; and the sitting governors of the 7 most populous states (Census Vintage 2025).",
+    "rosterSourceIds": [
+        "src-census-2025-states",
+        "src-kff-governors"
+    ],
+    "rankingSourceIds": [
+        "src-forbes-top10-2026-12"
+    ],
+    "approvedRecordCounts": {
+        "people": 0,
+        "organizations": 0,
+        "events": 0,
+        "relationships": 0,
+        "citations": 0
+    },
     "knownGaps": [
-        "No human-reviewed real records are included.",
-        "Official roster and technology wealth-ranking selection remain pending.",
-        "The application currently runs with an isolated fictional demonstration fixture."
+        "Pilot drafts only: every claim needs human review against a primary source before publication.",
+        "Governors-elect taking office in January 2027 (Becerra, Hinojosa, Donalds, Acton) are noted as facts, not yet as people.",
+        "U.S. senators for these states are scheduled for the scale-up phase."
     ]
 }

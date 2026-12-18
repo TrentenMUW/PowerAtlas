@@ -1,1 +1,45 @@
-[]
+[
+    {
+        "id": "ai",
+        "label": "Artificial intelligence",
+        "aliases": [
+            "AI"
+        ]
+    },
+    {
+        "id": "space",
+        "label": "Space industry",
+        "aliases": [
+            "rockets"
+        ]
+    },
+    {
+        "id": "government-efficiency",
+        "label": "Government efficiency",
+        "aliases": [
+            "DOGE",
+            "federal spending"
+        ]
+    },
+    {
+        "id": "elections",
+        "label": "Elections and campaigns",
+        "aliases": [
+            "campaign"
+        ]
+    },
+    {
+        "id": "media",
+        "label": "Media and social media",
+        "aliases": [
+            "press"
+        ]
+    },
+    {
+        "id": "disaster-response",
+        "label": "Disaster response",
+        "aliases": [
+            "wildfires"
+        ]
+    }
+]
