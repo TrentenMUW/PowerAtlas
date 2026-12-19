@@ -17,7 +17,8 @@ export const categoryColors: [categoryId: string, color: string][] = [
     ["finance", "#fb923c"],
     ["ceo", "#f472b6"],
     ["advocacy", "#a3e635"],
-    ["billionaire", "#61c78b"]
+    ["billionaire", "#61c78b"],
+    ["other", "#9ca3af"]
 ];
 const colorById = new Map(categoryColors);
 
