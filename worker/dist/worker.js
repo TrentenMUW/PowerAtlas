@@ -167,7 +167,7 @@ var index_default = {
     const cors = origins.includes(origin) ? { "access-control-allow-origin": origin, "access-control-allow-methods": "POST, OPTIONS", "access-control-allow-headers": "content-type", "access-control-max-age": "86400", vary: "origin" } : {};
     const json = (status, body) => new Response(JSON.stringify(body), { status, headers: { "content-type": "application/json", ...cors } });
     if (request.method === "OPTIONS") return new Response(null, { status: origins.includes(origin) ? 204 : 403, headers: cors });
-    if (request.method === "GET") return json(200, { ok: true, service: "Power Atlas chat" });
+    if (request.method === "GET") return json(200, { ok: true, service: "Power Atlas chat", apiKeyConfigured: Boolean(env.ANTHROPIC_API_KEY), model: env.MODEL ?? DEFAULT_MODEL });
     if (request.method !== "POST") return json(405, { error: "Use POST." });
     if (!origins.includes(origin)) return json(403, { error: "This site is not allowed to use the assistant." });
     if (!env.ANTHROPIC_API_KEY) return json(500, { error: "The assistant is not configured (missing API key)." });

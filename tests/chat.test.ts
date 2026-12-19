@@ -69,6 +69,12 @@ describe("Cloudflare Worker", () => {
         expect((await ask({ messages: [{ role: "assistant", content: "hi" }] })).status).toBe(400);
         expect((await ask({ messages: [{ role: "user", content: "x".repeat(LIMITS.maxMessageChars + 1) }] })).status).toBe(400);
     });
+    it("reports whether the key is configured without revealing it", async () => {
+        const status = await (await worker.fetch(new Request("https://chat.example/"), env)).json() as Record<string, unknown>;
+        expect(status.apiKeyConfigured).toBe(true);
+        expect(JSON.stringify(status)).not.toContain("test-key");
+        expect(((await (await worker.fetch(new Request("https://chat.example/"), { ...env, ANTHROPIC_API_KEY: "" })).json()) as Record<string, unknown>).apiKeyConfigured).toBe(false);
+    });
     it("rate-limits a visitor who sends too many questions", async () => {
         mockNetwork();
         const request = () => worker.fetch(new Request("https://chat.example/", { method: "POST", headers: { origin: ORIGIN, "cf-connecting-ip": "1.2.3.4" }, body: JSON.stringify({ messages: [{ role: "user", content: "hi" }] }) }), env);
