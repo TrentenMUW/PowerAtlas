@@ -134,13 +134,22 @@ function RichText({ text, entityNames, selectEntity }: { text: string; entityNam
         if (last < line.length) parts.push(line.slice(last));
         return parts;
     };
+    // Split each blank-line block into runs of list lines and runs of ordinary lines, so a lead-in line above bullets still gets a real list.
+    const listLine = /^\s*([-*•]|\d+\.)\s+/;
     const blocks = text.split(/\n{2,}/);
-    return <>{blocks.map((block, blockIndex) => {
-        const lines = block.split("\n").filter((line) => line.trim());
-        if (lines.length && lines.every((line) => /^\s*([-*•]|\d+\.)\s+/.test(line))) {
-            const items = lines.map((line, lineIndex) => <li key={lineIndex}>{inline(line.replace(/^\s*([-*•]|\d+\.)\s+/, ""), `${blockIndex}-${lineIndex}`)}</li>);
-            return /^\s*\d+\./.test(lines[0]) ? <ol key={blockIndex}>{items}</ol> : <ul key={blockIndex}>{items}</ul>;
+    return <>{blocks.flatMap((block, blockIndex) => {
+        const runs: { list: boolean; lines: string[] }[] = [];
+        for (const line of block.split("\n").filter((item) => item.trim())) {
+            const list = listLine.test(line);
+            if (runs.length && runs[runs.length - 1].list === list) runs[runs.length - 1].lines.push(line); else runs.push({ list, lines: [line] });
         }
-        return <p key={blockIndex}>{lines.map((line, lineIndex) => <span key={lineIndex}>{lineIndex > 0 && <br />}{inline(line, `${blockIndex}-${lineIndex}`)}</span>)}</p>;
+        return runs.map((run, runIndex) => {
+            const key = `${blockIndex}-${runIndex}`;
+            if (run.list) {
+                const items = run.lines.map((line, lineIndex) => <li key={lineIndex}>{inline(line.replace(listLine, ""), `${key}-${lineIndex}`)}</li>);
+                return /^\s*\d+\./.test(run.lines[0]) ? <ol key={key}>{items}</ol> : <ul key={key}>{items}</ul>;
+            }
+            return <p key={key}>{run.lines.map((line, lineIndex) => <span key={lineIndex}>{lineIndex > 0 && <br />}{inline(line, `${key}-${lineIndex}`)}</span>)}</p>;
+        });
     })}</>;
 }

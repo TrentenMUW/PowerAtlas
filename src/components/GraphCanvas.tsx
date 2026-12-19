@@ -173,8 +173,9 @@ export function GraphCanvas({ graph, selectedId, path, scaleByDegree, onSelectNo
         for (const panel of document.querySelectorAll<HTMLElement>(".right-panel.panel-open, .left-panel.panel-open")) {
             const box = panel.getBoundingClientRect();
             if (getComputedStyle(panel).position !== "absolute" || box.width >= rect.width * 0.9) continue;
-            if (box.left > rect.left + rect.width / 2) right = Math.min(right, box.left); else left = Math.max(left, box.right);
+            if (box.left + box.width / 2 > rect.left + rect.width / 2) right = Math.min(right, box.left); else left = Math.max(left, box.right);
         }
+        if (right - left < 120) { left = rect.left; right = rect.right; }
         const offsetX = (left + right) / 2 - (rect.left + rect.width / 2);
         autoFit.current = false;
         const start = { ...view.current }, k = Math.max(start.k, 0.9);
