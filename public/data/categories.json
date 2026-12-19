@@ -93,5 +93,10 @@
         "id": "advocacy",
         "axis": "display",
         "label": "Advocacy leader"
+    },
+    {
+        "id": "other",
+        "axis": "display",
+        "label": "Other notable figure"
     }
 ]

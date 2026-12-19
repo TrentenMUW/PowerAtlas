@@ -1332,6 +1332,12 @@
         "basis": "Forbes-listed billionaire; Microsoft co-founder."
     },
     {
+        "id": "person-bill-pulte:category:staff",
+        "entityId": "person-bill-pulte",
+        "categoryId": "staff",
+        "basis": "Director of the Federal Housing Finance Agency; briefly acting DNI in 2026."
+    },
+    {
         "id": "person-bob-ferguson:category:governor",
         "entityId": "person-bob-ferguson",
         "categoryId": "governor",
@@ -1342,6 +1348,12 @@
         "entityId": "person-bob-ferguson",
         "categoryId": "positional",
         "basis": "State chief executive."
+    },
+    {
+        "id": "person-bob-menendez:category:other",
+        "entityId": "person-bob-menendez",
+        "categoryId": "other",
+        "basis": "Former U.S. senator from New Jersey; convicted of bribery and acting as a foreign agent in 2024 and sentenced to 11 years."
     },
     {
         "id": "person-brendan-carr:category:positional",
@@ -1860,6 +1872,12 @@
         "basis": "Founder of Soros Fund Management."
     },
     {
+        "id": "person-ghislaine-maxwell:category:other",
+        "entityId": "person-ghislaine-maxwell",
+        "categoryId": "other",
+        "basis": "Convicted in December 2021 of sex trafficking a minor for Jeffrey Epstein; serving a 20-year sentence."
+    },
+    {
         "id": "person-gina-hinojosa:category:governor",
         "entityId": "person-gina-hinojosa",
         "categoryId": "governor",
@@ -1930,6 +1948,12 @@
         "basis": "House Democratic leader; nominated by his caucus for Speaker of the 120th Congress."
     },
     {
+        "id": "person-harlan-crow:category:donor",
+        "entityId": "person-harlan-crow",
+        "categoryId": "donor",
+        "basis": "Dallas real-estate heir and Republican donor; benefactor of Justice Clarence Thomas."
+    },
+    {
         "id": "person-howard-lutnick:category:cabinet",
         "entityId": "person-howard-lutnick",
         "categoryId": "cabinet",
@@ -1958,6 +1982,12 @@
         "entityId": "person-ivanka-trump",
         "categoryId": "family",
         "basis": "Daughter of Donald Trump."
+    },
+    {
+        "id": "person-jack-abramoff:category:other",
+        "entityId": "person-jack-abramoff",
+        "categoryId": "other",
+        "basis": "Former lobbyist; pleaded guilty in 2006 to fraud, tax evasion and conspiracy to bribe officials, and again in 2020."
     },
     {
         "id": "person-jacqueline-mars:category:billionaire",
@@ -2126,6 +2156,12 @@
         "basis": "Co-founder of Susquehanna."
     },
     {
+        "id": "person-jeffrey-epstein:category:other",
+        "entityId": "person-jeffrey-epstein",
+        "categoryId": "other",
+        "basis": "Financier and convicted sex offender (2008 Florida plea); died in federal custody in August 2019 awaiting sex-trafficking trial."
+    },
+    {
         "id": "person-jensen-huang:category:billionaire",
         "entityId": "person-jensen-huang",
         "categoryId": "billionaire",
@@ -2148,6 +2184,12 @@
         "entityId": "person-jerome-powell",
         "categoryId": "regulator",
         "basis": "Fed governor; chair 2018–2026."
+    },
+    {
+        "id": "person-jes-staley:category:finance",
+        "entityId": "person-jes-staley",
+        "categoryId": "finance",
+        "basis": "Former JPMorgan executive and Barclays CEO; banned from UK finance in 2025 over his Epstein account."
     },
     {
         "id": "person-jim-farley:category:ceo",
@@ -2520,6 +2562,12 @@
         "basis": "Founder and CEO of Citadel."
     },
     {
+        "id": "person-ken-paxton:category:other",
+        "entityId": "person-ken-paxton",
+        "categoryId": "other",
+        "basis": "Texas attorney general; impeached and acquitted in 2023; securities-fraud case dismissed in 2025 under a deal."
+    },
+    {
         "id": "person-ketanji-brown-jackson:category:justice",
         "entityId": "person-ketanji-brown-jackson",
         "categoryId": "justice",
@@ -2629,6 +2677,12 @@
         "basis": "Net worth."
     },
     {
+        "id": "person-larry-summers:category:other",
+        "entityId": "person-larry-summers",
+        "categoryId": "other",
+        "basis": "Former Treasury Secretary and Harvard president; left OpenAI's board in November 2025 after Epstein emails surfaced."
+    },
+    {
         "id": "person-lee-zeldin:category:cabinet",
         "entityId": "person-lee-zeldin",
         "categoryId": "cabinet",
@@ -2651,6 +2705,30 @@
         "entityId": "person-len-blavatnik",
         "categoryId": "donor",
         "basis": "Donor to both parties."
+    },
+    {
+        "id": "person-leon-black:category:billionaire",
+        "entityId": "person-leon-black",
+        "categoryId": "billionaire",
+        "basis": "Forbes-listed billionaire."
+    },
+    {
+        "id": "person-leon-black:category:finance",
+        "entityId": "person-leon-black",
+        "categoryId": "finance",
+        "basis": "Co-founder and former CEO of Apollo Global Management."
+    },
+    {
+        "id": "person-leonard-leo:category:advocacy",
+        "entityId": "person-leonard-leo",
+        "categoryId": "advocacy",
+        "basis": "Longtime Federalist Society leader; chairman of the Marble Freedom Trust ($1.6 billion from Barre Seid, 2022)."
+    },
+    {
+        "id": "person-les-wexner:category:billionaire",
+        "entityId": "person-les-wexner",
+        "categoryId": "billionaire",
+        "basis": "Founder of L Brands (Victoria's Secret); Epstein's best-known client."
     },
     {
         "id": "person-linda-mcmahon:category:cabinet",
@@ -3461,6 +3539,12 @@
         "basis": "Net worth."
     },
     {
+        "id": "person-steve-bannon:category:media",
+        "entityId": "person-steve-bannon",
+        "categoryId": "media",
+        "basis": "Host of War Room; co-founder of Breitbart News. Convicted of contempt of Congress (2022); pleaded guilty in New York's border-wall fraud case (2025)."
+    },
+    {
         "id": "person-steve-scalise:category:positional",
         "entityId": "person-steve-scalise",
         "categoryId": "positional",
@@ -3690,6 +3774,12 @@
         "entityId": "person-tulsi-gabbard",
         "categoryId": "positional",
         "basis": "Senior federal official."
+    },
+    {
+        "id": "person-vivek-ramaswamy:category:billionaire",
+        "entityId": "person-vivek-ramaswamy",
+        "categoryId": "billionaire",
+        "basis": "Biotech entrepreneur; founder of Roivant Sciences."
     },
     {
         "id": "person-warren-buffett:category:billionaire",

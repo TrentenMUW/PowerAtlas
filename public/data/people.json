@@ -109,9 +109,19 @@
         "familyName": "Gates"
     },
     {
+        "entityId": "person-bill-pulte",
+        "givenName": "William",
+        "familyName": "Pulte"
+    },
+    {
         "entityId": "person-bob-ferguson",
         "givenName": "Bob",
         "familyName": "Ferguson"
+    },
+    {
+        "entityId": "person-bob-menendez",
+        "givenName": "Robert",
+        "familyName": "Menendez"
     },
     {
         "entityId": "person-brendan-carr",
@@ -356,6 +366,11 @@
         "familyName": "Soros"
     },
     {
+        "entityId": "person-ghislaine-maxwell",
+        "givenName": "Ghislaine",
+        "familyName": "Maxwell"
+    },
+    {
         "entityId": "person-gina-hinojosa",
         "givenName": "Gina",
         "familyName": "Hinojosa"
@@ -387,6 +402,11 @@
         "familyName": "Jeffries"
     },
     {
+        "entityId": "person-harlan-crow",
+        "givenName": "Harlan",
+        "familyName": "Crow"
+    },
+    {
         "entityId": "person-howard-lutnick",
         "givenName": "Howard",
         "familyName": "Lutnick"
@@ -400,6 +420,11 @@
         "entityId": "person-ivanka-trump",
         "givenName": "Ivanka",
         "familyName": "Trump"
+    },
+    {
+        "entityId": "person-jack-abramoff",
+        "givenName": "Jack",
+        "familyName": "Abramoff"
     },
     {
         "entityId": "person-jacqueline-mars",
@@ -474,6 +499,11 @@
         "familyName": "Yass"
     },
     {
+        "entityId": "person-jeffrey-epstein",
+        "givenName": "Jeffrey",
+        "familyName": "Epstein"
+    },
+    {
         "entityId": "person-jensen-huang",
         "givenName": "Jensen",
         "familyName": "Huang"
@@ -482,6 +512,11 @@
         "entityId": "person-jerome-powell",
         "givenName": "Jerome",
         "familyName": "Powell"
+    },
+    {
+        "entityId": "person-jes-staley",
+        "givenName": "James",
+        "familyName": "Staley"
     },
     {
         "entityId": "person-jim-farley",
@@ -654,6 +689,11 @@
         "familyName": "Griffin"
     },
     {
+        "entityId": "person-ken-paxton",
+        "givenName": "Ken",
+        "familyName": "Paxton"
+    },
+    {
         "entityId": "person-ketanji-brown-jackson",
         "givenName": "Ketanji",
         "familyName": "Jackson"
@@ -712,6 +752,11 @@
         "birthDate": "1973-03-26"
     },
     {
+        "entityId": "person-larry-summers",
+        "givenName": "Lawrence",
+        "familyName": "Summers"
+    },
+    {
         "entityId": "person-lee-zeldin",
         "givenName": "Lee",
         "familyName": "Zeldin"
@@ -720,6 +765,21 @@
         "entityId": "person-len-blavatnik",
         "givenName": "Len",
         "familyName": "Blavatnik"
+    },
+    {
+        "entityId": "person-leon-black",
+        "givenName": "Leon",
+        "familyName": "Black"
+    },
+    {
+        "entityId": "person-leonard-leo",
+        "givenName": "Leonard",
+        "familyName": "Leo"
+    },
+    {
+        "entityId": "person-les-wexner",
+        "givenName": "Leslie",
+        "familyName": "Wexner"
     },
     {
         "entityId": "person-linda-mcmahon",
@@ -1086,6 +1146,11 @@
         "birthDate": "1956-03-24"
     },
     {
+        "entityId": "person-steve-bannon",
+        "givenName": "Steve",
+        "familyName": "Bannon"
+    },
+    {
         "entityId": "person-steve-scalise",
         "givenName": "Steve",
         "familyName": "Scalise"
@@ -1196,6 +1261,11 @@
         "entityId": "person-tulsi-gabbard",
         "givenName": "Tulsi",
         "familyName": "Gabbard"
+    },
+    {
+        "entityId": "person-vivek-ramaswamy",
+        "givenName": "Vivek",
+        "familyName": "Ramaswamy"
     },
     {
         "entityId": "person-warren-buffett",

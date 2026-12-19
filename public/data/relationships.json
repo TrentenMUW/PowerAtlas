@@ -104,6 +104,15 @@
         "endState": "ongoing"
     },
     {
+        "id": "rel-alex-karp-associate-peter-thiel",
+        "typeId": "associate",
+        "sourceEntityId": "person-alex-karp",
+        "targetEntityId": "person-peter-thiel",
+        "description": "Met at Stanford Law; co-founded Palantir.",
+        "validFrom": "1989",
+        "endState": "unknown"
+    },
+    {
         "id": "rel-alex-karp-leads-palantir",
         "typeId": "leads",
         "sourceEntityId": "person-alex-karp",
@@ -341,6 +350,16 @@
         "endState": "ongoing"
     },
     {
+        "id": "rel-andy-jassy-worked-for-jeff-bezos",
+        "typeId": "worked_for",
+        "sourceEntityId": "person-andy-jassy",
+        "targetEntityId": "person-jeff-bezos",
+        "description": "Bezos's first technical adviser (\"shadow\"); later succeeded him as Amazon CEO.",
+        "validFrom": "2002",
+        "validTo": "2003",
+        "endState": "ended"
+    },
+    {
         "id": "rel-andy-kim-holds-office-us-senate",
         "typeId": "holds_office",
         "sourceEntityId": "person-andy-kim",
@@ -427,6 +446,15 @@
         "endState": "ongoing"
     },
     {
+        "id": "rel-bari-weiss-worked-for-david-ellison",
+        "typeId": "worked_for",
+        "sourceEntityId": "person-bari-weiss",
+        "targetEntityId": "person-david-ellison",
+        "description": "Editor-in-chief of CBS News under Ellison after Paramount bought The Free Press for $150 million.",
+        "validFrom": "2025-10",
+        "endState": "unknown"
+    },
+    {
         "id": "rel-barron-trump-employed-by-world-liberty-financial",
         "typeId": "employed_by",
         "sourceEntityId": "person-barron-trump",
@@ -469,6 +497,15 @@
         "targetEntityId": "org-andreessen-horowitz",
         "description": "Co-founded Andreessen Horowitz.",
         "validFrom": "2009",
+        "endState": "unknown"
+    },
+    {
+        "id": "rel-bernie-moreno-opponent-sherrod-brown",
+        "typeId": "opponent",
+        "sourceEntityId": "person-bernie-moreno",
+        "targetEntityId": "person-sherrod-brown",
+        "description": "Beat Brown in the 2024 Ohio Senate race.",
+        "validFrom": "2024-11",
         "endState": "unknown"
     },
     {
@@ -537,12 +574,58 @@
         "endState": "ongoing"
     },
     {
+        "id": "rel-bill-ackman-donated-to-kennedy-2024",
+        "typeId": "donated_to",
+        "sourceEntityId": "person-bill-ackman",
+        "targetEntityId": "org-kennedy-2024",
+        "description": "Donor to Robert F. Kennedy Jr.'s 2024 campaign.",
+        "validFrom": "2024",
+        "endState": "unknown"
+    },
+    {
         "id": "rel-bill-ackman-founded-pershing-square",
         "typeId": "founded",
         "sourceEntityId": "person-bill-ackman",
         "targetEntityId": "org-pershing-square",
         "description": "Founded Pershing Square Capital Management.",
         "validFrom": "2004",
+        "endState": "unknown"
+    },
+    {
+        "id": "rel-bill-gates-advises-satya-nadella",
+        "typeId": "advises",
+        "sourceEntityId": "person-bill-gates",
+        "targetEntityId": "person-satya-nadella",
+        "description": "Technology adviser to Microsoft CEO Satya Nadella.",
+        "validFrom": "2014",
+        "endState": "unknown"
+    },
+    {
+        "id": "rel-bill-gates-associate-jeffrey-epstein",
+        "typeId": "associate",
+        "sourceEntityId": "person-bill-gates",
+        "targetEntityId": "person-jeffrey-epstein",
+        "description": "Met Epstein several times; Gates later called it a \"grave error\" and says there was no business or friendship.",
+        "validFrom": "2011",
+        "validTo": "2014",
+        "endState": "ended"
+    },
+    {
+        "id": "rel-bill-gates-associate-steve-ballmer",
+        "typeId": "associate",
+        "sourceEntityId": "person-bill-gates",
+        "targetEntityId": "person-steve-ballmer",
+        "description": "Met at Harvard; Ballmer succeeded Gates as Microsoft CEO in 2000.",
+        "validFrom": "1974",
+        "endState": "unknown"
+    },
+    {
+        "id": "rel-bill-gates-associate-warren-buffett",
+        "typeId": "associate",
+        "sourceEntityId": "person-bill-gates",
+        "targetEntityId": "person-warren-buffett",
+        "description": "Close friends; Gates sat on Berkshire's board and they co-founded the Giving Pledge.",
+        "validFrom": "1991",
         "endState": "unknown"
     },
     {
@@ -565,6 +648,32 @@
         "endState": "ongoing"
     },
     {
+        "id": "rel-bill-pulte-accused-jerome-powell",
+        "typeId": "accused",
+        "sourceEntityId": "person-bill-pulte",
+        "targetEntityId": "person-jerome-powell",
+        "description": "Pushed for Powell's resignation, alleging he misled Congress; no charges reported.",
+        "validFrom": "2025-06",
+        "endState": "unknown"
+    },
+    {
+        "id": "rel-bill-pulte-accused-lisa-cook",
+        "typeId": "accused",
+        "sourceEntityId": "person-bill-pulte",
+        "targetEntityId": "person-lisa-cook",
+        "description": "Referred Fed governor Lisa Cook to the Justice Department over her mortgages (August 2025); no charges reported.",
+        "validFrom": "2025-08",
+        "endState": "unknown"
+    },
+    {
+        "id": "rel-bill-pulte-member-of-republican-party",
+        "typeId": "member_of",
+        "sourceEntityId": "person-bill-pulte",
+        "targetEntityId": "org-republican-party",
+        "description": "Republican Party member.",
+        "endState": "ongoing"
+    },
+    {
         "id": "rel-bob-ferguson-holds-office-state-wa",
         "typeId": "holds_office",
         "sourceEntityId": "person-bob-ferguson",
@@ -581,6 +690,44 @@
         "targetEntityId": "org-democratic-party",
         "description": "Democratic Party member.",
         "endState": "ongoing"
+    },
+    {
+        "id": "rel-bob-menendez-associate-cory-booker",
+        "typeId": "associate",
+        "sourceEntityId": "person-bob-menendez",
+        "targetEntityId": "person-cory-booker",
+        "description": "Fellow senators from New Jersey.",
+        "validFrom": "2013-10-31",
+        "validTo": "2024-08-20",
+        "endState": "ended"
+    },
+    {
+        "id": "rel-bob-menendez-holds-office-us-senate",
+        "typeId": "holds_office",
+        "sourceEntityId": "person-bob-menendez",
+        "targetEntityId": "org-us-senate",
+        "roleTitle": "U.S. Senator from New Jersey",
+        "description": "U.S. senator from New Jersey; resigned after his conviction.",
+        "validFrom": "2006-01-18",
+        "validTo": "2024-08-20",
+        "endState": "ended"
+    },
+    {
+        "id": "rel-bob-menendez-member-of-democratic-party",
+        "typeId": "member_of",
+        "sourceEntityId": "person-bob-menendez",
+        "targetEntityId": "org-democratic-party",
+        "description": "Democratic Party member.",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-bob-menendez-opponent-andy-kim",
+        "typeId": "opponent",
+        "sourceEntityId": "person-bob-menendez",
+        "targetEntityId": "person-andy-kim",
+        "description": "Kim challenged Menendez for the 2024 Democratic nomination after his indictment and won the seat.",
+        "validFrom": "2024",
+        "endState": "unknown"
     },
     {
         "id": "rel-brendan-carr-leads-fcc",
@@ -837,6 +984,14 @@
         "endState": "ongoing"
     },
     {
+        "id": "rel-charles-koch-family-julia-koch",
+        "typeId": "family",
+        "sourceEntityId": "person-charles-koch",
+        "targetEntityId": "person-julia-koch",
+        "description": "Sister-in-law: Julia is the widow of his brother David Koch.",
+        "endState": "ongoing"
+    },
+    {
         "id": "rel-charles-koch-founded-americans-for-prosperity",
         "typeId": "founded",
         "sourceEntityId": "person-charles-koch",
@@ -874,6 +1029,15 @@
         "endState": "ongoing"
     },
     {
+        "id": "rel-chris-murphy-associate-john-cornyn",
+        "typeId": "associate",
+        "sourceEntityId": "person-chris-murphy",
+        "targetEntityId": "person-john-cornyn",
+        "description": "Lead negotiators of the Bipartisan Safer Communities Act.",
+        "validFrom": "2022",
+        "endState": "unknown"
+    },
+    {
         "id": "rel-chris-murphy-holds-office-us-house",
         "typeId": "holds_office",
         "sourceEntityId": "person-chris-murphy",
@@ -901,6 +1065,15 @@
         "targetEntityId": "org-democratic-party",
         "description": "Democratic Party member.",
         "endState": "ongoing"
+    },
+    {
+        "id": "rel-chris-murphy-opponent-linda-mcmahon",
+        "typeId": "opponent",
+        "sourceEntityId": "person-chris-murphy",
+        "targetEntityId": "person-linda-mcmahon",
+        "description": "Beat McMahon in the 2012 Connecticut Senate race.",
+        "validFrom": "2012-11",
+        "endState": "unknown"
     },
     {
         "id": "rel-chris-murphy-represents-state-ct",
@@ -938,6 +1111,25 @@
         "targetEntityId": "org-republican-party",
         "description": "Republican Party member.",
         "endState": "ongoing"
+    },
+    {
+        "id": "rel-chuck-schumer-associate-brian-schatz",
+        "typeId": "associate",
+        "sourceEntityId": "person-chuck-schumer",
+        "targetEntityId": "person-brian-schatz",
+        "description": "Schatz was elected Senate Democratic whip under Schumer for the 120th Congress.",
+        "validFrom": "2027-01",
+        "endState": "unknown"
+    },
+    {
+        "id": "rel-chuck-schumer-associate-dick-durbin",
+        "typeId": "associate",
+        "sourceEntityId": "person-chuck-schumer",
+        "targetEntityId": "person-dick-durbin",
+        "description": "Roommates in George Miller's Capitol Hill row house for 22 years; Durbin was his whip.",
+        "validFrom": "1992",
+        "validTo": "2014",
+        "endState": "ended"
     },
     {
         "id": "rel-chuck-schumer-party",
@@ -978,6 +1170,15 @@
         "endState": "ongoing"
     },
     {
+        "id": "rel-colette-kress-associate-jensen-huang",
+        "typeId": "associate",
+        "sourceEntityId": "person-colette-kress",
+        "targetEntityId": "person-jensen-huang",
+        "description": "Nvidia CFO under Huang from 2013; interim CEO after he stepped down.",
+        "validFrom": "2013",
+        "endState": "unknown"
+    },
+    {
         "id": "rel-colette-kress-leads-nvidia",
         "typeId": "leads",
         "sourceEntityId": "person-colette-kress",
@@ -986,6 +1187,15 @@
         "description": "Interim CEO of Nvidia after Jensen Huang's resignation; also CFO.",
         "validFrom": "2026-11-11",
         "endState": "ongoing"
+    },
+    {
+        "id": "rel-cory-booker-associate-ivanka-trump",
+        "typeId": "associate",
+        "sourceEntityId": "person-cory-booker",
+        "targetEntityId": "person-ivanka-trump",
+        "description": "Ivanka Trump hosted a 2013 fundraiser for Booker's Senate campaign.",
+        "validFrom": "2013",
+        "endState": "unknown"
     },
     {
         "id": "rel-cory-booker-holds-office-us-senate",
@@ -1014,6 +1224,16 @@
         "description": "Represents New Jersey in the U.S. Senate.",
         "validFrom": "2013-10-31",
         "endState": "ongoing"
+    },
+    {
+        "id": "rel-dario-amodei-employed-by-openai",
+        "typeId": "employed_by",
+        "sourceEntityId": "person-dario-amodei",
+        "targetEntityId": "org-openai",
+        "description": "Vice president of research at OpenAI.",
+        "validFrom": "2016",
+        "validTo": "2020",
+        "endState": "ended"
     },
     {
         "id": "rel-dario-amodei-founded-anthropic",
@@ -1109,6 +1329,15 @@
         "description": "Chief executive of CVS Health.",
         "validFrom": "2024-10-17",
         "endState": "ongoing"
+    },
+    {
+        "id": "rel-david-rubenstein-associate-john-roberts",
+        "typeId": "associate",
+        "sourceEntityId": "person-david-rubenstein",
+        "targetEntityId": "person-john-roberts",
+        "description": "Chief Justice Roberts officiated Rubenstein's 2026 wedding.",
+        "validFrom": "2026-06",
+        "endState": "unknown"
     },
     {
         "id": "rel-david-rubenstein-founded-carlyle",
@@ -1253,6 +1482,15 @@
         "description": "Chair and chief executive of Dell Technologies.",
         "validFrom": "1984",
         "endState": "ongoing"
+    },
+    {
+        "id": "rel-demis-hassabis-associate-mustafa-suleyman",
+        "typeId": "associate",
+        "sourceEntityId": "person-demis-hassabis",
+        "targetEntityId": "person-mustafa-suleyman",
+        "description": "Co-founded DeepMind; family friends.",
+        "validFrom": "2010",
+        "endState": "unknown"
     },
     {
         "id": "rel-demis-hassabis-founded-google-deepmind",
@@ -1947,6 +2185,26 @@
         "endState": "ended"
     },
     {
+        "id": "rel-ghislaine-maxwell-associate-jeffrey-epstein",
+        "typeId": "associate",
+        "sourceEntityId": "person-ghislaine-maxwell",
+        "targetEntityId": "person-jeffrey-epstein",
+        "description": "Epstein's longtime associate; prosecutors said they were intimate 1994–1997. Convicted in 2021 of trafficking girls to him.",
+        "validFrom": "1991",
+        "validTo": "2019",
+        "endState": "ended"
+    },
+    {
+        "id": "rel-ghislaine-maxwell-associate-todd-blanche",
+        "typeId": "associate",
+        "sourceEntityId": "person-ghislaine-maxwell",
+        "targetEntityId": "person-todd-blanche",
+        "description": "Interviewed by Deputy Attorney General Todd Blanche on July 24–25, 2025; moved to a minimum-security camp a week later.",
+        "validFrom": "2025-07-24",
+        "validTo": "2025-07-25",
+        "endState": "ended"
+    },
+    {
         "id": "rel-gina-hinojosa-governor",
         "typeId": "holds_office",
         "sourceEntityId": "person-gina-hinojosa",
@@ -1955,6 +2213,15 @@
         "description": "Elected Governor of Texas in November 2026; takes office in January 2027.",
         "validFrom": "2027-01",
         "endState": "ongoing"
+    },
+    {
+        "id": "rel-gina-hinojosa-opponent-greg-abbott",
+        "typeId": "opponent",
+        "sourceEntityId": "person-gina-hinojosa",
+        "targetEntityId": "person-greg-abbott",
+        "description": "Beat Abbott in the 2026 Texas governor's race, denying him a fourth term.",
+        "validFrom": "2026-11-03",
+        "endState": "unknown"
     },
     {
         "id": "rel-gina-hinojosa-party",
@@ -2074,6 +2341,24 @@
         "endState": "unknown"
     },
     {
+        "id": "rel-hakeem-jeffries-associate-katherine-clark",
+        "typeId": "associate",
+        "sourceEntityId": "person-hakeem-jeffries",
+        "targetEntityId": "person-katherine-clark",
+        "description": "Clark is House Democratic whip in Jeffries's leadership team.",
+        "validFrom": "2023-01",
+        "endState": "unknown"
+    },
+    {
+        "id": "rel-hakeem-jeffries-associate-pete-aguilar",
+        "typeId": "associate",
+        "sourceEntityId": "person-hakeem-jeffries",
+        "targetEntityId": "person-pete-aguilar",
+        "description": "Aguilar chairs the House Democratic Caucus in Jeffries's leadership team.",
+        "validFrom": "2023-01",
+        "endState": "unknown"
+    },
+    {
         "id": "rel-hakeem-jeffries-holds-office-us-house",
         "typeId": "holds_office",
         "sourceEntityId": "person-hakeem-jeffries",
@@ -2099,6 +2384,23 @@
         "description": "Represents a New York district in the House.",
         "validFrom": "2013-01-03",
         "endState": "ongoing"
+    },
+    {
+        "id": "rel-harlan-crow-associate-clarence-thomas",
+        "typeId": "associate",
+        "sourceEntityId": "person-harlan-crow",
+        "targetEntityId": "person-clarence-thomas",
+        "description": "Friend since the 1990s; gave Thomas luxury trips and gifts and bought property where his mother lived, largely undisclosed.",
+        "validFrom": "1996",
+        "endState": "unknown"
+    },
+    {
+        "id": "rel-harlan-crow-founded-club-for-growth",
+        "typeId": "founded",
+        "sourceEntityId": "person-harlan-crow",
+        "targetEntityId": "org-club-for-growth",
+        "description": "Co-founder of the Club for Growth.",
+        "endState": "unknown"
     },
     {
         "id": "rel-howard-lutnick-donated-to-congressional-leadership-fund",
@@ -2177,6 +2479,16 @@
         "description": "Senior adviser to the President in his first term.",
         "validFrom": "2017-03",
         "validTo": "2021-01-20",
+        "endState": "ended"
+    },
+    {
+        "id": "rel-jack-abramoff-associate-grover-norquist",
+        "typeId": "associate",
+        "sourceEntityId": "person-jack-abramoff",
+        "targetEntityId": "person-grover-norquist",
+        "description": "College Republicans allies; tribal clients paid Americans for Tax Reform at Abramoff's direction.",
+        "validFrom": "1981",
+        "validTo": "2001",
         "endState": "ended"
     },
     {
@@ -2292,6 +2604,14 @@
         "endState": "ongoing"
     },
     {
+        "id": "rel-jared-polis-associate-ro-khanna",
+        "typeId": "associate",
+        "sourceEntityId": "person-jared-polis",
+        "targetEntityId": "person-ro-khanna",
+        "description": "Co-founded the House No PAC Caucus.",
+        "endState": "unknown"
+    },
+    {
         "id": "rel-jared-polis-holds-office-state-co",
         "typeId": "holds_office",
         "sourceEntityId": "person-jared-polis",
@@ -2383,6 +2703,15 @@
         "endState": "ended"
     },
     {
+        "id": "rel-jb-pritzker-endorsed-juliana-stratton",
+        "typeId": "endorsed",
+        "sourceEntityId": "person-jb-pritzker",
+        "targetEntityId": "person-juliana-stratton",
+        "description": "Endorsed Stratton for the U.S. Senate seat Dick Durbin vacated.",
+        "validFrom": "2025-04-25",
+        "endState": "unknown"
+    },
+    {
         "id": "rel-jb-pritzker-governor",
         "typeId": "holds_office",
         "sourceEntityId": "person-jb-pritzker",
@@ -2399,6 +2728,16 @@
         "targetEntityId": "org-democratic-party",
         "description": "Democratic Party member.",
         "endState": "ongoing"
+    },
+    {
+        "id": "rel-jb-pritzker-running-mate-juliana-stratton",
+        "typeId": "running_mate",
+        "sourceEntityId": "person-jb-pritzker",
+        "targetEntityId": "person-juliana-stratton",
+        "description": "Stratton was Pritzker's lieutenant governor running mate in 2018 and 2022.",
+        "validFrom": "2017-08",
+        "validTo": "2027-01",
+        "endState": "ended"
     },
     {
         "id": "rel-jd-vance-employed-by-mithril-capital",
@@ -2478,6 +2817,16 @@
         "endState": "unknown"
     },
     {
+        "id": "rel-jeffrey-epstein-advises-les-wexner",
+        "typeId": "advises",
+        "sourceEntityId": "person-jeffrey-epstein",
+        "targetEntityId": "person-les-wexner",
+        "description": "Wexner's financial manager, with full power of attorney from 1991; Wexner says Epstein misappropriated \"vast sums\".",
+        "validFrom": "1987",
+        "validTo": "2007",
+        "endState": "ended"
+    },
+    {
         "id": "rel-jensen-huang-founded-nvidia",
         "typeId": "founded",
         "sourceEntityId": "person-jensen-huang",
@@ -2537,6 +2886,36 @@
         "description": "Chair of the Federal Reserve.",
         "validFrom": "2018-02-05",
         "validTo": "2026-05-15",
+        "endState": "ended"
+    },
+    {
+        "id": "rel-jes-staley-associate-jamie-dimon",
+        "typeId": "associate",
+        "sourceEntityId": "person-jes-staley",
+        "targetEntityId": "person-jamie-dimon",
+        "description": "Former JPMorgan colleague; they fell out around 2012, reportedly over Epstein as a client.",
+        "validFrom": "2004",
+        "validTo": "2013",
+        "endState": "ended"
+    },
+    {
+        "id": "rel-jes-staley-associate-jeffrey-epstein",
+        "typeId": "associate",
+        "sourceEntityId": "person-jes-staley",
+        "targetEntityId": "person-jeffrey-epstein",
+        "description": "Close contact; about 1,200 emails over four years and a 2009 island visit. The UK FCA banned him in 2025 for misleading it about the relationship.",
+        "validFrom": "2009",
+        "validTo": "2015",
+        "endState": "ended"
+    },
+    {
+        "id": "rel-jes-staley-employed-by-jpmorgan",
+        "typeId": "employed_by",
+        "sourceEntityId": "person-jes-staley",
+        "targetEntityId": "org-jpmorgan",
+        "description": "JPMorgan banker; CEO of its investment bank 2009–2013.",
+        "validFrom": "1979",
+        "validTo": "2013",
         "endState": "ended"
     },
     {
@@ -2791,6 +3170,15 @@
         "description": "Chief executive of Apple.",
         "validFrom": "2026-09-01",
         "endState": "ongoing"
+    },
+    {
+        "id": "rel-john-thune-associate-john-barrasso",
+        "typeId": "associate",
+        "sourceEntityId": "person-john-thune",
+        "targetEntityId": "person-john-barrasso",
+        "description": "Barrasso is Senate Republican whip under Thune.",
+        "validFrom": "2025-01",
+        "endState": "unknown"
     },
     {
         "id": "rel-john-thune-holds-office-us-senate",
@@ -3091,6 +3479,15 @@
         "endState": "ongoing"
     },
     {
+        "id": "rel-kathy-hochul-opponent-lee-zeldin",
+        "typeId": "opponent",
+        "sourceEntityId": "person-kathy-hochul",
+        "targetEntityId": "person-lee-zeldin",
+        "description": "Beat Zeldin in the 2022 New York governor's race.",
+        "validFrom": "2022-11",
+        "endState": "unknown"
+    },
+    {
         "id": "rel-kathy-hochul-party",
         "typeId": "member_of",
         "sourceEntityId": "person-kathy-hochul",
@@ -3267,6 +3664,32 @@
         "description": "CEO of Citadel.",
         "validFrom": "1990",
         "endState": "ongoing"
+    },
+    {
+        "id": "rel-ken-paxton-member-of-republican-party",
+        "typeId": "member_of",
+        "sourceEntityId": "person-ken-paxton",
+        "targetEntityId": "org-republican-party",
+        "description": "Republican Party member.",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-ken-paxton-opponent-james-talarico",
+        "typeId": "opponent",
+        "sourceEntityId": "person-ken-paxton",
+        "targetEntityId": "person-james-talarico",
+        "description": "Lost the 2026 U.S. Senate race in Texas to Talarico.",
+        "validFrom": "2026-11-03",
+        "endState": "unknown"
+    },
+    {
+        "id": "rel-ken-paxton-opponent-john-cornyn",
+        "typeId": "opponent",
+        "sourceEntityId": "person-ken-paxton",
+        "targetEntityId": "person-john-cornyn",
+        "description": "Beat Cornyn in the 2026 Republican Senate primary runoff.",
+        "validFrom": "2026",
+        "endState": "unknown"
     },
     {
         "id": "rel-ketanji-brown-jackson-holds-office-supreme-court",
@@ -3518,6 +3941,73 @@
         "endState": "ongoing"
     },
     {
+        "id": "rel-larry-page-associate-eric-schmidt",
+        "typeId": "associate",
+        "sourceEntityId": "person-larry-page",
+        "targetEntityId": "person-eric-schmidt",
+        "description": "Schmidt was Google's CEO under the founders, 2001–2011, before Page took over.",
+        "validFrom": "2001",
+        "validTo": "2011",
+        "endState": "ended"
+    },
+    {
+        "id": "rel-larry-page-associate-sergey-brin",
+        "typeId": "associate",
+        "sourceEntityId": "person-larry-page",
+        "targetEntityId": "person-sergey-brin",
+        "description": "Co-founded Google.",
+        "validFrom": "1998",
+        "endState": "unknown"
+    },
+    {
+        "id": "rel-larry-page-associate-sundar-pichai",
+        "typeId": "associate",
+        "sourceEntityId": "person-larry-page",
+        "targetEntityId": "person-sundar-pichai",
+        "description": "Pichai succeeded Page as Alphabet CEO in December 2019.",
+        "validFrom": "2015",
+        "endState": "unknown"
+    },
+    {
+        "id": "rel-larry-summers-associate-jeffrey-epstein",
+        "typeId": "associate",
+        "sourceEntityId": "person-larry-summers",
+        "targetEntityId": "person-jeffrey-epstein",
+        "description": "Flew on Epstein's jet at least four times; emails continued 2017–2019. Led to his Harvard leave and resignation.",
+        "validFrom": "1998",
+        "validTo": "2019",
+        "endState": "ended"
+    },
+    {
+        "id": "rel-larry-summers-board-member-openai",
+        "typeId": "board_member",
+        "sourceEntityId": "person-larry-summers",
+        "targetEntityId": "org-openai",
+        "description": "OpenAI board member; resigned after his Epstein emails were released.",
+        "validFrom": "2023-11",
+        "validTo": "2025-11",
+        "endState": "ended"
+    },
+    {
+        "id": "rel-larry-summers-holds-office-dept-treasury",
+        "typeId": "holds_office",
+        "sourceEntityId": "person-larry-summers",
+        "targetEntityId": "org-dept-treasury",
+        "roleTitle": "Secretary of the Treasury",
+        "description": "Secretary of the Treasury.",
+        "validFrom": "1999",
+        "validTo": "2001",
+        "endState": "ended"
+    },
+    {
+        "id": "rel-larry-summers-member-of-democratic-party",
+        "typeId": "member_of",
+        "sourceEntityId": "person-larry-summers",
+        "targetEntityId": "org-democratic-party",
+        "description": "Democratic Party member.",
+        "endState": "ongoing"
+    },
+    {
         "id": "rel-lee-zeldin-holds-office-epa",
         "typeId": "holds_office",
         "sourceEntityId": "person-lee-zeldin",
@@ -3580,6 +4070,102 @@
         "targetEntityId": "org-access-industries",
         "description": "Owns Access Industries.",
         "endState": "ongoing"
+    },
+    {
+        "id": "rel-leon-black-associate-jeffrey-epstein",
+        "typeId": "associate",
+        "sourceEntityId": "person-leon-black",
+        "targetEntityId": "person-jeffrey-epstein",
+        "description": "Paid Epstein about $158–170 million for tax and estate advice; under Senate Finance Committee scrutiny.",
+        "validFrom": "2012",
+        "validTo": "2017",
+        "endState": "ended"
+    },
+    {
+        "id": "rel-leon-black-associate-marc-rowan",
+        "typeId": "associate",
+        "sourceEntityId": "person-leon-black",
+        "targetEntityId": "person-marc-rowan",
+        "description": "Apollo co-founders.",
+        "validFrom": "1990",
+        "endState": "unknown"
+    },
+    {
+        "id": "rel-leon-black-founded-apollo",
+        "typeId": "founded",
+        "sourceEntityId": "person-leon-black",
+        "targetEntityId": "org-apollo",
+        "description": "Co-founded Apollo.",
+        "validFrom": "1990",
+        "endState": "unknown"
+    },
+    {
+        "id": "rel-leon-black-leads-apollo",
+        "typeId": "leads",
+        "sourceEntityId": "person-leon-black",
+        "targetEntityId": "org-apollo",
+        "roleTitle": "CEO",
+        "description": "CEO of Apollo until January 2021.",
+        "validFrom": "1990",
+        "validTo": "2021-01",
+        "endState": "ended"
+    },
+    {
+        "id": "rel-leonard-leo-associate-brett-kavanaugh",
+        "typeId": "associate",
+        "sourceEntityId": "person-leonard-leo",
+        "targetEntityId": "person-brett-kavanaugh",
+        "description": "Raised about $15 million for Kavanaugh's confirmation.",
+        "validFrom": "2018",
+        "validTo": "2018",
+        "endState": "ended"
+    },
+    {
+        "id": "rel-leonard-leo-associate-clarence-thomas",
+        "typeId": "associate",
+        "sourceEntityId": "person-leonard-leo",
+        "targetEntityId": "person-clarence-thomas",
+        "description": "Close friend since the late 1980s; helped with his confirmation. Steered consulting payments to Ginni Thomas, 2011–2012.",
+        "validFrom": "1989",
+        "endState": "unknown"
+    },
+    {
+        "id": "rel-leonard-leo-associate-john-roberts",
+        "typeId": "associate",
+        "sourceEntityId": "person-leonard-leo",
+        "targetEntityId": "person-john-roberts",
+        "description": "Led the campaign for Roberts's confirmation.",
+        "validFrom": "2005",
+        "validTo": "2005",
+        "endState": "ended"
+    },
+    {
+        "id": "rel-leonard-leo-associate-neil-gorsuch",
+        "typeId": "associate",
+        "sourceEntityId": "person-leonard-leo",
+        "targetEntityId": "person-neil-gorsuch",
+        "description": "His groups ran the media campaign for Gorsuch's confirmation.",
+        "validFrom": "2017",
+        "validTo": "2017",
+        "endState": "ended"
+    },
+    {
+        "id": "rel-leonard-leo-associate-samuel-alito",
+        "typeId": "associate",
+        "sourceEntityId": "person-leonard-leo",
+        "targetEntityId": "person-samuel-alito",
+        "description": "Backed Alito's nomination; helped organize his 2008 Alaska fishing trip with Paul Singer.",
+        "validFrom": "2005",
+        "endState": "unknown"
+    },
+    {
+        "id": "rel-les-wexner-associate-jon-husted",
+        "typeId": "associate",
+        "sourceEntityId": "person-les-wexner",
+        "targetEntityId": "person-jon-husted",
+        "description": "Campaign donor to Husted; Sherrod Brown made the donations an issue in the 2026 Senate race.",
+        "validFrom": "2026",
+        "endState": "unknown"
     },
     {
         "id": "rel-linda-mcmahon-founded-wwe",
@@ -3660,6 +4246,14 @@
         "endState": "ongoing"
     },
     {
+        "id": "rel-lisa-su-family-jensen-huang",
+        "typeId": "family",
+        "sourceEntityId": "person-lisa-su",
+        "targetEntityId": "person-jensen-huang",
+        "description": "Cousins.",
+        "endState": "ongoing"
+    },
+    {
         "id": "rel-lisa-su-leads-amd",
         "typeId": "leads",
         "sourceEntityId": "person-lisa-su",
@@ -3695,6 +4289,15 @@
         "description": "Major Amazon shareholder.",
         "validFrom": "2019",
         "endState": "ongoing"
+    },
+    {
+        "id": "rel-marc-andreessen-associate-ben-horowitz",
+        "typeId": "associate",
+        "sourceEntityId": "person-marc-andreessen",
+        "targetEntityId": "person-ben-horowitz",
+        "description": "Co-founded Andreessen Horowitz (and earlier Loudcloud/Opsware).",
+        "validFrom": "1999",
+        "endState": "unknown"
     },
     {
         "id": "rel-marc-andreessen-board-member-meta",
@@ -3761,6 +4364,15 @@
         "description": "Executive board member of the Board of Peace.",
         "validFrom": "2026-01",
         "endState": "ongoing"
+    },
+    {
+        "id": "rel-marco-rubio-endorsed-tom-cotton",
+        "typeId": "endorsed",
+        "sourceEntityId": "person-marco-rubio",
+        "targetEntityId": "person-tom-cotton",
+        "description": "Endorsed Cotton's 2014 Senate campaign.",
+        "validFrom": "2014",
+        "endState": "unknown"
     },
     {
         "id": "rel-marco-rubio-holds-office-dept-state",
@@ -3893,6 +4505,25 @@
         "description": "Represents Virginia in the U.S. Senate.",
         "validFrom": "2009-01-03",
         "endState": "ongoing"
+    },
+    {
+        "id": "rel-mark-zuckerberg-associate-dustin-moskovitz",
+        "typeId": "associate",
+        "sourceEntityId": "person-mark-zuckerberg",
+        "targetEntityId": "person-dustin-moskovitz",
+        "description": "Harvard roommates and Facebook co-founders.",
+        "validFrom": "2004",
+        "endState": "unknown"
+    },
+    {
+        "id": "rel-mark-zuckerberg-associate-peter-thiel",
+        "typeId": "associate",
+        "sourceEntityId": "person-mark-zuckerberg",
+        "targetEntityId": "person-peter-thiel",
+        "description": "Thiel was Facebook's first outside investor and sat on its board.",
+        "validFrom": "2004",
+        "validTo": "2022",
+        "endState": "ended"
     },
     {
         "id": "rel-markwayne-mullin-holds-office-dept-dhs",
@@ -4040,6 +4671,24 @@
         "endState": "ongoing"
     },
     {
+        "id": "rel-michael-bloomberg-associate-ray-dalio",
+        "typeId": "associate",
+        "sourceEntityId": "person-michael-bloomberg",
+        "targetEntityId": "person-ray-dalio",
+        "description": "Partners in a $185 million ocean initiative with Dalio's OceanX.",
+        "validFrom": "2018",
+        "endState": "unknown"
+    },
+    {
+        "id": "rel-michael-bloomberg-associate-tom-steyer",
+        "typeId": "associate",
+        "sourceEntityId": "person-michael-bloomberg",
+        "targetEntityId": "person-tom-steyer",
+        "description": "Co-launched the Risky Business climate-risk project with Steyer and Hank Paulson.",
+        "validFrom": "2013",
+        "endState": "unknown"
+    },
+    {
         "id": "rel-michael-bloomberg-donated-to-future-forward",
         "typeId": "donated_to",
         "sourceEntityId": "person-michael-bloomberg",
@@ -4115,6 +4764,15 @@
         "endState": "ongoing"
     },
     {
+        "id": "rel-mike-dewine-endorsed-vivek-ramaswamy",
+        "typeId": "endorsed",
+        "sourceEntityId": "person-mike-dewine",
+        "targetEntityId": "person-vivek-ramaswamy",
+        "description": "Endorsed Ramaswamy for governor.",
+        "validFrom": "2026-01",
+        "endState": "unknown"
+    },
+    {
         "id": "rel-mike-dewine-governor",
         "typeId": "holds_office",
         "sourceEntityId": "person-mike-dewine",
@@ -4132,6 +4790,16 @@
         "targetEntityId": "org-republican-party",
         "description": "Republican Party member.",
         "endState": "ongoing"
+    },
+    {
+        "id": "rel-mike-johnson-associate-steve-scalise",
+        "typeId": "associate",
+        "sourceEntityId": "person-mike-johnson",
+        "targetEntityId": "person-steve-scalise",
+        "description": "Scalise was House Majority Leader under Speaker Johnson.",
+        "validFrom": "2023-10",
+        "validTo": "2027-01",
+        "endState": "ended"
     },
     {
         "id": "rel-mike-johnson-holds-office-us-house",
@@ -4249,6 +4917,15 @@
         "validFrom": "2024",
         "validTo": "2024-12",
         "endState": "ended"
+    },
+    {
+        "id": "rel-mitch-mcconnell-associate-john-thune",
+        "typeId": "associate",
+        "sourceEntityId": "person-mitch-mcconnell",
+        "targetEntityId": "person-john-thune",
+        "description": "Thune was McConnell's whip and succeeded him as Senate Republican leader.",
+        "validFrom": "2021",
+        "endState": "unknown"
     },
     {
         "id": "rel-mitch-mcconnell-holds-office-us-senate",
@@ -4384,6 +5061,15 @@
         "description": "Chief executive of Microsoft AI.",
         "validFrom": "2024-03",
         "endState": "ongoing"
+    },
+    {
+        "id": "rel-nancy-pelosi-endorsed-adam-schiff",
+        "typeId": "endorsed",
+        "sourceEntityId": "person-nancy-pelosi",
+        "targetEntityId": "person-adam-schiff",
+        "description": "Endorsed Schiff for the U.S. Senate in California.",
+        "validFrom": "2023",
+        "endState": "unknown"
     },
     {
         "id": "rel-nancy-pelosi-holds-office-us-house",
@@ -4602,6 +5288,15 @@
         "endState": "ongoing"
     },
     {
+        "id": "rel-paul-singer-associate-samuel-alito",
+        "typeId": "associate",
+        "sourceEntityId": "person-paul-singer",
+        "targetEntityId": "person-samuel-alito",
+        "description": "Flew Alito to a 2008 Alaska fishing trip; Alito did not disclose it, and later ruled in cases involving Singer's fund.",
+        "validFrom": "2008",
+        "endState": "unknown"
+    },
+    {
         "id": "rel-paul-singer-donated-to-senate-leadership-fund",
         "typeId": "donated_to",
         "sourceEntityId": "person-paul-singer",
@@ -4675,6 +5370,16 @@
         "targetEntityId": "org-republican-party",
         "description": "Republican Party member.",
         "endState": "ongoing"
+    },
+    {
+        "id": "rel-peter-thiel-associate-jeffrey-epstein",
+        "typeId": "associate",
+        "sourceEntityId": "person-peter-thiel",
+        "targetEntityId": "person-jeffrey-epstein",
+        "description": "About six meetings at Epstein's townhouse; Epstein invested $40 million in Valar-managed funds.",
+        "validFrom": "2014",
+        "validTo": "2018",
+        "endState": "ended"
     },
     {
         "id": "rel-peter-thiel-founded-founders-fund",
@@ -4771,6 +5476,15 @@
         "endState": "ongoing"
     },
     {
+        "id": "rel-raphael-warnock-opponent-kelly-loeffler",
+        "typeId": "opponent",
+        "sourceEntityId": "person-raphael-warnock",
+        "targetEntityId": "person-kelly-loeffler",
+        "description": "Beat Loeffler in the January 2021 Georgia Senate runoff.",
+        "validFrom": "2021-01-05",
+        "endState": "unknown"
+    },
+    {
         "id": "rel-raphael-warnock-represents-state-ga",
         "typeId": "represents",
         "sourceEntityId": "person-raphael-warnock",
@@ -4779,6 +5493,16 @@
         "description": "Represents Georgia in the U.S. Senate.",
         "validFrom": "2021-01-20",
         "endState": "ongoing"
+    },
+    {
+        "id": "rel-ray-dalio-associate-dave-mccormick",
+        "typeId": "associate",
+        "sourceEntityId": "person-ray-dalio",
+        "targetEntityId": "person-dave-mccormick",
+        "description": "McCormick ran Bridgewater, which Dalio founded, as co-CEO and then CEO before entering the Senate.",
+        "validFrom": "2017",
+        "validTo": "2022",
+        "endState": "ended"
     },
     {
         "id": "rel-ray-dalio-founded-bridgewater",
@@ -4790,6 +5514,35 @@
         "endState": "unknown"
     },
     {
+        "id": "rel-reid-hoffman-associate-jeffrey-epstein",
+        "typeId": "associate",
+        "sourceEntityId": "person-reid-hoffman",
+        "targetEntityId": "person-jeffrey-epstein",
+        "description": "Met Epstein through MIT Media Lab fundraising; visited his island in 2014, which Hoffman says he regrets. Introduced Thiel to him.",
+        "validFrom": "2013",
+        "validTo": "2014",
+        "endState": "ended"
+    },
+    {
+        "id": "rel-reid-hoffman-associate-mustafa-suleyman",
+        "typeId": "associate",
+        "sourceEntityId": "person-reid-hoffman",
+        "targetEntityId": "person-mustafa-suleyman",
+        "description": "Co-founded Inflection AI.",
+        "validFrom": "2022",
+        "validTo": "2024",
+        "endState": "ended"
+    },
+    {
+        "id": "rel-reid-hoffman-associate-peter-thiel",
+        "typeId": "associate",
+        "sourceEntityId": "person-reid-hoffman",
+        "targetEntityId": "person-peter-thiel",
+        "description": "PayPal colleagues; Thiel invested in LinkedIn and Hoffman introduced him to Zuckerberg.",
+        "validFrom": "2000",
+        "endState": "unknown"
+    },
+    {
         "id": "rel-reid-hoffman-board-member-microsoft",
         "typeId": "board_member",
         "sourceEntityId": "person-reid-hoffman",
@@ -4797,6 +5550,16 @@
         "description": "Member of Microsoft's board.",
         "validFrom": "2017-03",
         "endState": "ongoing"
+    },
+    {
+        "id": "rel-reid-hoffman-board-member-openai",
+        "typeId": "board_member",
+        "sourceEntityId": "person-reid-hoffman",
+        "targetEntityId": "org-openai",
+        "description": "OpenAI donor and board member.",
+        "validFrom": "2018",
+        "validTo": "2023",
+        "endState": "ended"
     },
     {
         "id": "rel-reid-hoffman-employed-by-paypal",
@@ -4984,6 +5747,15 @@
         "endState": "ongoing"
     },
     {
+        "id": "rel-roy-cooper-endorsed-josh-stein",
+        "typeId": "endorsed",
+        "sourceEntityId": "person-roy-cooper",
+        "targetEntityId": "person-josh-stein",
+        "description": "Endorsed Stein, his attorney general, to succeed him as governor.",
+        "validFrom": "2023",
+        "endState": "unknown"
+    },
+    {
         "id": "rel-roy-cooper-holds-office-us-senate",
         "typeId": "holds_office",
         "sourceEntityId": "person-roy-cooper",
@@ -5094,6 +5866,52 @@
         "targetEntityId": "org-republican-party",
         "description": "Republican Party member.",
         "endState": "ongoing"
+    },
+    {
+        "id": "rel-sam-altman-associate-alexandr-wang",
+        "typeId": "associate",
+        "sourceEntityId": "person-sam-altman",
+        "targetEntityId": "person-alexandr-wang",
+        "description": "Roommates during the COVID-19 pandemic.",
+        "validFrom": "2020",
+        "endState": "unknown"
+    },
+    {
+        "id": "rel-sam-altman-associate-dario-amodei",
+        "typeId": "associate",
+        "sourceEntityId": "person-sam-altman",
+        "targetEntityId": "person-dario-amodei",
+        "description": "Recruited Amodei to OpenAI; in November 2023 OpenAI's board asked Amodei to replace Altman.",
+        "validFrom": "2016",
+        "endState": "unknown"
+    },
+    {
+        "id": "rel-sam-altman-associate-elon-musk",
+        "typeId": "associate",
+        "sourceEntityId": "person-sam-altman",
+        "targetEntityId": "person-elon-musk",
+        "description": "Co-founded OpenAI; Musk left in 2018 and sued in 2024, losing at trial in 2026.",
+        "validFrom": "2015",
+        "endState": "unknown"
+    },
+    {
+        "id": "rel-sam-altman-associate-mira-murati",
+        "typeId": "associate",
+        "sourceEntityId": "person-sam-altman",
+        "targetEntityId": "person-mira-murati",
+        "description": "Murati was his CTO and briefly replaced him as interim CEO in November 2023.",
+        "validFrom": "2018",
+        "validTo": "2024-09",
+        "endState": "ended"
+    },
+    {
+        "id": "rel-sam-altman-associate-peter-thiel",
+        "typeId": "associate",
+        "sourceEntityId": "person-sam-altman",
+        "targetEntityId": "person-peter-thiel",
+        "description": "Mentor and main backer of Altman's Hydrazine Capital.",
+        "validFrom": "2012",
+        "endState": "unknown"
     },
     {
         "id": "rel-sam-altman-founded-openai",
@@ -5271,6 +6089,15 @@
         "endState": "ongoing"
     },
     {
+        "id": "rel-sean-o-brien-associate-markwayne-mullin",
+        "typeId": "associate",
+        "sourceEntityId": "person-sean-o-brien",
+        "targetEntityId": "person-markwayne-mullin",
+        "description": "Public clash at a 2023 Senate hearing; they later met and reconciled.",
+        "validFrom": "2023",
+        "endState": "unknown"
+    },
+    {
         "id": "rel-sean-o-brien-leads-teamsters",
         "typeId": "leads",
         "sourceEntityId": "person-sean-o-brien",
@@ -5279,6 +6106,15 @@
         "description": "General President of the International Brotherhood of Teamsters.",
         "validFrom": "2022-03-22",
         "endState": "ongoing"
+    },
+    {
+        "id": "rel-sherrod-brown-opponent-jon-husted",
+        "typeId": "opponent",
+        "sourceEntityId": "person-sherrod-brown",
+        "targetEntityId": "person-jon-husted",
+        "description": "Beat Husted in the 2026 Ohio Senate special election.",
+        "validFrom": "2026-11-03",
+        "endState": "unknown"
     },
     {
         "id": "rel-sherrod-brown-party",
@@ -5394,6 +6230,34 @@
         "endState": "ongoing"
     },
     {
+        "id": "rel-stephen-schwarzman-associate-jon-gray",
+        "typeId": "associate",
+        "sourceEntityId": "person-stephen-schwarzman",
+        "targetEntityId": "person-jon-gray",
+        "description": "Gray is Schwarzman's president and COO at Blackstone and his designated successor.",
+        "validFrom": "2018",
+        "endState": "unknown"
+    },
+    {
+        "id": "rel-stephen-schwarzman-associate-larry-fink",
+        "typeId": "associate",
+        "sourceEntityId": "person-stephen-schwarzman",
+        "targetEntityId": "person-larry-fink",
+        "description": "BlackRock began inside Blackstone in 1988 before the two split in 1994.",
+        "validFrom": "1988",
+        "validTo": "1994",
+        "endState": "ended"
+    },
+    {
+        "id": "rel-stephen-schwarzman-donated-to-senate-leadership-fund",
+        "typeId": "donated_to",
+        "sourceEntityId": "person-stephen-schwarzman",
+        "targetEntityId": "org-senate-leadership-fund",
+        "description": "Gave $15 million to the Senate Republican super PAC.",
+        "validFrom": "2020",
+        "endState": "unknown"
+    },
+    {
         "id": "rel-stephen-schwarzman-founded-blackstone",
         "typeId": "founded",
         "sourceEntityId": "person-stephen-schwarzman",
@@ -5411,6 +6275,45 @@
         "description": "Chairman and CEO of Blackstone.",
         "validFrom": "1985",
         "endState": "ongoing"
+    },
+    {
+        "id": "rel-steve-bannon-advises-jeffrey-epstein",
+        "typeId": "advises",
+        "sourceEntityId": "person-steve-bannon",
+        "targetEntityId": "person-jeffrey-epstein",
+        "description": "Advised Epstein on media relations; dinners and offered use of his plane.",
+        "validFrom": "2017",
+        "validTo": "2019",
+        "endState": "ended"
+    },
+    {
+        "id": "rel-steve-bannon-associate-kash-patel",
+        "typeId": "associate",
+        "sourceEntityId": "person-steve-bannon",
+        "targetEntityId": "person-kash-patel",
+        "description": "Patel guest-hosted Bannon's War Room.",
+        "validFrom": "2024",
+        "endState": "unknown"
+    },
+    {
+        "id": "rel-steve-bannon-associate-stephen-miller",
+        "typeId": "associate",
+        "sourceEntityId": "person-steve-bannon",
+        "targetEntityId": "person-stephen-miller",
+        "description": "Allies; co-wrote the 2017 travel-ban executive order.",
+        "validFrom": "2014",
+        "validTo": "2021",
+        "endState": "ended"
+    },
+    {
+        "id": "rel-steve-bannon-employed-by-goldman-sachs",
+        "typeId": "employed_by",
+        "sourceEntityId": "person-steve-bannon",
+        "targetEntityId": "org-goldman-sachs",
+        "description": "Investment banker at Goldman Sachs.",
+        "validFrom": "1984",
+        "validTo": "1990",
+        "endState": "ended"
     },
     {
         "id": "rel-steve-scalise-holds-office-us-house",
@@ -5571,6 +6474,15 @@
         "endState": "ongoing"
     },
     {
+        "id": "rel-tammy-duckworth-endorsed-juliana-stratton",
+        "typeId": "endorsed",
+        "sourceEntityId": "person-tammy-duckworth",
+        "targetEntityId": "person-juliana-stratton",
+        "description": "Endorsed Stratton for the U.S. Senate.",
+        "validFrom": "2025-04-28",
+        "endState": "unknown"
+    },
+    {
         "id": "rel-tammy-duckworth-party",
         "typeId": "member_of",
         "sourceEntityId": "person-tammy-duckworth",
@@ -5655,6 +6567,16 @@
         "endState": "ongoing"
     },
     {
+        "id": "rel-ted-cruz-worked-for-greg-abbott",
+        "typeId": "worked_for",
+        "sourceEntityId": "person-ted-cruz",
+        "targetEntityId": "person-greg-abbott",
+        "description": "Solicitor General of Texas under Attorney General Abbott.",
+        "validFrom": "2003",
+        "validTo": "2008",
+        "endState": "ended"
+    },
+    {
         "id": "rel-ted-pick-leads-morgan-stanley",
         "typeId": "leads",
         "sourceEntityId": "person-ted-pick",
@@ -5719,6 +6641,14 @@
         "description": "Daughter-in-law: married his son Michael Boulos in 2022.",
         "validFrom": "2022-11",
         "endState": "ongoing"
+    },
+    {
+        "id": "rel-tim-cook-associate-john-ternus",
+        "typeId": "associate",
+        "sourceEntityId": "person-tim-cook",
+        "targetEntityId": "person-john-ternus",
+        "description": "Ternus succeeded Cook as Apple CEO.",
+        "endState": "unknown"
     },
     {
         "id": "rel-tim-cook-board-member-apple",
@@ -6375,6 +7305,70 @@
         "validFrom": "2013-01-03",
         "validTo": "2021-01-03",
         "endState": "ended"
+    },
+    {
+        "id": "rel-vivek-ramaswamy-associate-bill-ackman",
+        "typeId": "associate",
+        "sourceEntityId": "person-vivek-ramaswamy",
+        "targetEntityId": "person-bill-ackman",
+        "description": "Investor in Strive Asset Management.",
+        "validFrom": "2022",
+        "endState": "unknown"
+    },
+    {
+        "id": "rel-vivek-ramaswamy-associate-jd-vance",
+        "typeId": "associate",
+        "sourceEntityId": "person-vivek-ramaswamy",
+        "targetEntityId": "person-jd-vance",
+        "description": "Yale Law friends; Vance invested in Ramaswamy's Strive Asset Management.",
+        "validFrom": "2010",
+        "endState": "unknown"
+    },
+    {
+        "id": "rel-vivek-ramaswamy-associate-masayoshi-son",
+        "typeId": "associate",
+        "sourceEntityId": "person-vivek-ramaswamy",
+        "targetEntityId": "person-masayoshi-son",
+        "description": "SoftBank invested $1.1 billion in Ramaswamy's Roivant.",
+        "validFrom": "2017",
+        "endState": "unknown"
+    },
+    {
+        "id": "rel-vivek-ramaswamy-associate-peter-thiel",
+        "typeId": "associate",
+        "sourceEntityId": "person-vivek-ramaswamy",
+        "targetEntityId": "person-peter-thiel",
+        "description": "Investor in Strive Asset Management.",
+        "validFrom": "2022",
+        "endState": "unknown"
+    },
+    {
+        "id": "rel-vivek-ramaswamy-leads-doge",
+        "typeId": "leads",
+        "sourceEntityId": "person-vivek-ramaswamy",
+        "targetEntityId": "org-doge",
+        "roleTitle": "Co-lead",
+        "description": "Named with Elon Musk to co-lead DOGE; left before it began.",
+        "validFrom": "2024-11",
+        "validTo": "2025-01",
+        "endState": "ended"
+    },
+    {
+        "id": "rel-vivek-ramaswamy-member-of-republican-party",
+        "typeId": "member_of",
+        "sourceEntityId": "person-vivek-ramaswamy",
+        "targetEntityId": "org-republican-party",
+        "description": "Republican Party member.",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-vivek-ramaswamy-opponent-amy-acton",
+        "typeId": "opponent",
+        "sourceEntityId": "person-vivek-ramaswamy",
+        "targetEntityId": "person-amy-acton",
+        "description": "Lost the 2026 Ohio governor's race to Acton.",
+        "validFrom": "2026-11-03",
+        "endState": "unknown"
     },
     {
         "id": "rel-walton-leads-walmart",

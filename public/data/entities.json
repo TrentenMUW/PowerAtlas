@@ -1302,9 +1302,21 @@
         "aliases": []
     },
     {
+        "id": "person-bill-pulte",
+        "kind": "person",
+        "displayName": "Bill Pulte",
+        "aliases": []
+    },
+    {
         "id": "person-bob-ferguson",
         "kind": "person",
         "displayName": "Bob Ferguson",
+        "aliases": []
+    },
+    {
+        "id": "person-bob-menendez",
+        "kind": "person",
+        "displayName": "Bob Menendez",
         "aliases": []
     },
     {
@@ -1590,6 +1602,12 @@
         "aliases": []
     },
     {
+        "id": "person-ghislaine-maxwell",
+        "kind": "person",
+        "displayName": "Ghislaine Maxwell",
+        "aliases": []
+    },
+    {
         "id": "person-gina-hinojosa",
         "kind": "person",
         "displayName": "Gina Hinojosa",
@@ -1626,6 +1644,12 @@
         "aliases": []
     },
     {
+        "id": "person-harlan-crow",
+        "kind": "person",
+        "displayName": "Harlan Crow",
+        "aliases": []
+    },
+    {
         "id": "person-howard-lutnick",
         "kind": "person",
         "displayName": "Howard Lutnick",
@@ -1641,6 +1665,12 @@
         "id": "person-ivanka-trump",
         "kind": "person",
         "displayName": "Ivanka Trump",
+        "aliases": []
+    },
+    {
+        "id": "person-jack-abramoff",
+        "kind": "person",
+        "displayName": "Jack Abramoff",
         "aliases": []
     },
     {
@@ -1730,6 +1760,12 @@
         "aliases": []
     },
     {
+        "id": "person-jeffrey-epstein",
+        "kind": "person",
+        "displayName": "Jeffrey Epstein",
+        "aliases": []
+    },
+    {
         "id": "person-jensen-huang",
         "kind": "person",
         "displayName": "Jensen Huang",
@@ -1739,6 +1775,12 @@
         "id": "person-jerome-powell",
         "kind": "person",
         "displayName": "Jerome Powell",
+        "aliases": []
+    },
+    {
+        "id": "person-jes-staley",
+        "kind": "person",
+        "displayName": "Jes Staley",
         "aliases": []
     },
     {
@@ -1940,6 +1982,12 @@
         "aliases": []
     },
     {
+        "id": "person-ken-paxton",
+        "kind": "person",
+        "displayName": "Ken Paxton",
+        "aliases": []
+    },
+    {
         "id": "person-ketanji-brown-jackson",
         "kind": "person",
         "displayName": "Ketanji Brown Jackson",
@@ -2006,6 +2054,12 @@
         "aliases": []
     },
     {
+        "id": "person-larry-summers",
+        "kind": "person",
+        "displayName": "Larry Summers",
+        "aliases": []
+    },
+    {
         "id": "person-lee-zeldin",
         "kind": "person",
         "displayName": "Lee Zeldin",
@@ -2015,6 +2069,24 @@
         "id": "person-len-blavatnik",
         "kind": "person",
         "displayName": "Len Blavatnik",
+        "aliases": []
+    },
+    {
+        "id": "person-leon-black",
+        "kind": "person",
+        "displayName": "Leon Black",
+        "aliases": []
+    },
+    {
+        "id": "person-leonard-leo",
+        "kind": "person",
+        "displayName": "Leonard Leo",
+        "aliases": []
+    },
+    {
+        "id": "person-les-wexner",
+        "kind": "person",
+        "displayName": "Les Wexner",
         "aliases": []
     },
     {
@@ -2444,6 +2516,12 @@
         "aliases": []
     },
     {
+        "id": "person-steve-bannon",
+        "kind": "person",
+        "displayName": "Steve Bannon",
+        "aliases": []
+    },
+    {
         "id": "person-steve-scalise",
         "kind": "person",
         "displayName": "Steve Scalise",
@@ -2573,6 +2651,12 @@
         "id": "person-tulsi-gabbard",
         "kind": "person",
         "displayName": "Tulsi Gabbard",
+        "aliases": []
+    },
+    {
+        "id": "person-vivek-ramaswamy",
+        "kind": "person",
+        "displayName": "Vivek Ramaswamy",
         "aliases": []
     },
     {

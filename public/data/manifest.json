@@ -1,7 +1,7 @@
 {
     "schemaVersion": "1.0.0",
     "snapshotDate": "2026-12-18",
-    "builtAt": "2026-12-19T01:59:07.619Z",
+    "builtAt": "2026-12-19T02:36:17.470Z",
     "coveragePeriod": {
         "from": "1965-01-01",
         "to": "2026-12-18"
@@ -21,11 +21,11 @@
         "src-fortune500-2026-list"
     ],
     "approvedRecordCounts": {
-        "people": 237,
+        "people": 251,
         "organizations": 187,
         "events": 7,
-        "relationships": 689,
-        "citations": 2456
+        "relationships": 796,
+        "citations": 2619
     },
     "knownGaps": [
         "Test release: every claim was approved automatically and still needs human review against a primary source.",

@@ -75,6 +75,11 @@
         "relationshipId": "rel-ben-horowitz-donated-to-fairshake"
     },
     {
+        "id": "rel-bernie-moreno-opponent-sherrod-brown:topic:elections",
+        "topicId": "elections",
+        "relationshipId": "rel-bernie-moreno-opponent-sherrod-brown"
+    },
+    {
         "id": "rel-bezos-founded-blue-origin:topic:space",
         "topicId": "space",
         "relationshipId": "rel-bezos-founded-blue-origin"
@@ -85,6 +90,11 @@
         "relationshipId": "rel-bezos-owns-wapo"
     },
     {
+        "id": "rel-bill-ackman-donated-to-kennedy-2024:topic:elections",
+        "topicId": "elections",
+        "relationshipId": "rel-bill-ackman-donated-to-kennedy-2024"
+    },
+    {
         "id": "rel-brian-armstrong-donated-to-fairshake:topic:elections",
         "topicId": "elections",
         "relationshipId": "rel-brian-armstrong-donated-to-fairshake"
@@ -93,6 +103,11 @@
         "id": "rel-brin-board-alphabet:topic:ai",
         "topicId": "ai",
         "relationshipId": "rel-brin-board-alphabet"
+    },
+    {
+        "id": "rel-chris-murphy-opponent-linda-mcmahon:topic:elections",
+        "topicId": "elections",
+        "relationshipId": "rel-chris-murphy-opponent-linda-mcmahon"
     },
     {
         "id": "rel-colette-kress-leads-nvidia:topic:ai",
@@ -140,9 +155,19 @@
         "relationshipId": "rel-elon-musk-donated-to-desantis-2024"
     },
     {
+        "id": "rel-gina-hinojosa-opponent-greg-abbott:topic:elections",
+        "topicId": "elections",
+        "relationshipId": "rel-gina-hinojosa-opponent-greg-abbott"
+    },
+    {
         "id": "rel-howard-lutnick-donated-to-congressional-leadership-fund:topic:elections",
         "topicId": "elections",
         "relationshipId": "rel-howard-lutnick-donated-to-congressional-leadership-fund"
+    },
+    {
+        "id": "rel-jb-pritzker-endorsed-juliana-stratton:topic:elections",
+        "topicId": "elections",
+        "relationshipId": "rel-jb-pritzker-endorsed-juliana-stratton"
     },
     {
         "id": "rel-jeff-yass-donated-to-club-for-growth:topic:elections",
@@ -168,6 +193,11 @@
         "id": "rel-joe-rogan-endorsed-donald-trump:topic:media",
         "topicId": "media",
         "relationshipId": "rel-joe-rogan-endorsed-donald-trump"
+    },
+    {
+        "id": "rel-kathy-hochul-opponent-lee-zeldin:topic:elections",
+        "topicId": "elections",
+        "relationshipId": "rel-kathy-hochul-opponent-lee-zeldin"
     },
     {
         "id": "rel-ken-fisher-donated-to-kennedy-2024:topic:elections",
@@ -218,6 +248,11 @@
         "id": "rel-marc-andreessen-donated-to-fairshake:topic:elections",
         "topicId": "elections",
         "relationshipId": "rel-marc-andreessen-donated-to-fairshake"
+    },
+    {
+        "id": "rel-marco-rubio-endorsed-tom-cotton:topic:elections",
+        "topicId": "elections",
+        "relationshipId": "rel-marco-rubio-endorsed-tom-cotton"
     },
     {
         "id": "rel-masayoshi-son-leads-stargate:topic:ai",
@@ -320,6 +355,11 @@
         "relationshipId": "rel-mustafa-suleyman-leads-microsoft"
     },
     {
+        "id": "rel-nancy-pelosi-endorsed-adam-schiff:topic:elections",
+        "topicId": "elections",
+        "relationshipId": "rel-nancy-pelosi-endorsed-adam-schiff"
+    },
+    {
         "id": "rel-openai-owns-stargate:topic:ai",
         "topicId": "ai",
         "relationshipId": "rel-openai-owns-stargate"
@@ -345,6 +385,11 @@
         "relationshipId": "rel-pete-hegseth-employed-by-fox-corp"
     },
     {
+        "id": "rel-raphael-warnock-opponent-kelly-loeffler:topic:elections",
+        "topicId": "elections",
+        "relationshipId": "rel-raphael-warnock-opponent-kelly-loeffler"
+    },
+    {
         "id": "rel-richard-uihlein-donated-to-restoration-pac:topic:elections",
         "topicId": "elections",
         "relationshipId": "rel-richard-uihlein-donated-to-restoration-pac"
@@ -358,6 +403,11 @@
         "id": "rel-ron-desantis-leads-desantis-2024:topic:elections",
         "topicId": "elections",
         "relationshipId": "rel-ron-desantis-leads-desantis-2024"
+    },
+    {
+        "id": "rel-roy-cooper-endorsed-josh-stein:topic:elections",
+        "topicId": "elections",
+        "relationshipId": "rel-roy-cooper-endorsed-josh-stein"
     },
     {
         "id": "rel-sam-altman-founded-openai:topic:ai",
@@ -380,6 +430,11 @@
         "relationshipId": "rel-sean-hannity-employed-by-fox-corp"
     },
     {
+        "id": "rel-sherrod-brown-opponent-jon-husted:topic:elections",
+        "topicId": "elections",
+        "relationshipId": "rel-sherrod-brown-opponent-jon-husted"
+    },
+    {
         "id": "rel-softbank-owns-stargate:topic:ai",
         "topicId": "ai",
         "relationshipId": "rel-softbank-owns-stargate"
@@ -395,6 +450,11 @@
         "relationshipId": "rel-spacex-owns-xai"
     },
     {
+        "id": "rel-stephen-schwarzman-donated-to-senate-leadership-fund:topic:elections",
+        "topicId": "elections",
+        "relationshipId": "rel-stephen-schwarzman-donated-to-senate-leadership-fund"
+    },
+    {
         "id": "rel-susie-wiles-worked-for-rick-scott:topic:elections",
         "topicId": "elections",
         "relationshipId": "rel-susie-wiles-worked-for-rick-scott"
@@ -403,6 +463,11 @@
         "id": "rel-susie-wiles-worked-for-ron-desantis:topic:elections",
         "topicId": "elections",
         "relationshipId": "rel-susie-wiles-worked-for-ron-desantis"
+    },
+    {
+        "id": "rel-tammy-duckworth-endorsed-juliana-stratton:topic:elections",
+        "topicId": "elections",
+        "relationshipId": "rel-tammy-duckworth-endorsed-juliana-stratton"
     },
     {
         "id": "rel-timothy-mellon-donated-to-kennedy-2024:topic:elections",

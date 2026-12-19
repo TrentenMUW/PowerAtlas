@@ -740,6 +740,14 @@
         "accessedAt": "2026-12-18T23:00:00Z"
     },
     {
+        "id": "src-wiki-john-ternus",
+        "title": "John Ternus — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/John_Ternus",
+        "sourceType": "encyclopedia",
+        "accessedAt": "2026-12-18T23:00:00Z"
+    },
+    {
         "id": "src-wiki-sundar-pichai",
         "title": "Sundar Pichai — Wikipedia",
         "publisher": "Wikipedia",
@@ -3389,6 +3397,205 @@
         "title": "Kevin Warsh — Wikipedia",
         "publisher": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Kevin_Warsh",
+        "accessedAt": "2026-12-19T01:45:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-ap-brown-husted-2026",
+        "title": "Sherrod Brown flips Senate seat in Ohio for Democrats by ousting Sen. Jon Husted",
+        "publisher": "Associated Press (via OPB)",
+        "url": "https://www.opb.org/article/2026/11/03/sherrod-brown-flips-senate-seat-in-ohio-for-democrats-by-ousting-sen-jon-husted/",
+        "accessedAt": "2026-12-19T01:45:00Z",
+        "sourceType": "news",
+        "publishedAt": "2026-11-04"
+    },
+    {
+        "id": "src-pbs-ohio-senate-2026",
+        "title": "Live Results: Sherrod Brown wins Senate race in Ohio",
+        "publisher": "PBS NewsHour (AP)",
+        "url": "https://www.pbs.org/newshour/amp/politics/live-results-ohio-senate-midterm-election",
+        "accessedAt": "2026-12-19T01:45:00Z",
+        "sourceType": "news",
+        "publishedAt": "2026-11-04"
+    },
+    {
+        "id": "src-ap-hinojosa-abbott-2026",
+        "title": "Democrat Gina Hinojosa elected Texas' first Latina governor, ousts Republican incumbent Greg Abbott",
+        "publisher": "Associated Press (via OPB)",
+        "url": "https://www.opb.org/article/2026/11/03/democrat-gina-hinojosa-elected-texas-first-latina-governor-ousts-republican-incumbent-greg-abbott/",
+        "accessedAt": "2026-12-19T01:45:00Z",
+        "sourceType": "news",
+        "publishedAt": "2026-11-04"
+    },
+    {
+        "id": "src-keye-talarico-paxton-2026",
+        "title": "Talarico wins Texas Senate race, first statewide Democratic victory in over 30 years",
+        "publisher": "KEYE (via WJLA)",
+        "url": "https://wjla.com/news/nation-world/paxton-vs-talarico-the-competitive-costly-senate-race-comes-to-a-close",
+        "accessedAt": "2026-12-19T01:45:00Z",
+        "sourceType": "news",
+        "publishedAt": "2026-11-04"
+    },
+    {
+        "id": "src-ap-acton-ramaswamy-2026",
+        "title": "Democrat Amy Acton defeats Vivek Ramaswamy in Ohio governor's race",
+        "publisher": "Associated Press (via OPB)",
+        "url": "https://www.opb.org/article/2026/11/03/democrat-amy-acton-defeats-vivek-ramaswamy-in-ohio-governors-race/",
+        "accessedAt": "2026-12-19T01:45:00Z",
+        "sourceType": "news",
+        "publishedAt": "2026-11-04"
+    },
+    {
+        "id": "src-pressherald-durbin-schumer",
+        "title": "Durbin and Schumer, longtime colleagues and former housemates",
+        "publisher": "Portland Press Herald (AP)",
+        "url": "https://www.pressherald.com/?p=3485074",
+        "accessedAt": "2026-12-19T01:45:00Z",
+        "sourceType": "news"
+    },
+    {
+        "id": "src-wttw-pritzker-stratton-2025",
+        "title": "Stratton Secures Pritzker's Backing in Senate Bid",
+        "publisher": "WTTW News",
+        "url": "https://news.wttw.com/2025/04/25/stratton-secures-pritzker-s-backing-senate-bid-positions-herself-fighter-trump",
+        "accessedAt": "2026-12-19T01:45:00Z",
+        "sourceType": "news",
+        "publishedAt": "2025-04-25"
+    },
+    {
+        "id": "src-wttw-duckworth-stratton-2025",
+        "title": "Duckworth Endorses Lt. Gov. Stratton for US Senate Seat to Replace Durbin",
+        "publisher": "WTTW News",
+        "url": "https://news.wttw.com/node/50705",
+        "accessedAt": "2026-12-19T01:45:00Z",
+        "sourceType": "news",
+        "publishedAt": "2025-04-28"
+    },
+    {
+        "id": "src-wiki-jeffrey-epstein",
+        "title": "Jeffrey Epstein — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jeffrey_Epstein",
+        "accessedAt": "2026-12-19T01:45:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-ghislaine-maxwell",
+        "title": "Ghislaine Maxwell — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ghislaine_Maxwell",
+        "accessedAt": "2026-12-19T01:45:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-les-wexner",
+        "title": "Les Wexner — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Les_Wexner",
+        "accessedAt": "2026-12-19T01:45:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-jes-staley",
+        "title": "Jes Staley — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jes_Staley",
+        "accessedAt": "2026-12-19T01:45:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-leon-black",
+        "title": "Leon Black — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Leon_Black",
+        "accessedAt": "2026-12-19T01:45:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-larry-summers",
+        "title": "Larry Summers — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Larry_Summers",
+        "accessedAt": "2026-12-19T01:45:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-harlan-crow",
+        "title": "Harlan Crow — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Harlan_Crow",
+        "accessedAt": "2026-12-19T01:45:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-leonard-leo",
+        "title": "Leonard Leo — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Leonard_Leo",
+        "accessedAt": "2026-12-19T01:45:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-jack-abramoff",
+        "title": "Jack Abramoff — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jack_Abramoff",
+        "accessedAt": "2026-12-19T01:45:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-steve-bannon",
+        "title": "Steve Bannon — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Steve_Bannon",
+        "accessedAt": "2026-12-19T01:45:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-ken-paxton",
+        "title": "Ken Paxton — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ken_Paxton",
+        "accessedAt": "2026-12-19T01:45:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-vivek-ramaswamy",
+        "title": "Vivek Ramaswamy — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Vivek_Ramaswamy",
+        "accessedAt": "2026-12-19T01:45:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-bill-pulte",
+        "title": "Bill Pulte — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bill_Pulte",
+        "accessedAt": "2026-12-19T01:45:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-bob-menendez",
+        "title": "Bob Menendez — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bob_Menendez",
+        "accessedAt": "2026-12-19T01:45:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-colette-kress",
+        "title": "Colette Kress — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Colette_Kress",
+        "accessedAt": "2026-12-19T01:45:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-stephen-a-schwarzman",
+        "title": "Stephen A. Schwarzman — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Stephen_A._Schwarzman",
         "accessedAt": "2026-12-19T01:45:00Z",
         "sourceType": "encyclopedia"
     }

@@ -231,5 +231,31 @@
             ]
         ],
         "definition": "Documented personal or professional tie not covered by another type: schoolmates, co-authors, partners in a named venture. Evidence: biography or news report naming both."
+    },
+    {
+        "id": "opponent",
+        "label": "ran against",
+        "inverseLabel": "ran against",
+        "directed": false,
+        "allowedEndpointKinds": [
+            [
+                "person",
+                "person"
+            ]
+        ],
+        "definition": "Faced each other in an election or primary. The description names the race and the winner. Evidence: official result or AP race call."
+    },
+    {
+        "id": "accused",
+        "label": "accused",
+        "inverseLabel": "accused by",
+        "directed": true,
+        "allowedEndpointKinds": [
+            [
+                "person",
+                "person"
+            ]
+        ],
+        "definition": "Publicly accused the other person of wrongdoing or referred them to prosecutors. Not a finding of guilt. Evidence: dated report of the accusation and its outcome."
     }
 ]
