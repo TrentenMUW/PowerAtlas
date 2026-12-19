@@ -1,5 +1,9 @@
 [
     {
+        "entityId": "org-1789-capital",
+        "organizationType": "investment firm"
+    },
+    {
         "entityId": "org-access-industries",
         "organizationType": "holding company"
     },
@@ -10,6 +14,10 @@
     {
         "entityId": "org-afl-cio",
         "organizationType": "labor federation"
+    },
+    {
+        "entityId": "org-afpi",
+        "organizationType": "think tank"
     },
     {
         "entityId": "org-alphabet",
@@ -25,9 +33,17 @@
         "organizationType": "company"
     },
     {
+        "entityId": "org-america-first-legal",
+        "organizationType": "advocacy group"
+    },
+    {
         "entityId": "org-america-pac",
         "organizationType": "political action committee",
         "foundedOn": "2024"
+    },
+    {
+        "entityId": "org-american-bitcoin",
+        "organizationType": "company"
     },
     {
         "entityId": "org-americans-for-prosperity",
@@ -56,6 +72,10 @@
     {
         "entityId": "org-apple",
         "organizationType": "company"
+    },
+    {
+        "entityId": "org-ballard-partners",
+        "organizationType": "lobbying firm"
     },
     {
         "entityId": "org-baltimore-orioles",
@@ -93,6 +113,10 @@
     {
         "entityId": "org-bridgewater",
         "organizationType": "investment firm"
+    },
+    {
+        "entityId": "org-cadre",
+        "organizationType": "company"
     },
     {
         "entityId": "org-cantor-fitzgerald",
@@ -244,6 +268,10 @@
         "organizationType": "federal department"
     },
     {
+        "entityId": "org-desantis-2024",
+        "organizationType": "political campaign"
+    },
+    {
         "entityId": "org-disney",
         "organizationType": "media company"
     },
@@ -263,6 +291,10 @@
     {
         "entityId": "org-epa",
         "organizationType": "federal agency"
+    },
+    {
+        "entityId": "org-executive-branch-club",
+        "organizationType": "private club"
     },
     {
         "entityId": "org-exxonmobil",
@@ -349,8 +381,16 @@
         "organizationType": "company"
     },
     {
+        "entityId": "org-kennedy-2024",
+        "organizationType": "political campaign"
+    },
+    {
         "entityId": "org-kennedy-center",
         "organizationType": "cultural institution"
+    },
+    {
+        "entityId": "org-key-square",
+        "organizationType": "investment firm"
     },
     {
         "entityId": "org-koch-inc",
@@ -399,8 +439,16 @@
         "foundedOn": "1975"
     },
     {
+        "entityId": "org-mithril-capital",
+        "organizationType": "investment firm"
+    },
+    {
         "entityId": "org-morgan-stanley",
         "organizationType": "bank"
+    },
+    {
+        "entityId": "org-narya-capital",
+        "organizationType": "investment firm"
     },
     {
         "entityId": "org-news-corp",
@@ -460,8 +508,16 @@
         "organizationType": "media company"
     },
     {
+        "entityId": "org-paypal",
+        "organizationType": "company"
+    },
+    {
         "entityId": "org-pershing-square",
         "organizationType": "investment firm"
+    },
+    {
+        "entityId": "org-publicsquare",
+        "organizationType": "company"
     },
     {
         "entityId": "org-republican-party",
@@ -692,6 +748,10 @@
     {
         "entityId": "org-world-liberty-financial",
         "organizationType": "company"
+    },
+    {
+        "entityId": "org-wwe",
+        "organizationType": "media company"
     },
     {
         "entityId": "org-x-corp",

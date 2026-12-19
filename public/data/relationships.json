@@ -142,6 +142,17 @@
         "endState": "ongoing"
     },
     {
+        "id": "rel-alex-padilla-worked-for-gavin-newsom",
+        "typeId": "worked_for",
+        "sourceEntityId": "person-alex-padilla",
+        "targetEntityId": "person-gavin-newsom",
+        "roleTitle": "Campaign chair",
+        "description": "Chaired Newsom's 2010 campaign.",
+        "validFrom": "2010",
+        "validTo": "2010",
+        "endState": "ended"
+    },
+    {
         "id": "rel-alex-soros-family-george-soros",
         "typeId": "family",
         "sourceEntityId": "person-alex-soros",
@@ -590,6 +601,15 @@
         "endState": "ongoing"
     },
     {
+        "id": "rel-brett-kavanaugh-associate-neil-gorsuch",
+        "typeId": "associate",
+        "sourceEntityId": "person-brett-kavanaugh",
+        "targetEntityId": "person-neil-gorsuch",
+        "description": "Schoolmates at Georgetown Prep; both clerked for Justice Anthony Kennedy in 1993–94.",
+        "validFrom": "1981",
+        "endState": "unknown"
+    },
+    {
         "id": "rel-brett-kavanaugh-holds-office-supreme-court",
         "typeId": "holds_office",
         "sourceEntityId": "person-brett-kavanaugh",
@@ -626,6 +646,15 @@
         "description": "Chairman and CEO of Coinbase.",
         "validFrom": "2012",
         "endState": "ongoing"
+    },
+    {
+        "id": "rel-brian-kemp-appointed-kelly-loeffler",
+        "typeId": "appointed",
+        "sourceEntityId": "person-brian-kemp",
+        "targetEntityId": "person-kelly-loeffler",
+        "description": "Appointed Loeffler to the U.S. Senate.",
+        "validFrom": "2019-12",
+        "endState": "unknown"
     },
     {
         "id": "rel-brian-kemp-holds-office-state-ga",
@@ -713,6 +742,15 @@
         "endState": "unknown"
     },
     {
+        "id": "rel-brooke-rollins-founded-afpi",
+        "typeId": "founded",
+        "sourceEntityId": "person-brooke-rollins",
+        "targetEntityId": "org-afpi",
+        "description": "Co-founded the America First Policy Institute.",
+        "validFrom": "2021",
+        "endState": "unknown"
+    },
+    {
         "id": "rel-brooke-rollins-holds-office-dept-agriculture",
         "typeId": "holds_office",
         "sourceEntityId": "person-brooke-rollins",
@@ -721,6 +759,17 @@
         "description": "Secretary of Agriculture.",
         "validFrom": "2025-02-13",
         "endState": "ongoing"
+    },
+    {
+        "id": "rel-brooke-rollins-leads-afpi",
+        "typeId": "leads",
+        "sourceEntityId": "person-brooke-rollins",
+        "targetEntityId": "org-afpi",
+        "roleTitle": "President and CEO",
+        "description": "President and CEO of the America First Policy Institute.",
+        "validFrom": "2021",
+        "validTo": "2025",
+        "endState": "ended"
     },
     {
         "id": "rel-brooke-rollins-member-of-republican-party",
@@ -1110,6 +1159,35 @@
         "endState": "ongoing"
     },
     {
+        "id": "rel-david-sacks-associate-peter-thiel",
+        "typeId": "associate",
+        "sourceEntityId": "person-david-sacks",
+        "targetEntityId": "person-peter-thiel",
+        "description": "Co-authored The Diversity Myth with Peter Thiel.",
+        "validFrom": "1995",
+        "endState": "unknown"
+    },
+    {
+        "id": "rel-david-sacks-employed-by-paypal",
+        "typeId": "employed_by",
+        "sourceEntityId": "person-david-sacks",
+        "targetEntityId": "org-paypal",
+        "roleTitle": "COO",
+        "description": "PayPal's chief operating officer and product leader.",
+        "validFrom": "1999",
+        "validTo": "2002",
+        "endState": "ended"
+    },
+    {
+        "id": "rel-david-sacks-founded-executive-branch-club",
+        "typeId": "founded",
+        "sourceEntityId": "person-david-sacks",
+        "targetEntityId": "org-executive-branch-club",
+        "description": "Co-founded the Executive Branch club with Donald Trump Jr.",
+        "validFrom": "2025",
+        "endState": "unknown"
+    },
+    {
         "id": "rel-david-sacks-holds-office-us-executive-office",
         "typeId": "holds_office",
         "sourceEntityId": "person-david-sacks",
@@ -1354,12 +1432,56 @@
         "endState": "unknown"
     },
     {
+        "id": "rel-donald-trump-jr-board-member-publicsquare",
+        "typeId": "board_member",
+        "sourceEntityId": "person-donald-trump-jr",
+        "targetEntityId": "org-publicsquare",
+        "description": "PublicSquare board member.",
+        "validFrom": "2024",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-donald-trump-jr-employed-by-1789-capital",
+        "typeId": "employed_by",
+        "sourceEntityId": "person-donald-trump-jr",
+        "targetEntityId": "org-1789-capital",
+        "roleTitle": "Partner",
+        "description": "Partner at the venture firm 1789 Capital.",
+        "validFrom": "2024",
+        "endState": "ongoing"
+    },
+    {
         "id": "rel-donald-trump-jr-family-donald-trump",
         "typeId": "family",
         "sourceEntityId": "person-donald-trump-jr",
         "targetEntityId": "person-donald-trump",
         "description": "Eldest son of Donald Trump.",
         "endState": "ongoing"
+    },
+    {
+        "id": "rel-donald-trump-jr-family-eric-trump",
+        "typeId": "family",
+        "sourceEntityId": "person-donald-trump-jr",
+        "targetEntityId": "person-eric-trump",
+        "description": "Brothers; co-run the Trump Organization.",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-donald-trump-jr-family-ivanka-trump",
+        "typeId": "family",
+        "sourceEntityId": "person-donald-trump-jr",
+        "targetEntityId": "person-ivanka-trump",
+        "description": "Brother and sister.",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-donald-trump-jr-founded-executive-branch-club",
+        "typeId": "founded",
+        "sourceEntityId": "person-donald-trump-jr",
+        "targetEntityId": "org-executive-branch-club",
+        "description": "Co-founded the Executive Branch club in Washington with David Sacks and others.",
+        "validFrom": "2025",
+        "endState": "unknown"
     },
     {
         "id": "rel-donald-trump-jr-leads-trump-organization",
@@ -1409,6 +1531,17 @@
         "endState": "unknown"
     },
     {
+        "id": "rel-doug-burgum-employed-by-microsoft",
+        "typeId": "employed_by",
+        "sourceEntityId": "person-doug-burgum",
+        "targetEntityId": "org-microsoft",
+        "roleTitle": "Senior Vice President",
+        "description": "Ran Microsoft Business Solutions after Microsoft bought his company, Great Plains Software.",
+        "validFrom": "2001",
+        "validTo": "2007",
+        "endState": "ended"
+    },
+    {
         "id": "rel-doug-burgum-holds-office-dept-interior",
         "typeId": "holds_office",
         "sourceEntityId": "person-doug-burgum",
@@ -1454,6 +1587,17 @@
         "targetEntityId": "org-republican-party",
         "description": "Republican Party member.",
         "endState": "ongoing"
+    },
+    {
+        "id": "rel-doug-collins-us-house-member",
+        "typeId": "holds_office",
+        "sourceEntityId": "person-doug-collins",
+        "targetEntityId": "org-us-house",
+        "roleTitle": "U.S. Representative",
+        "description": "U.S. representative from Georgia's 9th district.",
+        "validFrom": "2013-01-03",
+        "validTo": "2021-01-03",
+        "endState": "ended"
     },
     {
         "id": "rel-dustin-moskovitz-donated-to-future-forward",
@@ -1572,6 +1716,55 @@
         "endState": "ongoing"
     },
     {
+        "id": "rel-elon-musk-board-member-openai",
+        "typeId": "board_member",
+        "sourceEntityId": "person-elon-musk",
+        "targetEntityId": "org-openai",
+        "description": "OpenAI board member.",
+        "validFrom": "2015",
+        "validTo": "2018",
+        "endState": "ended"
+    },
+    {
+        "id": "rel-elon-musk-donated-to-desantis-2024",
+        "typeId": "donated_to",
+        "sourceEntityId": "person-elon-musk",
+        "targetEntityId": "org-desantis-2024",
+        "description": "Donated $10 million to DeSantis's presidential campaign.",
+        "validFrom": "2023",
+        "validTo": "2024",
+        "endState": "ended"
+    },
+    {
+        "id": "rel-elon-musk-founded-openai",
+        "typeId": "founded",
+        "sourceEntityId": "person-elon-musk",
+        "targetEntityId": "org-openai",
+        "description": "Co-founded OpenAI; later left and sued its executives.",
+        "validFrom": "2015",
+        "endState": "unknown"
+    },
+    {
+        "id": "rel-elon-musk-founded-paypal",
+        "typeId": "founded",
+        "sourceEntityId": "person-elon-musk",
+        "targetEntityId": "org-paypal",
+        "description": "Founded X.com, which merged with Confinity to form PayPal.",
+        "validFrom": "1999",
+        "endState": "unknown"
+    },
+    {
+        "id": "rel-elon-musk-leads-paypal",
+        "typeId": "leads",
+        "sourceEntityId": "person-elon-musk",
+        "targetEntityId": "org-paypal",
+        "roleTitle": "CEO",
+        "description": "CEO of the merged company until replaced by Peter Thiel.",
+        "validFrom": "2000",
+        "validTo": "2000",
+        "endState": "ended"
+    },
+    {
         "id": "rel-eric-schmidt-leads-alphabet",
         "typeId": "leads",
         "sourceEntityId": "person-eric-schmidt",
@@ -1583,11 +1776,29 @@
         "endState": "ended"
     },
     {
+        "id": "rel-eric-schmidt-owns-narya-capital",
+        "typeId": "owns",
+        "sourceEntityId": "person-eric-schmidt",
+        "targetEntityId": "org-narya-capital",
+        "roleTitle": "Investor",
+        "description": "Financial backer of Narya Capital.",
+        "validFrom": "2019",
+        "endState": "ongoing"
+    },
+    {
         "id": "rel-eric-trump-family-donald-trump",
         "typeId": "family",
         "sourceEntityId": "person-eric-trump",
         "targetEntityId": "person-donald-trump",
         "description": "Son of Donald Trump.",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-eric-trump-family-ivanka-trump",
+        "typeId": "family",
+        "sourceEntityId": "person-eric-trump",
+        "targetEntityId": "person-ivanka-trump",
+        "description": "Brother and sister.",
         "endState": "ongoing"
     },
     {
@@ -1598,6 +1809,24 @@
         "roleTitle": "Executive Vice President",
         "description": "Executive vice president running The Trump Organization day to day.",
         "validFrom": "2017",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-eric-trump-owns-american-bitcoin",
+        "typeId": "owns",
+        "sourceEntityId": "person-eric-trump",
+        "targetEntityId": "org-american-bitcoin",
+        "description": "Holds substantial shares in American Bitcoin.",
+        "validFrom": "2025",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-eric-trump-owns-world-liberty-financial",
+        "typeId": "owns",
+        "sourceEntityId": "person-eric-trump",
+        "targetEntityId": "org-world-liberty-financial",
+        "description": "Holds substantial shares in World Liberty Financial.",
+        "validFrom": "2025",
         "endState": "ongoing"
     },
     {
@@ -1706,6 +1935,16 @@
         "description": "Founded Soros Fund Management.",
         "validFrom": "1970",
         "endState": "unknown"
+    },
+    {
+        "id": "rel-george-soros-owns-key-square",
+        "typeId": "owns",
+        "sourceEntityId": "person-george-soros",
+        "targetEntityId": "org-key-square",
+        "description": "Anchor investor in Key Square Group.",
+        "validFrom": "2015",
+        "validTo": "2018",
+        "endState": "ended"
     },
     {
         "id": "rel-gina-hinojosa-governor",
@@ -1862,6 +2101,15 @@
         "endState": "ongoing"
     },
     {
+        "id": "rel-howard-lutnick-donated-to-congressional-leadership-fund",
+        "typeId": "donated_to",
+        "sourceEntityId": "person-howard-lutnick",
+        "targetEntityId": "org-congressional-leadership-fund",
+        "description": "Donor to the House Republican super PAC.",
+        "validFrom": "2026",
+        "endState": "unknown"
+    },
+    {
         "id": "rel-howard-lutnick-holds-office-dept-commerce",
         "typeId": "holds_office",
         "sourceEntityId": "person-howard-lutnick",
@@ -1900,6 +2148,16 @@
         "description": "Ran Marvel Entertainment as a Disney unit until he was laid off.",
         "validFrom": "2009-12",
         "validTo": "2023-03",
+        "endState": "ended"
+    },
+    {
+        "id": "rel-ivanka-trump-employed-by-trump-organization",
+        "typeId": "employed_by",
+        "sourceEntityId": "person-ivanka-trump",
+        "targetEntityId": "org-trump-organization",
+        "description": "Executive at the Trump Organization.",
+        "validFrom": "2010",
+        "validTo": "2017",
         "endState": "ended"
     },
     {
@@ -2005,6 +2263,15 @@
         "endState": "unknown"
     },
     {
+        "id": "rel-jared-kushner-founded-cadre",
+        "typeId": "founded",
+        "sourceEntityId": "person-jared-kushner",
+        "targetEntityId": "org-cadre",
+        "description": "Co-founded the real-estate platform Cadre with his brother Josh.",
+        "validFrom": "2014",
+        "endState": "unknown"
+    },
+    {
         "id": "rel-jared-kushner-holds-office-us-executive-office",
         "typeId": "holds_office",
         "sourceEntityId": "person-jared-kushner",
@@ -2085,6 +2352,16 @@
         "endState": "ongoing"
     },
     {
+        "id": "rel-jay-clayton-board-member-apollo",
+        "typeId": "board_member",
+        "sourceEntityId": "person-jay-clayton",
+        "targetEntityId": "org-apollo",
+        "description": "Lead independent director of Apollo Global Management.",
+        "validFrom": "2021",
+        "validTo": "2025",
+        "endState": "ended"
+    },
+    {
         "id": "rel-jay-clayton-holds-office-odni",
         "typeId": "holds_office",
         "sourceEntityId": "person-jay-clayton",
@@ -2093,6 +2370,17 @@
         "description": "Director of National Intelligence.",
         "validFrom": "2026-08-03",
         "endState": "ongoing"
+    },
+    {
+        "id": "rel-jay-clayton-leads-sec",
+        "typeId": "leads",
+        "sourceEntityId": "person-jay-clayton",
+        "targetEntityId": "org-sec",
+        "roleTitle": "Chairman",
+        "description": "Chairman of the SEC.",
+        "validFrom": "2017-05",
+        "validTo": "2020-12",
+        "endState": "ended"
     },
     {
         "id": "rel-jb-pritzker-governor",
@@ -2113,14 +2401,23 @@
         "endState": "ongoing"
     },
     {
-        "id": "rel-jd-vance-employed-by-founders-fund",
+        "id": "rel-jd-vance-employed-by-mithril-capital",
         "typeId": "employed_by",
         "sourceEntityId": "person-jd-vance",
-        "targetEntityId": "org-founders-fund",
-        "description": "Worked for Peter Thiel's investment firms before politics.",
+        "targetEntityId": "org-mithril-capital",
+        "description": "Worked at Mithril Capital, Peter Thiel's firm.",
         "validFrom": "2016",
         "validTo": "2017",
         "endState": "ended"
+    },
+    {
+        "id": "rel-jd-vance-founded-narya-capital",
+        "typeId": "founded",
+        "sourceEntityId": "person-jd-vance",
+        "targetEntityId": "org-narya-capital",
+        "description": "Co-founded the venture firm Narya Capital.",
+        "validFrom": "2019",
+        "endState": "unknown"
     },
     {
         "id": "rel-jd-vance-holds-office-us-executive-office",
@@ -2150,6 +2447,16 @@
         "targetEntityId": "org-republican-party",
         "description": "Republican Party member.",
         "endState": "ongoing"
+    },
+    {
+        "id": "rel-jd-vance-worked-for-john-cornyn",
+        "typeId": "worked_for",
+        "sourceEntityId": "person-jd-vance",
+        "targetEntityId": "person-john-cornyn",
+        "description": "Worked for Sen. John Cornyn.",
+        "validFrom": "2013",
+        "validTo": "2013",
+        "endState": "ended"
     },
     {
         "id": "rel-jeff-yass-donated-to-club-for-growth",
@@ -2198,6 +2505,28 @@
         "description": "Remains a member of the Board of Governors after his term as chair.",
         "validFrom": "2012-05-25",
         "endState": "ongoing"
+    },
+    {
+        "id": "rel-jerome-powell-employed-by-carlyle",
+        "typeId": "employed_by",
+        "sourceEntityId": "person-jerome-powell",
+        "targetEntityId": "org-carlyle",
+        "roleTitle": "Partner",
+        "description": "Partner at the Carlyle Group.",
+        "validFrom": "1997",
+        "validTo": "2005",
+        "endState": "ended"
+    },
+    {
+        "id": "rel-jerome-powell-holds-office-dept-treasury",
+        "typeId": "holds_office",
+        "sourceEntityId": "person-jerome-powell",
+        "targetEntityId": "org-dept-treasury",
+        "roleTitle": "Under Secretary of the Treasury",
+        "description": "Treasury official under George H. W. Bush.",
+        "validFrom": "1990",
+        "validTo": "1993",
+        "endState": "ended"
     },
     {
         "id": "rel-jerome-powell-leads-federal-reserve",
@@ -2414,12 +2743,34 @@
         "endState": "ongoing"
     },
     {
+        "id": "rel-john-ratcliffe-holds-office-odni",
+        "typeId": "holds_office",
+        "sourceEntityId": "person-john-ratcliffe",
+        "targetEntityId": "org-odni",
+        "roleTitle": "DNI",
+        "description": "Director of National Intelligence.",
+        "validFrom": "2020-05-26",
+        "validTo": "2021-01-20",
+        "endState": "ended"
+    },
+    {
         "id": "rel-john-ratcliffe-member-of-republican-party",
         "typeId": "member_of",
         "sourceEntityId": "person-john-ratcliffe",
         "targetEntityId": "org-republican-party",
         "description": "Republican Party member.",
         "endState": "ongoing"
+    },
+    {
+        "id": "rel-john-ratcliffe-us-house-member",
+        "typeId": "holds_office",
+        "sourceEntityId": "person-john-ratcliffe",
+        "targetEntityId": "org-us-house",
+        "roleTitle": "U.S. Representative",
+        "description": "U.S. representative from Texas's 4th district.",
+        "validFrom": "2015-01-03",
+        "validTo": "2020-05-22",
+        "endState": "ended"
     },
     {
         "id": "rel-john-roberts-holds-office-supreme-court",
@@ -2592,6 +2943,15 @@
         "endState": "ongoing"
     },
     {
+        "id": "rel-josh-kushner-founded-cadre",
+        "typeId": "founded",
+        "sourceEntityId": "person-josh-kushner",
+        "targetEntityId": "org-cadre",
+        "description": "Co-founded Cadre with his brother Jared.",
+        "validFrom": "2014",
+        "endState": "unknown"
+    },
+    {
         "id": "rel-josh-kushner-founded-thrive-capital",
         "typeId": "founded",
         "sourceEntityId": "person-josh-kushner",
@@ -2673,6 +3033,15 @@
         "endState": "ongoing"
     },
     {
+        "id": "rel-kash-patel-board-member-tmtg",
+        "typeId": "board_member",
+        "sourceEntityId": "person-kash-patel",
+        "targetEntityId": "org-tmtg",
+        "description": "Director of Trump Media & Technology Group.",
+        "validFrom": "2022",
+        "endState": "ongoing"
+    },
+    {
         "id": "rel-kash-patel-holds-office-fbi",
         "typeId": "holds_office",
         "sourceEntityId": "person-kash-patel",
@@ -2681,6 +3050,17 @@
         "description": "Director of the FBI.",
         "validFrom": "2025-02-21",
         "endState": "ongoing"
+    },
+    {
+        "id": "rel-kash-patel-holds-office-odni",
+        "typeId": "holds_office",
+        "sourceEntityId": "person-kash-patel",
+        "targetEntityId": "org-odni",
+        "roleTitle": "Principal Deputy DNI",
+        "description": "Principal deputy director of national intelligence.",
+        "validFrom": "2020",
+        "validTo": "2020",
+        "endState": "ended"
     },
     {
         "id": "rel-katherine-clark-holds-office-us-house",
@@ -2773,6 +3153,15 @@
         "endState": "ongoing"
     },
     {
+        "id": "rel-kelly-loeffler-board-member-publicsquare",
+        "typeId": "board_member",
+        "sourceEntityId": "person-kelly-loeffler",
+        "targetEntityId": "org-publicsquare",
+        "description": "PublicSquare board member.",
+        "validFrom": "2023",
+        "endState": "ongoing"
+    },
+    {
         "id": "rel-kelly-loeffler-holds-office-sba",
         "typeId": "holds_office",
         "sourceEntityId": "person-kelly-loeffler",
@@ -2783,12 +3172,43 @@
         "endState": "ongoing"
     },
     {
+        "id": "rel-kelly-loeffler-holds-office-us-senate",
+        "typeId": "holds_office",
+        "sourceEntityId": "person-kelly-loeffler",
+        "targetEntityId": "org-us-senate",
+        "roleTitle": "U.S. Senator from Georgia",
+        "description": "Appointed U.S. senator from Georgia; lost the 2021 runoff to Raphael Warnock.",
+        "validFrom": "2020-01-06",
+        "validTo": "2021-01-20",
+        "endState": "ended"
+    },
+    {
+        "id": "rel-kelly-loeffler-leads-trump-vance-inaugural",
+        "typeId": "leads",
+        "sourceEntityId": "person-kelly-loeffler",
+        "targetEntityId": "org-trump-vance-inaugural",
+        "roleTitle": "Co-chair",
+        "description": "Co-chair of the 2025 inaugural committee.",
+        "validFrom": "2024-11",
+        "validTo": "2025-01",
+        "endState": "ended"
+    },
+    {
         "id": "rel-kelly-loeffler-member-of-republican-party",
         "typeId": "member_of",
         "sourceEntityId": "person-kelly-loeffler",
         "targetEntityId": "org-republican-party",
         "description": "Republican Party member.",
         "endState": "ongoing"
+    },
+    {
+        "id": "rel-ken-fisher-donated-to-kennedy-2024",
+        "typeId": "donated_to",
+        "sourceEntityId": "person-ken-fisher",
+        "targetEntityId": "org-kennedy-2024",
+        "description": "Donated to Kennedy in the 2024 cycle.",
+        "validFrom": "2024",
+        "endState": "unknown"
     },
     {
         "id": "rel-ken-fisher-founded-fisher-investments",
@@ -2896,6 +3316,27 @@
         "description": "President of the Heritage Foundation.",
         "validFrom": "2021-12",
         "endState": "ongoing"
+    },
+    {
+        "id": "rel-kevin-warsh-employed-by-morgan-stanley",
+        "typeId": "employed_by",
+        "sourceEntityId": "person-kevin-warsh",
+        "targetEntityId": "org-morgan-stanley",
+        "description": "M&A associate and vice president at Morgan Stanley.",
+        "validFrom": "1995",
+        "validTo": "2002",
+        "endState": "ended"
+    },
+    {
+        "id": "rel-kevin-warsh-fed-governor",
+        "typeId": "holds_office",
+        "sourceEntityId": "person-kevin-warsh",
+        "targetEntityId": "org-federal-reserve",
+        "roleTitle": "Governor",
+        "description": "Member of the Fed Board of Governors.",
+        "validFrom": "2006",
+        "validTo": "2011",
+        "endState": "ended"
     },
     {
         "id": "rel-kevin-warsh-leads-federal-reserve",
@@ -3020,6 +3461,25 @@
         "endState": "ongoing"
     },
     {
+        "id": "rel-lara-trump-employed-by-fox-corp",
+        "typeId": "employed_by",
+        "sourceEntityId": "person-lara-trump",
+        "targetEntityId": "org-fox-corp",
+        "roleTitle": "Host",
+        "description": "Fox News contributor; host of My View with Lara Trump.",
+        "validFrom": "2025",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-lara-trump-endorsed-ted-budd",
+        "typeId": "endorsed",
+        "sourceEntityId": "person-lara-trump",
+        "targetEntityId": "person-ted-budd",
+        "description": "Endorsed Ted Budd for the North Carolina Senate seat after deciding not to run.",
+        "validFrom": "2022",
+        "endState": "unknown"
+    },
+    {
         "id": "rel-lara-trump-family-eric-trump",
         "typeId": "family",
         "sourceEntityId": "person-lara-trump",
@@ -3076,6 +3536,17 @@
         "endState": "ongoing"
     },
     {
+        "id": "rel-lee-zeldin-us-house-member",
+        "typeId": "holds_office",
+        "sourceEntityId": "person-lee-zeldin",
+        "targetEntityId": "org-us-house",
+        "roleTitle": "U.S. Representative",
+        "description": "U.S. representative from New York's 1st district.",
+        "validFrom": "2015-01-03",
+        "validTo": "2023-01-03",
+        "endState": "ended"
+    },
+    {
         "id": "rel-len-blavatnik-donated-to-senate-leadership-fund",
         "typeId": "donated_to",
         "sourceEntityId": "person-len-blavatnik",
@@ -3111,6 +3582,15 @@
         "endState": "ongoing"
     },
     {
+        "id": "rel-linda-mcmahon-founded-wwe",
+        "typeId": "founded",
+        "sourceEntityId": "person-linda-mcmahon",
+        "targetEntityId": "org-wwe",
+        "description": "Co-founded Titan Sports, later WWE, with Vince McMahon.",
+        "validFrom": "1980",
+        "endState": "unknown"
+    },
+    {
         "id": "rel-linda-mcmahon-holds-office-dept-education",
         "typeId": "holds_office",
         "sourceEntityId": "person-linda-mcmahon",
@@ -3119,6 +3599,38 @@
         "description": "Secretary of Education.",
         "validFrom": "2025-03-03",
         "endState": "ongoing"
+    },
+    {
+        "id": "rel-linda-mcmahon-holds-office-sba",
+        "typeId": "holds_office",
+        "sourceEntityId": "person-linda-mcmahon",
+        "targetEntityId": "org-sba",
+        "roleTitle": "SBA Administrator",
+        "description": "Administrator of the Small Business Administration in Trump's first term.",
+        "validFrom": "2017-02",
+        "validTo": "2019-04",
+        "endState": "ended"
+    },
+    {
+        "id": "rel-linda-mcmahon-leads-afpi",
+        "typeId": "leads",
+        "sourceEntityId": "person-linda-mcmahon",
+        "targetEntityId": "org-afpi",
+        "roleTitle": "Chair",
+        "description": "Founding chair of the America First Policy Institute.",
+        "validFrom": "2021",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-linda-mcmahon-leads-wwe",
+        "typeId": "leads",
+        "sourceEntityId": "person-linda-mcmahon",
+        "targetEntityId": "org-wwe",
+        "roleTitle": "CEO",
+        "description": "President and later CEO of WWE.",
+        "validFrom": "1980",
+        "validTo": "2009",
+        "endState": "ended"
     },
     {
         "id": "rel-linda-mcmahon-member-of-republican-party",
@@ -3213,6 +3725,16 @@
         "endState": "unknown"
     },
     {
+        "id": "rel-marc-andreessen-owns-narya-capital",
+        "typeId": "owns",
+        "sourceEntityId": "person-marc-andreessen",
+        "targetEntityId": "org-narya-capital",
+        "roleTitle": "Investor",
+        "description": "Financial backer of Narya Capital.",
+        "validFrom": "2019",
+        "endState": "ongoing"
+    },
+    {
         "id": "rel-marc-rowan-founded-apollo",
         "typeId": "founded",
         "sourceEntityId": "person-marc-rowan",
@@ -3248,6 +3770,16 @@
         "roleTitle": "Secretary of State",
         "description": "Secretary of State.",
         "validFrom": "2025-01-21",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-marco-rubio-holds-office-us-executive-office",
+        "typeId": "holds_office",
+        "sourceEntityId": "person-marco-rubio",
+        "targetEntityId": "org-us-executive-office",
+        "roleTitle": "Acting National Security Adviser",
+        "description": "Acting national security adviser after Mike Waltz.",
+        "validFrom": "2025-05",
         "endState": "ongoing"
     },
     {
@@ -3390,6 +3922,17 @@
         "targetEntityId": "org-republican-party",
         "description": "Republican Party member.",
         "endState": "ongoing"
+    },
+    {
+        "id": "rel-markwayne-mullin-us-house-member",
+        "typeId": "holds_office",
+        "sourceEntityId": "person-markwayne-mullin",
+        "targetEntityId": "org-us-house",
+        "roleTitle": "U.S. Representative",
+        "description": "U.S. representative from Oklahoma's 2nd district.",
+        "validFrom": "2013-01-03",
+        "validTo": "2023-01-03",
+        "endState": "ended"
     },
     {
         "id": "rel-marty-makary-holds-office-fda",
@@ -3637,6 +4180,17 @@
         "targetEntityId": "org-republican-party",
         "description": "Republican Party member.",
         "endState": "ongoing"
+    },
+    {
+        "id": "rel-mike-waltz-us-house-member",
+        "typeId": "holds_office",
+        "sourceEntityId": "person-mike-waltz",
+        "targetEntityId": "org-us-house",
+        "roleTitle": "U.S. Representative",
+        "description": "U.S. representative from Florida's 6th district.",
+        "validFrom": "2019-01-03",
+        "validTo": "2025-01-20",
+        "endState": "ended"
     },
     {
         "id": "rel-mikie-sherrill-holds-office-state-nj",
@@ -3914,6 +4468,36 @@
         "endState": "unknown"
     },
     {
+        "id": "rel-pam-bondi-board-member-kennedy-center",
+        "typeId": "board_member",
+        "sourceEntityId": "person-pam-bondi",
+        "targetEntityId": "org-kennedy-center",
+        "description": "Appointed to the Kennedy Center board of trustees.",
+        "validFrom": "2020",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-pam-bondi-employed-by-afpi",
+        "typeId": "employed_by",
+        "sourceEntityId": "person-pam-bondi",
+        "targetEntityId": "org-afpi",
+        "description": "Led the America First Policy Institute's legal arm.",
+        "validFrom": "2021",
+        "validTo": "2024",
+        "endState": "ended"
+    },
+    {
+        "id": "rel-pam-bondi-employed-by-ballard-partners",
+        "typeId": "employed_by",
+        "sourceEntityId": "person-pam-bondi",
+        "targetEntityId": "org-ballard-partners",
+        "roleTitle": "Partner",
+        "description": "Partner and lobbyist at Ballard Partners.",
+        "validFrom": "2019",
+        "validTo": "2024",
+        "endState": "ended"
+    },
+    {
         "id": "rel-pam-bondi-holds-office-dept-justice",
         "typeId": "holds_office",
         "sourceEntityId": "person-pam-bondi",
@@ -3922,6 +4506,17 @@
         "description": "Attorney General.",
         "validFrom": "2025-02-05",
         "validTo": "2026",
+        "endState": "ended"
+    },
+    {
+        "id": "rel-pam-bondi-holds-office-state-fl",
+        "typeId": "holds_office",
+        "sourceEntityId": "person-pam-bondi",
+        "targetEntityId": "org-state-fl",
+        "roleTitle": "Attorney General of Florida",
+        "description": "Attorney General of Florida, serving under Gov. Rick Scott.",
+        "validFrom": "2011-01",
+        "validTo": "2019-01",
         "endState": "ended"
     },
     {
@@ -4053,6 +4648,17 @@
         "endState": "ongoing"
     },
     {
+        "id": "rel-pete-hegseth-employed-by-fox-corp",
+        "typeId": "employed_by",
+        "sourceEntityId": "person-pete-hegseth",
+        "targetEntityId": "org-fox-corp",
+        "roleTitle": "Host",
+        "description": "Fox News contributor and co-host of Fox & Friends Weekend.",
+        "validFrom": "2014",
+        "validTo": "2024",
+        "endState": "ended"
+    },
+    {
         "id": "rel-pete-hegseth-holds-office-dept-war",
         "typeId": "holds_office",
         "sourceEntityId": "person-pete-hegseth",
@@ -4080,6 +4686,15 @@
         "endState": "unknown"
     },
     {
+        "id": "rel-peter-thiel-founded-mithril-capital",
+        "typeId": "founded",
+        "sourceEntityId": "person-peter-thiel",
+        "targetEntityId": "org-mithril-capital",
+        "description": "Co-founded the venture firm Mithril Capital.",
+        "validFrom": "2012",
+        "endState": "unknown"
+    },
+    {
         "id": "rel-peter-thiel-founded-palantir",
         "typeId": "founded",
         "sourceEntityId": "person-peter-thiel",
@@ -4087,6 +4702,26 @@
         "description": "Co-founded Palantir.",
         "validFrom": "2003",
         "endState": "unknown"
+    },
+    {
+        "id": "rel-peter-thiel-founded-paypal",
+        "typeId": "founded",
+        "sourceEntityId": "person-peter-thiel",
+        "targetEntityId": "org-paypal",
+        "description": "Co-founded Confinity, which became PayPal.",
+        "validFrom": "1998",
+        "endState": "unknown"
+    },
+    {
+        "id": "rel-peter-thiel-leads-paypal",
+        "typeId": "leads",
+        "sourceEntityId": "person-peter-thiel",
+        "targetEntityId": "org-paypal",
+        "roleTitle": "CEO",
+        "description": "Replaced Elon Musk as CEO of PayPal.",
+        "validFrom": "2000",
+        "validTo": "2002",
+        "endState": "ended"
     },
     {
         "id": "rel-peter-thiel-meta-board",
@@ -4097,6 +4732,16 @@
         "validFrom": "2005",
         "validTo": "2022",
         "endState": "ended"
+    },
+    {
+        "id": "rel-peter-thiel-owns-narya-capital",
+        "typeId": "owns",
+        "sourceEntityId": "person-peter-thiel",
+        "targetEntityId": "org-narya-capital",
+        "roleTitle": "Investor",
+        "description": "Financial backer of Narya Capital.",
+        "validFrom": "2019",
+        "endState": "ongoing"
     },
     {
         "id": "rel-phil-knight-founded-nike",
@@ -4154,6 +4799,17 @@
         "endState": "ongoing"
     },
     {
+        "id": "rel-reid-hoffman-employed-by-paypal",
+        "typeId": "employed_by",
+        "sourceEntityId": "person-reid-hoffman",
+        "targetEntityId": "org-paypal",
+        "roleTitle": "Executive Vice President",
+        "description": "Executive vice president at PayPal.",
+        "validFrom": "2000",
+        "validTo": "2002",
+        "endState": "ended"
+    },
+    {
         "id": "rel-reid-hoffman-founded-linkedin",
         "typeId": "founded",
         "sourceEntityId": "person-reid-hoffman",
@@ -4171,6 +4827,15 @@
         "validFrom": "2024",
         "validTo": "2024-12",
         "endState": "ended"
+    },
+    {
+        "id": "rel-rick-scott-appointed-keith-sonderling",
+        "typeId": "appointed",
+        "sourceEntityId": "person-rick-scott",
+        "targetEntityId": "person-keith-sonderling",
+        "description": "Appointed Sonderling to a Florida judicial nominating commission.",
+        "validFrom": "2012",
+        "endState": "unknown"
     },
     {
         "id": "rel-rick-scott-governor",
@@ -4249,6 +4914,17 @@
         "endState": "ongoing"
     },
     {
+        "id": "rel-robert-f-kennedy-jr-leads-kennedy-2024",
+        "typeId": "leads",
+        "sourceEntityId": "person-robert-f-kennedy-jr",
+        "targetEntityId": "org-kennedy-2024",
+        "roleTitle": "Candidate",
+        "description": "Candidate for president in 2024 before suspending his campaign.",
+        "validFrom": "2023-04",
+        "validTo": "2024-08",
+        "endState": "ended"
+    },
+    {
         "id": "rel-robert-mauch-leads",
         "typeId": "leads",
         "sourceEntityId": "person-robert-mauch",
@@ -4276,6 +4952,17 @@
         "description": "Governor of Florida. Leaves office in January 2027.",
         "validFrom": "2019-01-08",
         "validTo": "2027-01",
+        "endState": "ended"
+    },
+    {
+        "id": "rel-ron-desantis-leads-desantis-2024",
+        "typeId": "leads",
+        "sourceEntityId": "person-ron-desantis",
+        "targetEntityId": "org-desantis-2024",
+        "roleTitle": "Candidate",
+        "description": "Candidate in the 2024 Republican presidential primaries.",
+        "validFrom": "2023-05",
+        "validTo": "2024-01",
         "endState": "ended"
     },
     {
@@ -4371,6 +5058,26 @@
         "endState": "unknown"
     },
     {
+        "id": "rel-russ-vought-board-member-america-first-legal",
+        "typeId": "board_member",
+        "sourceEntityId": "person-russ-vought",
+        "targetEntityId": "org-america-first-legal",
+        "roleTitle": "Treasurer",
+        "description": "Treasurer of America First Legal.",
+        "validFrom": "2021",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-russ-vought-employed-by-heritage-foundation",
+        "typeId": "employed_by",
+        "sourceEntityId": "person-russ-vought",
+        "targetEntityId": "org-heritage-foundation",
+        "description": "Co-founder and political director of Heritage Action, the Heritage Foundation's lobbying arm.",
+        "validFrom": "2010",
+        "validTo": "2011",
+        "endState": "ended"
+    },
+    {
         "id": "rel-russ-vought-holds-office-omb",
         "typeId": "holds_office",
         "sourceEntityId": "person-russ-vought",
@@ -4448,6 +5155,15 @@
         "endState": "ended"
     },
     {
+        "id": "rel-scott-bessent-founded-key-square",
+        "typeId": "founded",
+        "sourceEntityId": "person-scott-bessent",
+        "targetEntityId": "org-key-square",
+        "description": "Founded the hedge fund Key Square Group.",
+        "validFrom": "2015",
+        "endState": "unknown"
+    },
+    {
         "id": "rel-scott-bessent-holds-office-dept-treasury",
         "typeId": "holds_office",
         "sourceEntityId": "person-scott-bessent",
@@ -4456,6 +5172,27 @@
         "description": "Secretary of the Treasury.",
         "validFrom": "2025-01-28",
         "endState": "ongoing"
+    },
+    {
+        "id": "rel-scott-bessent-leads-key-square",
+        "typeId": "leads",
+        "sourceEntityId": "person-scott-bessent",
+        "targetEntityId": "org-key-square",
+        "roleTitle": "CEO",
+        "description": "Ran Key Square Group until joining the Cabinet.",
+        "validFrom": "2015",
+        "validTo": "2025",
+        "endState": "ended"
+    },
+    {
+        "id": "rel-scott-turner-employed-by-denver-broncos",
+        "typeId": "employed_by",
+        "sourceEntityId": "person-scott-turner",
+        "targetEntityId": "org-denver-broncos",
+        "description": "Played cornerback for the Denver Broncos.",
+        "validFrom": "2003",
+        "validTo": "2003",
+        "endState": "ended"
     },
     {
         "id": "rel-scott-turner-holds-office-dept-hud",
@@ -4476,6 +5213,16 @@
         "endState": "ongoing"
     },
     {
+        "id": "rel-sean-duffy-employed-by-fox-corp",
+        "typeId": "employed_by",
+        "sourceEntityId": "person-sean-duffy",
+        "targetEntityId": "org-fox-corp",
+        "description": "Co-host of The Bottom Line on Fox Business.",
+        "validFrom": "2023",
+        "validTo": "2024",
+        "endState": "ended"
+    },
+    {
         "id": "rel-sean-duffy-holds-office-dept-transportation",
         "typeId": "holds_office",
         "sourceEntityId": "person-sean-duffy",
@@ -4492,6 +5239,17 @@
         "targetEntityId": "org-republican-party",
         "description": "Republican Party member.",
         "endState": "ongoing"
+    },
+    {
+        "id": "rel-sean-duffy-us-house-member",
+        "typeId": "holds_office",
+        "sourceEntityId": "person-sean-duffy",
+        "targetEntityId": "org-us-house",
+        "roleTitle": "U.S. Representative",
+        "description": "U.S. representative from Wisconsin's 7th district.",
+        "validFrom": "2011-01-03",
+        "validTo": "2019-09-23",
+        "endState": "ended"
     },
     {
         "id": "rel-sean-hannity-advises-donald-trump",
@@ -4581,6 +5339,15 @@
         "endState": "ongoing"
     },
     {
+        "id": "rel-soros-fund-owns-cadre",
+        "typeId": "owns",
+        "sourceEntityId": "org-soros-fund",
+        "targetEntityId": "org-cadre",
+        "description": "Financed Jared and Josh Kushner's startup Cadre.",
+        "validFrom": "2015",
+        "endState": "ongoing"
+    },
+    {
         "id": "rel-spacex-owns-xai",
         "typeId": "owns",
         "sourceEntityId": "org-spacex",
@@ -4598,6 +5365,15 @@
         "description": "Chief executive of UnitedHealth Group.",
         "validFrom": "2025-05-13",
         "endState": "ongoing"
+    },
+    {
+        "id": "rel-stephen-miller-founded-america-first-legal",
+        "typeId": "founded",
+        "sourceEntityId": "person-stephen-miller",
+        "targetEntityId": "org-america-first-legal",
+        "description": "Co-founded America First Legal.",
+        "validFrom": "2021",
+        "endState": "unknown"
     },
     {
         "id": "rel-stephen-miller-holds-office-us-executive-office",
@@ -4656,6 +5432,15 @@
         "endState": "ongoing"
     },
     {
+        "id": "rel-steve-witkoff-associate-len-blavatnik",
+        "typeId": "associate",
+        "sourceEntityId": "person-steve-witkoff",
+        "targetEntityId": "person-len-blavatnik",
+        "description": "Partners in the Ocean Terrace development in Miami Beach.",
+        "validFrom": "2025",
+        "endState": "unknown"
+    },
+    {
         "id": "rel-steve-witkoff-founded-world-liberty-financial",
         "typeId": "founded",
         "sourceEntityId": "person-steve-witkoff",
@@ -4673,6 +5458,17 @@
         "description": "Special Envoy.",
         "validFrom": "2025-01-20",
         "endState": "ongoing"
+    },
+    {
+        "id": "rel-steve-witkoff-leads-trump-vance-inaugural",
+        "typeId": "leads",
+        "sourceEntityId": "person-steve-witkoff",
+        "targetEntityId": "org-trump-vance-inaugural",
+        "roleTitle": "Co-chair",
+        "description": "Co-chair of the 2025 inaugural committee.",
+        "validFrom": "2024-11",
+        "validTo": "2025-01",
+        "endState": "ended"
     },
     {
         "id": "rel-steve-witkoff-member-of-board-of-peace",
@@ -4715,6 +5511,16 @@
         "endState": "ongoing"
     },
     {
+        "id": "rel-susie-wiles-employed-by-ballard-partners",
+        "typeId": "employed_by",
+        "sourceEntityId": "person-susie-wiles",
+        "targetEntityId": "org-ballard-partners",
+        "description": "Lobbyist at Ballard Partners.",
+        "validFrom": "2016",
+        "validTo": "2019",
+        "endState": "ended"
+    },
+    {
         "id": "rel-susie-wiles-holds-office-us-executive-office",
         "typeId": "holds_office",
         "sourceEntityId": "person-susie-wiles",
@@ -4731,6 +5537,28 @@
         "targetEntityId": "org-republican-party",
         "description": "Republican Party member.",
         "endState": "ongoing"
+    },
+    {
+        "id": "rel-susie-wiles-worked-for-rick-scott",
+        "typeId": "worked_for",
+        "sourceEntityId": "person-susie-wiles",
+        "targetEntityId": "person-rick-scott",
+        "roleTitle": "Campaign manager",
+        "description": "Managed Rick Scott's 2010 campaign for governor of Florida.",
+        "validFrom": "2010",
+        "validTo": "2010",
+        "endState": "ended"
+    },
+    {
+        "id": "rel-susie-wiles-worked-for-ron-desantis",
+        "typeId": "worked_for",
+        "sourceEntityId": "person-susie-wiles",
+        "targetEntityId": "person-ron-desantis",
+        "roleTitle": "Campaign chair",
+        "description": "Chaired DeSantis's 2018 campaign for governor of Florida.",
+        "validFrom": "2018",
+        "validTo": "2018",
+        "endState": "ended"
     },
     {
         "id": "rel-suzanne-clark-leads-us-chamber",
@@ -4941,6 +5769,16 @@
         "endState": "ongoing"
     },
     {
+        "id": "rel-timothy-mellon-donated-to-kennedy-2024",
+        "typeId": "donated_to",
+        "sourceEntityId": "person-timothy-mellon",
+        "targetEntityId": "org-kennedy-2024",
+        "description": "Largest single donor to Kennedy's 2024 effort.",
+        "validFrom": "2023",
+        "validTo": "2024",
+        "endState": "ended"
+    },
+    {
         "id": "rel-timothy-mellon-donated-to-maga-inc",
         "typeId": "donated_to",
         "sourceEntityId": "person-timothy-mellon",
@@ -5043,6 +5881,16 @@
         "description": "Represents a Minnesota district in the House.",
         "validFrom": "2015-01-03",
         "endState": "ongoing"
+    },
+    {
+        "id": "rel-tom-homan-employed-by-fox-corp",
+        "typeId": "employed_by",
+        "sourceEntityId": "person-tom-homan",
+        "targetEntityId": "org-fox-corp",
+        "description": "Fox News commentator after leaving ICE.",
+        "validFrom": "2018",
+        "validTo": "2024",
+        "endState": "ended"
     },
     {
         "id": "rel-tom-homan-holds-office-dept-dhs",
@@ -5516,6 +6364,17 @@
         "targetEntityId": "org-republican-party",
         "description": "Republican Party member.",
         "endState": "ongoing"
+    },
+    {
+        "id": "rel-tulsi-gabbard-us-house-member",
+        "typeId": "holds_office",
+        "sourceEntityId": "person-tulsi-gabbard",
+        "targetEntityId": "org-us-house",
+        "roleTitle": "U.S. Representative",
+        "description": "U.S. representative from Hawaii's 2nd district.",
+        "validFrom": "2013-01-03",
+        "validTo": "2021-01-03",
+        "endState": "ended"
     },
     {
         "id": "rel-walton-leads-walmart",

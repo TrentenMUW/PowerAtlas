@@ -3279,5 +3279,117 @@
         "url": "https://en.wikipedia.org/wiki/Paul_S._Atkins",
         "accessedAt": "2026-12-19T01:45:00Z",
         "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-ballard-partners",
+        "title": "Ballard Partners — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ballard_Partners",
+        "accessedAt": "2026-12-19T01:45:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-paypal",
+        "title": "PayPal — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/PayPal",
+        "accessedAt": "2026-12-19T01:45:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-america-first-policy-institute",
+        "title": "America First Policy Institute — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/America_First_Policy_Institute",
+        "accessedAt": "2026-12-19T01:45:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-america-first-legal",
+        "title": "America First Legal — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/America_First_Legal",
+        "accessedAt": "2026-12-19T01:45:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-wwe",
+        "title": "WWE — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/WWE",
+        "accessedAt": "2026-12-19T01:45:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-mithril-capital",
+        "title": "Mithril Capital — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mithril_Capital",
+        "accessedAt": "2026-12-19T01:45:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-robert-f-kennedy-jr-2024-presidential-campaign",
+        "title": "Robert F. Kennedy Jr. 2024 presidential campaign — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Robert_F._Kennedy_Jr._2024_presidential_campaign",
+        "accessedAt": "2026-12-19T01:45:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-ron-desantis-2024-presidential-campaign",
+        "title": "Ron DeSantis 2024 presidential campaign — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ron_DeSantis_2024_presidential_campaign",
+        "accessedAt": "2026-12-19T01:45:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-publicsquare",
+        "title": "PublicSquare — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/PublicSquare",
+        "accessedAt": "2026-12-19T01:45:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-stephen-miller-political-advisor",
+        "title": "Stephen Miller (political advisor) — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Stephen_Miller_(political_advisor)",
+        "accessedAt": "2026-12-19T01:45:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-russell-vought",
+        "title": "Russell Vought — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Russell_Vought",
+        "accessedAt": "2026-12-19T01:45:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-jay-clayton-attorney",
+        "title": "Jay Clayton (attorney) — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jay_Clayton_(attorney)",
+        "accessedAt": "2026-12-19T01:45:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-doug-collins-politician",
+        "title": "Doug Collins (politician) — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Doug_Collins_(politician)",
+        "accessedAt": "2026-12-19T01:45:00Z",
+        "sourceType": "encyclopedia"
+    },
+    {
+        "id": "src-wiki-kevin-warsh",
+        "title": "Kevin Warsh — Wikipedia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kevin_Warsh",
+        "accessedAt": "2026-12-19T01:45:00Z",
+        "sourceType": "encyclopedia"
     }
 ]

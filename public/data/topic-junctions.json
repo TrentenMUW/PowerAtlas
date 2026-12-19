@@ -30,6 +30,11 @@
         "relationshipId": "rel-access-industries-owns-warner-music-group"
     },
     {
+        "id": "rel-alex-padilla-worked-for-gavin-newsom:topic:elections",
+        "topicId": "elections",
+        "relationshipId": "rel-alex-padilla-worked-for-gavin-newsom"
+    },
+    {
         "id": "rel-alexandr-wang-employed-by-meta:topic:ai",
         "topicId": "ai",
         "relationshipId": "rel-alexandr-wang-employed-by-meta"
@@ -130,6 +135,16 @@
         "relationshipId": "rel-dustin-moskovitz-donated-to-future-forward"
     },
     {
+        "id": "rel-elon-musk-donated-to-desantis-2024:topic:elections",
+        "topicId": "elections",
+        "relationshipId": "rel-elon-musk-donated-to-desantis-2024"
+    },
+    {
+        "id": "rel-howard-lutnick-donated-to-congressional-leadership-fund:topic:elections",
+        "topicId": "elections",
+        "relationshipId": "rel-howard-lutnick-donated-to-congressional-leadership-fund"
+    },
+    {
         "id": "rel-jeff-yass-donated-to-club-for-growth:topic:elections",
         "topicId": "elections",
         "relationshipId": "rel-jeff-yass-donated-to-club-for-growth"
@@ -155,6 +170,11 @@
         "relationshipId": "rel-joe-rogan-endorsed-donald-trump"
     },
     {
+        "id": "rel-ken-fisher-donated-to-kennedy-2024:topic:elections",
+        "topicId": "elections",
+        "relationshipId": "rel-ken-fisher-donated-to-kennedy-2024"
+    },
+    {
         "id": "rel-ken-griffin-donated-to-congressional-leadership-fund:topic:elections",
         "topicId": "elections",
         "relationshipId": "rel-ken-griffin-donated-to-congressional-leadership-fund"
@@ -173,6 +193,16 @@
         "id": "rel-koch-funds-afp:topic:elections",
         "topicId": "elections",
         "relationshipId": "rel-koch-funds-afp"
+    },
+    {
+        "id": "rel-lara-trump-employed-by-fox-corp:topic:media",
+        "topicId": "media",
+        "relationshipId": "rel-lara-trump-employed-by-fox-corp"
+    },
+    {
+        "id": "rel-lara-trump-endorsed-ted-budd:topic:elections",
+        "topicId": "elections",
+        "relationshipId": "rel-lara-trump-endorsed-ted-budd"
     },
     {
         "id": "rel-len-blavatnik-donated-to-senate-leadership-fund:topic:elections",
@@ -310,9 +340,24 @@
         "relationshipId": "rel-paul-singer-donated-to-senate-leadership-fund"
     },
     {
+        "id": "rel-pete-hegseth-employed-by-fox-corp:topic:media",
+        "topicId": "media",
+        "relationshipId": "rel-pete-hegseth-employed-by-fox-corp"
+    },
+    {
         "id": "rel-richard-uihlein-donated-to-restoration-pac:topic:elections",
         "topicId": "elections",
         "relationshipId": "rel-richard-uihlein-donated-to-restoration-pac"
+    },
+    {
+        "id": "rel-robert-f-kennedy-jr-leads-kennedy-2024:topic:elections",
+        "topicId": "elections",
+        "relationshipId": "rel-robert-f-kennedy-jr-leads-kennedy-2024"
+    },
+    {
+        "id": "rel-ron-desantis-leads-desantis-2024:topic:elections",
+        "topicId": "elections",
+        "relationshipId": "rel-ron-desantis-leads-desantis-2024"
     },
     {
         "id": "rel-sam-altman-founded-openai:topic:ai",
@@ -323,6 +368,11 @@
         "id": "rel-sam-altman-leads-openai:topic:ai",
         "topicId": "ai",
         "relationshipId": "rel-sam-altman-leads-openai"
+    },
+    {
+        "id": "rel-sean-duffy-employed-by-fox-corp:topic:media",
+        "topicId": "media",
+        "relationshipId": "rel-sean-duffy-employed-by-fox-corp"
     },
     {
         "id": "rel-sean-hannity-employed-by-fox-corp:topic:media",
@@ -345,9 +395,29 @@
         "relationshipId": "rel-spacex-owns-xai"
     },
     {
+        "id": "rel-susie-wiles-worked-for-rick-scott:topic:elections",
+        "topicId": "elections",
+        "relationshipId": "rel-susie-wiles-worked-for-rick-scott"
+    },
+    {
+        "id": "rel-susie-wiles-worked-for-ron-desantis:topic:elections",
+        "topicId": "elections",
+        "relationshipId": "rel-susie-wiles-worked-for-ron-desantis"
+    },
+    {
+        "id": "rel-timothy-mellon-donated-to-kennedy-2024:topic:elections",
+        "topicId": "elections",
+        "relationshipId": "rel-timothy-mellon-donated-to-kennedy-2024"
+    },
+    {
         "id": "rel-timothy-mellon-donated-to-maga-inc:topic:elections",
         "topicId": "elections",
         "relationshipId": "rel-timothy-mellon-donated-to-maga-inc"
+    },
+    {
+        "id": "rel-tom-homan-employed-by-fox-corp:topic:media",
+        "topicId": "media",
+        "relationshipId": "rel-tom-homan-employed-by-fox-corp"
     },
     {
         "id": "rel-tom-steyer-endorsed-xavier-becerra:topic:elections",

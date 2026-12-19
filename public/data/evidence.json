@@ -1,5 +1,29 @@
 [
     {
+        "id": "evidence:rev:entity:org-1789-capital:1:1",
+        "revisionId": "rev:entity:org-1789-capital:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-donald-trump-jr",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:organization:org-1789-capital:1:1",
+        "revisionId": "rev:organization:org-1789-capital:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-donald-trump-jr",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:entityCategory:org-1789-capital:category:organization:1:1",
+        "revisionId": "rev:entityCategory:org-1789-capital:category:organization:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-donald-trump-jr",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
+    },
+    {
         "id": "evidence:rev:entity:org-access-industries:1:1",
         "revisionId": "rev:entity:org-access-industries:1",
         "fieldPath": "/",
@@ -84,6 +108,30 @@
         "revisionId": "rev:entityCategory:org-afl-cio:category:organization:1",
         "fieldPath": "/",
         "sourceId": "src-wiki-afl–cio",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:entity:org-afpi:1:1",
+        "revisionId": "rev:entity:org-afpi:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-america-first-policy-institute",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:organization:org-afpi:1:1",
+        "revisionId": "rev:organization:org-afpi:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-america-first-policy-institute",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:entityCategory:org-afpi:category:organization:1:1",
+        "revisionId": "rev:entityCategory:org-afpi:category:organization:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-america-first-policy-institute",
         "supportType": "supports",
         "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
     },
@@ -226,6 +274,30 @@
         "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
     },
     {
+        "id": "evidence:rev:entity:org-america-first-legal:1:1",
+        "revisionId": "rev:entity:org-america-first-legal:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-america-first-legal",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:organization:org-america-first-legal:1:1",
+        "revisionId": "rev:organization:org-america-first-legal:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-america-first-legal",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:entityCategory:org-america-first-legal:category:organization:1:1",
+        "revisionId": "rev:entityCategory:org-america-first-legal:category:organization:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-america-first-legal",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
+    },
+    {
         "id": "evidence:rev:entity:org-america-pac:1:1",
         "revisionId": "rev:entity:org-america-pac:1",
         "fieldPath": "/",
@@ -246,6 +318,30 @@
         "revisionId": "rev:entityCategory:org-america-pac:category:organization:1",
         "fieldPath": "/",
         "sourceId": "src-wiki-america-pac",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:entity:org-american-bitcoin:1:1",
+        "revisionId": "rev:entity:org-american-bitcoin:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-eric-trump",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:organization:org-american-bitcoin:1:1",
+        "revisionId": "rev:organization:org-american-bitcoin:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-eric-trump",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:entityCategory:org-american-bitcoin:category:organization:1:1",
+        "revisionId": "rev:entityCategory:org-american-bitcoin:category:organization:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-eric-trump",
         "supportType": "supports",
         "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
     },
@@ -475,6 +571,30 @@
         "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
     },
     {
+        "id": "evidence:rev:entity:org-ballard-partners:1:1",
+        "revisionId": "rev:entity:org-ballard-partners:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-ballard-partners",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:organization:org-ballard-partners:1:1",
+        "revisionId": "rev:organization:org-ballard-partners:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-ballard-partners",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:entityCategory:org-ballard-partners:category:organization:1:1",
+        "revisionId": "rev:entityCategory:org-ballard-partners:category:organization:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-ballard-partners",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
+    },
+    {
         "id": "evidence:rev:entity:org-baltimore-orioles:1:1",
         "revisionId": "rev:entity:org-baltimore-orioles:1",
         "fieldPath": "/",
@@ -696,6 +816,30 @@
         "revisionId": "rev:entityCategory:org-bridgewater:category:organization:1",
         "fieldPath": "/",
         "sourceId": "src-wiki-bridgewater-associates",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:entity:org-cadre:1:1",
+        "revisionId": "rev:entity:org-cadre:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-jared-kushner",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:organization:org-cadre:1:1",
+        "revisionId": "rev:organization:org-cadre:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-jared-kushner",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:entityCategory:org-cadre:category:organization:1:1",
+        "revisionId": "rev:entityCategory:org-cadre:category:organization:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-jared-kushner",
         "supportType": "supports",
         "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
     },
@@ -1753,6 +1897,30 @@
         "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
     },
     {
+        "id": "evidence:rev:entity:org-desantis-2024:1:1",
+        "revisionId": "rev:entity:org-desantis-2024:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-ron-desantis-2024-presidential-campaign",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:organization:org-desantis-2024:1:1",
+        "revisionId": "rev:organization:org-desantis-2024:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-ron-desantis-2024-presidential-campaign",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:entityCategory:org-desantis-2024:category:organization:1:1",
+        "revisionId": "rev:entityCategory:org-desantis-2024:category:organization:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-ron-desantis-2024-presidential-campaign",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
+    },
+    {
         "id": "evidence:rev:entity:org-disney:1:1",
         "revisionId": "rev:entity:org-disney:1",
         "fieldPath": "/",
@@ -1869,6 +2037,30 @@
         "revisionId": "rev:entityCategory:org-epa:category:organization:1",
         "fieldPath": "/",
         "sourceId": "src-wiki-united-states-environmental-protection-agency",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:entity:org-executive-branch-club:1:1",
+        "revisionId": "rev:entity:org-executive-branch-club:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-donald-trump-jr",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:organization:org-executive-branch-club:1:1",
+        "revisionId": "rev:organization:org-executive-branch-club:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-donald-trump-jr",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:entityCategory:org-executive-branch-club:category:organization:1:1",
+        "revisionId": "rev:entityCategory:org-executive-branch-club:category:organization:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-donald-trump-jr",
         "supportType": "supports",
         "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
     },
@@ -2443,6 +2635,30 @@
         "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
     },
     {
+        "id": "evidence:rev:entity:org-kennedy-2024:1:1",
+        "revisionId": "rev:entity:org-kennedy-2024:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-robert-f-kennedy-jr-2024-presidential-campaign",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:organization:org-kennedy-2024:1:1",
+        "revisionId": "rev:organization:org-kennedy-2024:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-robert-f-kennedy-jr-2024-presidential-campaign",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:entityCategory:org-kennedy-2024:category:organization:1:1",
+        "revisionId": "rev:entityCategory:org-kennedy-2024:category:organization:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-robert-f-kennedy-jr-2024-presidential-campaign",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
+    },
+    {
         "id": "evidence:rev:entity:org-kennedy-center:1:1",
         "revisionId": "rev:entity:org-kennedy-center:1",
         "fieldPath": "/",
@@ -2463,6 +2679,30 @@
         "revisionId": "rev:entityCategory:org-kennedy-center:category:organization:1",
         "fieldPath": "/",
         "sourceId": "src-wiki-kennedy-center",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:entity:org-key-square:1:1",
+        "revisionId": "rev:entity:org-key-square:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-scott-bessent",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:organization:org-key-square:1:1",
+        "revisionId": "rev:organization:org-key-square:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-scott-bessent",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:entityCategory:org-key-square:category:organization:1:1",
+        "revisionId": "rev:entityCategory:org-key-square:category:organization:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-scott-bessent",
         "supportType": "supports",
         "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
     },
@@ -2837,6 +3077,30 @@
         "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
     },
     {
+        "id": "evidence:rev:entity:org-mithril-capital:1:1",
+        "revisionId": "rev:entity:org-mithril-capital:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-mithril-capital",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:organization:org-mithril-capital:1:1",
+        "revisionId": "rev:organization:org-mithril-capital:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-mithril-capital",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:entityCategory:org-mithril-capital:category:organization:1:1",
+        "revisionId": "rev:entityCategory:org-mithril-capital:category:organization:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-mithril-capital",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
+    },
+    {
         "id": "evidence:rev:entity:org-morgan-stanley:1:1",
         "revisionId": "rev:entity:org-morgan-stanley:1",
         "fieldPath": "/",
@@ -2857,6 +3121,30 @@
         "revisionId": "rev:entityCategory:org-morgan-stanley:category:organization:1",
         "fieldPath": "/",
         "sourceId": "src-wiki-morgan-stanley",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:entity:org-narya-capital:1:1",
+        "revisionId": "rev:entity:org-narya-capital:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-jd-vance",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:organization:org-narya-capital:1:1",
+        "revisionId": "rev:organization:org-narya-capital:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-jd-vance",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:entityCategory:org-narya-capital:category:organization:1:1",
+        "revisionId": "rev:entityCategory:org-narya-capital:category:organization:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-jd-vance",
         "supportType": "supports",
         "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
     },
@@ -3245,6 +3533,30 @@
         "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
     },
     {
+        "id": "evidence:rev:entity:org-paypal:1:1",
+        "revisionId": "rev:entity:org-paypal:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-paypal",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:organization:org-paypal:1:1",
+        "revisionId": "rev:organization:org-paypal:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-paypal",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:entityCategory:org-paypal:category:organization:1:1",
+        "revisionId": "rev:entityCategory:org-paypal:category:organization:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-paypal",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
+    },
+    {
         "id": "evidence:rev:entity:org-pershing-square:1:1",
         "revisionId": "rev:entity:org-pershing-square:1",
         "fieldPath": "/",
@@ -3265,6 +3577,30 @@
         "revisionId": "rev:entityCategory:org-pershing-square:category:organization:1",
         "fieldPath": "/",
         "sourceId": "src-wiki-pershing-square-capital-management",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:entity:org-publicsquare:1:1",
+        "revisionId": "rev:entity:org-publicsquare:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-publicsquare",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:organization:org-publicsquare:1:1",
+        "revisionId": "rev:organization:org-publicsquare:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-publicsquare",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:entityCategory:org-publicsquare:category:organization:1:1",
+        "revisionId": "rev:entityCategory:org-publicsquare:category:organization:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-publicsquare",
         "supportType": "supports",
         "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
     },
@@ -3497,6 +3833,14 @@
         "revisionId": "rev:entityCategory:org-soros-fund:category:organization:1",
         "fieldPath": "/",
         "sourceId": "src-wiki-soros-fund-management",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:relationship:rel-soros-fund-owns-cadre:1:1",
+        "revisionId": "rev:relationship:rel-soros-fund-owns-cadre:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-jared-kushner",
         "supportType": "supports",
         "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
     },
@@ -4751,6 +5095,30 @@
         "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
     },
     {
+        "id": "evidence:rev:entity:org-wwe:1:1",
+        "revisionId": "rev:entity:org-wwe:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-wwe",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:organization:org-wwe:1:1",
+        "revisionId": "rev:organization:org-wwe:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-wwe",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:entityCategory:org-wwe:category:organization:1:1",
+        "revisionId": "rev:entityCategory:org-wwe:category:organization:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-wwe",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
+    },
+    {
         "id": "evidence:rev:entity:org-x-corp:1:1",
         "revisionId": "rev:entity:org-x-corp:1",
         "fieldPath": "/",
@@ -5099,6 +5467,22 @@
         "revisionId": "rev:relationship:rel-alex-padilla-party:1",
         "fieldPath": "/",
         "sourceId": "src-wiki-alex-padilla",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:relationship:rel-alex-padilla-worked-for-gavin-newsom:1:1",
+        "revisionId": "rev:relationship:rel-alex-padilla-worked-for-gavin-newsom:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-gavin-newsom",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:topicJunction:rel-alex-padilla-worked-for-gavin-newsom:topic:elections:1:1",
+        "revisionId": "rev:topicJunction:rel-alex-padilla-worked-for-gavin-newsom:topic:elections:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-gavin-newsom",
         "supportType": "supports",
         "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
     },
@@ -6015,6 +6399,14 @@
         "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
     },
     {
+        "id": "evidence:rev:relationship:rel-brett-kavanaugh-associate-neil-gorsuch:1:1",
+        "revisionId": "rev:relationship:rel-brett-kavanaugh-associate-neil-gorsuch:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-brett-kavanaugh",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
+    },
+    {
         "id": "evidence:rev:entity:person-brian-armstrong:1:1",
         "revisionId": "rev:entity:person-brian-armstrong:1",
         "fieldPath": "/",
@@ -6123,6 +6515,14 @@
         "revisionId": "rev:relationship:rel-brian-kemp-member-of-republican-party:1",
         "fieldPath": "/",
         "sourceId": "src-wiki-brian-kemp",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:relationship:rel-brian-kemp-appointed-kelly-loeffler:1:1",
+        "revisionId": "rev:relationship:rel-brian-kemp-appointed-kelly-loeffler:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-kelly-loeffler",
         "supportType": "supports",
         "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
     },
@@ -6369,6 +6769,22 @@
     {
         "id": "evidence:rev:relationship:rel-brooke-rollins-member-of-republican-party:1:1",
         "revisionId": "rev:relationship:rel-brooke-rollins-member-of-republican-party:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-brooke-rollins",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:relationship:rel-brooke-rollins-founded-afpi:1:1",
+        "revisionId": "rev:relationship:rel-brooke-rollins-founded-afpi:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-brooke-rollins",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:relationship:rel-brooke-rollins-leads-afpi:1:1",
+        "revisionId": "rev:relationship:rel-brooke-rollins-leads-afpi:1",
         "fieldPath": "/",
         "sourceId": "src-wiki-brooke-rollins",
         "supportType": "supports",
@@ -7375,6 +7791,30 @@
         "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
     },
     {
+        "id": "evidence:rev:relationship:rel-david-sacks-employed-by-paypal:1:1",
+        "revisionId": "rev:relationship:rel-david-sacks-employed-by-paypal:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-david-sacks",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:relationship:rel-david-sacks-associate-peter-thiel:1:1",
+        "revisionId": "rev:relationship:rel-david-sacks-associate-peter-thiel:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-david-sacks",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:relationship:rel-david-sacks-founded-executive-branch-club:1:1",
+        "revisionId": "rev:relationship:rel-david-sacks-founded-executive-branch-club:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-donald-trump-jr",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
+    },
+    {
         "id": "evidence:rev:entity:person-david-solomon:1:1",
         "revisionId": "rev:entity:person-david-solomon:1",
         "fieldPath": "/",
@@ -7625,6 +8065,46 @@
     {
         "id": "evidence:rev:relationship:rel-donald-trump-jr-leads-trump-organization:1:1",
         "revisionId": "rev:relationship:rel-donald-trump-jr-leads-trump-organization:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-donald-trump-jr",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:relationship:rel-donald-trump-jr-family-eric-trump:1:1",
+        "revisionId": "rev:relationship:rel-donald-trump-jr-family-eric-trump:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-donald-trump-jr",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:relationship:rel-donald-trump-jr-family-ivanka-trump:1:1",
+        "revisionId": "rev:relationship:rel-donald-trump-jr-family-ivanka-trump:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-donald-trump-jr",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:relationship:rel-donald-trump-jr-employed-by-1789-capital:1:1",
+        "revisionId": "rev:relationship:rel-donald-trump-jr-employed-by-1789-capital:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-donald-trump-jr",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:relationship:rel-donald-trump-jr-board-member-publicsquare:1:1",
+        "revisionId": "rev:relationship:rel-donald-trump-jr-board-member-publicsquare:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-donald-trump-jr",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:relationship:rel-donald-trump-jr-founded-executive-branch-club:1:1",
+        "revisionId": "rev:relationship:rel-donald-trump-jr-founded-executive-branch-club:1",
         "fieldPath": "/",
         "sourceId": "src-wiki-donald-trump-jr",
         "supportType": "supports",
@@ -8223,6 +8703,14 @@
         "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
     },
     {
+        "id": "evidence:rev:relationship:rel-doug-burgum-employed-by-microsoft:1:1",
+        "revisionId": "rev:relationship:rel-doug-burgum-employed-by-microsoft:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-doug-burgum",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
+    },
+    {
         "id": "evidence:rev:entity:person-doug-collins:1:1",
         "revisionId": "rev:entity:person-doug-collins:1",
         "fieldPath": "/",
@@ -8275,6 +8763,14 @@
         "revisionId": "rev:relationship:rel-doug-collins-member-of-republican-party:1",
         "fieldPath": "/",
         "sourceId": "src-wiki-doug-collins",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:relationship:rel-doug-collins-us-house-member:1:1",
+        "revisionId": "rev:relationship:rel-doug-collins-us-house-member:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-doug-collins-politician",
         "supportType": "supports",
         "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
     },
@@ -8697,6 +9193,54 @@
         "explanation": "Auto-approved for testing (guess); not reviewed by a person."
     },
     {
+        "id": "evidence:rev:relationship:rel-elon-musk-founded-paypal:1:1",
+        "revisionId": "rev:relationship:rel-elon-musk-founded-paypal:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-elon-musk",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:relationship:rel-elon-musk-leads-paypal:1:1",
+        "revisionId": "rev:relationship:rel-elon-musk-leads-paypal:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-elon-musk",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:relationship:rel-elon-musk-founded-openai:1:1",
+        "revisionId": "rev:relationship:rel-elon-musk-founded-openai:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-elon-musk",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:relationship:rel-elon-musk-board-member-openai:1:1",
+        "revisionId": "rev:relationship:rel-elon-musk-board-member-openai:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-elon-musk",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:relationship:rel-elon-musk-donated-to-desantis-2024:1:1",
+        "revisionId": "rev:relationship:rel-elon-musk-donated-to-desantis-2024:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-elon-musk",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:topicJunction:rel-elon-musk-donated-to-desantis-2024:topic:elections:1:1",
+        "revisionId": "rev:topicJunction:rel-elon-musk-donated-to-desantis-2024:topic:elections:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-elon-musk",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
+    },
+    {
         "id": "evidence:rev:statement:stmt-musk-endorses-trump-2024:1:1",
         "revisionId": "rev:statement:stmt-musk-endorses-trump-2024:1",
         "fieldPath": "/",
@@ -8761,6 +9305,14 @@
         "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
     },
     {
+        "id": "evidence:rev:relationship:rel-eric-schmidt-owns-narya-capital:1:1",
+        "revisionId": "rev:relationship:rel-eric-schmidt-owns-narya-capital:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-jd-vance",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
+    },
+    {
         "id": "evidence:rev:entity:person-eric-trump:1:1",
         "revisionId": "rev:entity:person-eric-trump:1",
         "fieldPath": "/",
@@ -8803,6 +9355,30 @@
     {
         "id": "evidence:rev:relationship:rel-eric-trump-leads-trump-organization:1:1",
         "revisionId": "rev:relationship:rel-eric-trump-leads-trump-organization:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-eric-trump",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:relationship:rel-eric-trump-family-ivanka-trump:1:1",
+        "revisionId": "rev:relationship:rel-eric-trump-family-ivanka-trump:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-eric-trump",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:relationship:rel-eric-trump-owns-american-bitcoin:1:1",
+        "revisionId": "rev:relationship:rel-eric-trump-owns-american-bitcoin:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-eric-trump",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:relationship:rel-eric-trump-owns-world-liberty-financial:1:1",
+        "revisionId": "rev:relationship:rel-eric-trump-owns-world-liberty-financial:1",
         "fieldPath": "/",
         "sourceId": "src-wiki-eric-trump",
         "supportType": "supports",
@@ -9069,6 +9645,14 @@
         "revisionId": "rev:relationship:rel-george-soros-founded-open-society:1",
         "fieldPath": "/",
         "sourceId": "src-wiki-george-soros",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:relationship:rel-george-soros-owns-key-square:1:1",
+        "revisionId": "rev:relationship:rel-george-soros-owns-key-square:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-scott-bessent",
         "supportType": "supports",
         "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
     },
@@ -9497,6 +10081,22 @@
         "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
     },
     {
+        "id": "evidence:rev:relationship:rel-howard-lutnick-donated-to-congressional-leadership-fund:1:1",
+        "revisionId": "rev:relationship:rel-howard-lutnick-donated-to-congressional-leadership-fund:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-howard-lutnick",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:topicJunction:rel-howard-lutnick-donated-to-congressional-leadership-fund:topic:elections:1:1",
+        "revisionId": "rev:topicJunction:rel-howard-lutnick-donated-to-congressional-leadership-fund:topic:elections:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-howard-lutnick",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
+    },
+    {
         "id": "evidence:rev:entity:person-ike-perlmutter:1:1",
         "revisionId": "rev:entity:person-ike-perlmutter:1",
         "fieldPath": "/",
@@ -9579,6 +10179,14 @@
     {
         "id": "evidence:rev:relationship:rel-ivanka-trump-holds-office-us-executive-office:1:1",
         "revisionId": "rev:relationship:rel-ivanka-trump-holds-office-us-executive-office:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-ivanka-trump",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:relationship:rel-ivanka-trump-employed-by-trump-organization:1:1",
+        "revisionId": "rev:relationship:rel-ivanka-trump-employed-by-trump-organization:1",
         "fieldPath": "/",
         "sourceId": "src-wiki-ivanka-trump",
         "supportType": "supports",
@@ -9889,6 +10497,14 @@
         "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
     },
     {
+        "id": "evidence:rev:relationship:rel-jared-kushner-founded-cadre:1:1",
+        "revisionId": "rev:relationship:rel-jared-kushner-founded-cadre:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-jared-kushner",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
+    },
+    {
         "id": "evidence:rev:entity:person-jared-polis:1:1",
         "revisionId": "rev:entity:person-jared-polis:1",
         "fieldPath": "/",
@@ -10113,6 +10729,22 @@
         "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
     },
     {
+        "id": "evidence:rev:relationship:rel-jay-clayton-leads-sec:1:1",
+        "revisionId": "rev:relationship:rel-jay-clayton-leads-sec:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-jay-clayton-attorney",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:relationship:rel-jay-clayton-board-member-apollo:1:1",
+        "revisionId": "rev:relationship:rel-jay-clayton-board-member-apollo:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-jay-clayton-attorney",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
+    },
+    {
         "id": "evidence:rev:entity:person-jb-pritzker:1:1",
         "revisionId": "rev:entity:person-jb-pritzker:1",
         "fieldPath": "/",
@@ -10217,16 +10849,32 @@
         "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
     },
     {
-        "id": "evidence:rev:relationship:rel-jd-vance-employed-by-founders-fund:1:1",
-        "revisionId": "rev:relationship:rel-jd-vance-employed-by-founders-fund:1",
+        "id": "evidence:rev:relationship:rel-jd-vance-member-of-republican-party:1:1",
+        "revisionId": "rev:relationship:rel-jd-vance-member-of-republican-party:1",
         "fieldPath": "/",
         "sourceId": "src-wiki-jd-vance",
         "supportType": "supports",
         "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
     },
     {
-        "id": "evidence:rev:relationship:rel-jd-vance-member-of-republican-party:1:1",
-        "revisionId": "rev:relationship:rel-jd-vance-member-of-republican-party:1",
+        "id": "evidence:rev:relationship:rel-jd-vance-worked-for-john-cornyn:1:1",
+        "revisionId": "rev:relationship:rel-jd-vance-worked-for-john-cornyn:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-jd-vance",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:relationship:rel-jd-vance-employed-by-mithril-capital:1:1",
+        "revisionId": "rev:relationship:rel-jd-vance-employed-by-mithril-capital:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-jd-vance",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:relationship:rel-jd-vance-founded-narya-capital:1:1",
+        "revisionId": "rev:relationship:rel-jd-vance-founded-narya-capital:1",
         "fieldPath": "/",
         "sourceId": "src-wiki-jd-vance",
         "supportType": "supports",
@@ -10496,6 +11144,22 @@
         "sourceId": "src-aljazeera-warsh-confirmed-2026",
         "supportType": "supports",
         "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:relationship:rel-jerome-powell-employed-by-carlyle:1:1",
+        "revisionId": "rev:relationship:rel-jerome-powell-employed-by-carlyle:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-jerome-powell",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:relationship:rel-jerome-powell-holds-office-dept-treasury:1:1",
+        "revisionId": "rev:relationship:rel-jerome-powell-holds-office-dept-treasury:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-jerome-powell",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
     },
     {
         "id": "evidence:rev:entity:person-jim-farley:1:1",
@@ -11090,6 +11754,22 @@
         "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
     },
     {
+        "id": "evidence:rev:relationship:rel-john-ratcliffe-us-house-member:1:1",
+        "revisionId": "rev:relationship:rel-john-ratcliffe-us-house-member:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-john-ratcliffe",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:relationship:rel-john-ratcliffe-holds-office-odni:1:1",
+        "revisionId": "rev:relationship:rel-john-ratcliffe-holds-office-odni:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-john-ratcliffe",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
+    },
+    {
         "id": "evidence:rev:entity:person-john-roberts:1:1",
         "revisionId": "rev:entity:person-john-roberts:1",
         "fieldPath": "/",
@@ -11570,6 +12250,14 @@
         "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
     },
     {
+        "id": "evidence:rev:relationship:rel-josh-kushner-founded-cadre:1:1",
+        "revisionId": "rev:relationship:rel-josh-kushner-founded-cadre:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-jared-kushner",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
+    },
+    {
         "id": "evidence:rev:entity:person-josh-shapiro:1:1",
         "revisionId": "rev:entity:person-josh-shapiro:1",
         "fieldPath": "/",
@@ -11812,6 +12500,22 @@
     {
         "id": "evidence:rev:relationship:rel-kash-patel-holds-office-fbi:1:1",
         "revisionId": "rev:relationship:rel-kash-patel-holds-office-fbi:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-kash-patel",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:relationship:rel-kash-patel-board-member-tmtg:1:1",
+        "revisionId": "rev:relationship:rel-kash-patel-board-member-tmtg:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-kash-patel",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:relationship:rel-kash-patel-holds-office-odni:1:1",
+        "revisionId": "rev:relationship:rel-kash-patel-holds-office-odni:1",
         "fieldPath": "/",
         "sourceId": "src-wiki-kash-patel",
         "supportType": "supports",
@@ -12130,6 +12834,30 @@
         "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
     },
     {
+        "id": "evidence:rev:relationship:rel-kelly-loeffler-holds-office-us-senate:1:1",
+        "revisionId": "rev:relationship:rel-kelly-loeffler-holds-office-us-senate:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-kelly-loeffler",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:relationship:rel-kelly-loeffler-board-member-publicsquare:1:1",
+        "revisionId": "rev:relationship:rel-kelly-loeffler-board-member-publicsquare:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-kelly-loeffler",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:relationship:rel-kelly-loeffler-leads-trump-vance-inaugural:1:1",
+        "revisionId": "rev:relationship:rel-kelly-loeffler-leads-trump-vance-inaugural:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-steve-witkoff",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
+    },
+    {
         "id": "evidence:rev:entity:person-ken-fisher:1:1",
         "revisionId": "rev:entity:person-ken-fisher:1",
         "fieldPath": "/",
@@ -12164,6 +12892,22 @@
     {
         "id": "evidence:rev:relationship:rel-ken-fisher-leads-fisher-investments:1:1",
         "revisionId": "rev:relationship:rel-ken-fisher-leads-fisher-investments:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-ken-fisher",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:relationship:rel-ken-fisher-donated-to-kennedy-2024:1:1",
+        "revisionId": "rev:relationship:rel-ken-fisher-donated-to-kennedy-2024:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-ken-fisher",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:topicJunction:rel-ken-fisher-donated-to-kennedy-2024:topic:elections:1:1",
+        "revisionId": "rev:topicJunction:rel-ken-fisher-donated-to-kennedy-2024:topic:elections:1",
         "fieldPath": "/",
         "sourceId": "src-wiki-ken-fisher",
         "supportType": "supports",
@@ -12426,6 +13170,22 @@
         "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
     },
     {
+        "id": "evidence:rev:relationship:rel-kevin-warsh-employed-by-morgan-stanley:1:1",
+        "revisionId": "rev:relationship:rel-kevin-warsh-employed-by-morgan-stanley:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-kevin-warsh",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:relationship:rel-kevin-warsh-fed-governor:1:1",
+        "revisionId": "rev:relationship:rel-kevin-warsh-fed-governor:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-kevin-warsh",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
+    },
+    {
         "id": "evidence:rev:entity:person-kimberly-guilfoyle:1:1",
         "revisionId": "rev:entity:person-kimberly-guilfoyle:1",
         "fieldPath": "/",
@@ -12650,6 +13410,38 @@
         "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
     },
     {
+        "id": "evidence:rev:relationship:rel-lara-trump-employed-by-fox-corp:1:1",
+        "revisionId": "rev:relationship:rel-lara-trump-employed-by-fox-corp:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-lara-trump",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:topicJunction:rel-lara-trump-employed-by-fox-corp:topic:media:1:1",
+        "revisionId": "rev:topicJunction:rel-lara-trump-employed-by-fox-corp:topic:media:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-lara-trump",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:relationship:rel-lara-trump-endorsed-ted-budd:1:1",
+        "revisionId": "rev:relationship:rel-lara-trump-endorsed-ted-budd:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-lara-trump",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:topicJunction:rel-lara-trump-endorsed-ted-budd:topic:elections:1:1",
+        "revisionId": "rev:topicJunction:rel-lara-trump-endorsed-ted-budd:topic:elections:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-lara-trump",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
+    },
+    {
         "id": "evidence:rev:entity:person-larry-ellison:1:1",
         "revisionId": "rev:entity:person-larry-ellison:1",
         "fieldPath": "/",
@@ -12860,6 +13652,14 @@
         "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
     },
     {
+        "id": "evidence:rev:relationship:rel-lee-zeldin-us-house-member:1:1",
+        "revisionId": "rev:relationship:rel-lee-zeldin-us-house-member:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-lee-zeldin",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
+    },
+    {
         "id": "evidence:rev:entity:person-len-blavatnik:1:1",
         "revisionId": "rev:entity:person-len-blavatnik:1",
         "fieldPath": "/",
@@ -12982,6 +13782,38 @@
     {
         "id": "evidence:rev:relationship:rel-linda-mcmahon-member-of-republican-party:1:1",
         "revisionId": "rev:relationship:rel-linda-mcmahon-member-of-republican-party:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-linda-mcmahon",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:relationship:rel-linda-mcmahon-leads-afpi:1:1",
+        "revisionId": "rev:relationship:rel-linda-mcmahon-leads-afpi:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-linda-mcmahon",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:relationship:rel-linda-mcmahon-founded-wwe:1:1",
+        "revisionId": "rev:relationship:rel-linda-mcmahon-founded-wwe:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-linda-mcmahon",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:relationship:rel-linda-mcmahon-leads-wwe:1:1",
+        "revisionId": "rev:relationship:rel-linda-mcmahon-leads-wwe:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-linda-mcmahon",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:relationship:rel-linda-mcmahon-holds-office-sba:1:1",
+        "revisionId": "rev:relationship:rel-linda-mcmahon-holds-office-sba:1",
         "fieldPath": "/",
         "sourceId": "src-wiki-linda-mcmahon",
         "supportType": "supports",
@@ -13236,6 +14068,14 @@
         "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
     },
     {
+        "id": "evidence:rev:relationship:rel-marc-andreessen-owns-narya-capital:1:1",
+        "revisionId": "rev:relationship:rel-marc-andreessen-owns-narya-capital:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-jd-vance",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
+    },
+    {
         "id": "evidence:rev:entity:person-marc-rowan:1:1",
         "revisionId": "rev:entity:person-marc-rowan:1",
         "fieldPath": "/",
@@ -13360,6 +14200,14 @@
         "revisionId": "rev:relationship:rel-marco-rubio-member-of-board-of-peace:1",
         "fieldPath": "/",
         "sourceId": "src-wiki-marc-rowan",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:relationship:rel-marco-rubio-holds-office-us-executive-office:1:1",
+        "revisionId": "rev:relationship:rel-marco-rubio-holds-office-us-executive-office:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-marco-rubio",
         "supportType": "supports",
         "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
     },
@@ -13647,6 +14495,14 @@
     {
         "id": "evidence:rev:relationship:rel-markwayne-mullin-member-of-republican-party:1:1",
         "revisionId": "rev:relationship:rel-markwayne-mullin-member-of-republican-party:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-markwayne-mullin",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:relationship:rel-markwayne-mullin-us-house-member:1:1",
+        "revisionId": "rev:relationship:rel-markwayne-mullin-us-house-member:1",
         "fieldPath": "/",
         "sourceId": "src-wiki-markwayne-mullin",
         "supportType": "supports",
@@ -14254,6 +15110,14 @@
         "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
     },
     {
+        "id": "evidence:rev:relationship:rel-mike-waltz-us-house-member:1:1",
+        "revisionId": "rev:relationship:rel-mike-waltz-us-house-member:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-mike-waltz",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
+    },
+    {
         "id": "evidence:rev:entity:person-mikie-sherrill:1:1",
         "revisionId": "rev:entity:person-mikie-sherrill:1",
         "fieldPath": "/",
@@ -14670,6 +15534,38 @@
         "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
     },
     {
+        "id": "evidence:rev:relationship:rel-pam-bondi-holds-office-state-fl:1:1",
+        "revisionId": "rev:relationship:rel-pam-bondi-holds-office-state-fl:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-pam-bondi",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:relationship:rel-pam-bondi-employed-by-ballard-partners:1:1",
+        "revisionId": "rev:relationship:rel-pam-bondi-employed-by-ballard-partners:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-pam-bondi",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:relationship:rel-pam-bondi-employed-by-afpi:1:1",
+        "revisionId": "rev:relationship:rel-pam-bondi-employed-by-afpi:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-pam-bondi",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:relationship:rel-pam-bondi-board-member-kennedy-center:1:1",
+        "revisionId": "rev:relationship:rel-pam-bondi-board-member-kennedy-center:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-pam-bondi",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
+    },
+    {
         "id": "evidence:rev:entity:person-patrick-soon-shiong:1:1",
         "revisionId": "rev:entity:person-patrick-soon-shiong:1",
         "fieldPath": "/",
@@ -14990,6 +15886,22 @@
         "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
     },
     {
+        "id": "evidence:rev:relationship:rel-pete-hegseth-employed-by-fox-corp:1:1",
+        "revisionId": "rev:relationship:rel-pete-hegseth-employed-by-fox-corp:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-pete-hegseth",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:topicJunction:rel-pete-hegseth-employed-by-fox-corp:topic:media:1:1",
+        "revisionId": "rev:topicJunction:rel-pete-hegseth-employed-by-fox-corp:topic:media:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-pete-hegseth",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
+    },
+    {
         "id": "evidence:rev:entity:person-peter-thiel:1:1",
         "revisionId": "rev:entity:person-peter-thiel:1",
         "fieldPath": "/",
@@ -15050,6 +15962,38 @@
         "revisionId": "rev:relationship:rel-peter-thiel-meta-board:1",
         "fieldPath": "/",
         "sourceId": "src-wiki-peter-thiel",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:relationship:rel-peter-thiel-founded-paypal:1:1",
+        "revisionId": "rev:relationship:rel-peter-thiel-founded-paypal:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-david-sacks",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:relationship:rel-peter-thiel-leads-paypal:1:1",
+        "revisionId": "rev:relationship:rel-peter-thiel-leads-paypal:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-elon-musk",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:relationship:rel-peter-thiel-founded-mithril-capital:1:1",
+        "revisionId": "rev:relationship:rel-peter-thiel-founded-mithril-capital:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-jd-vance",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:relationship:rel-peter-thiel-owns-narya-capital:1:1",
+        "revisionId": "rev:relationship:rel-peter-thiel-owns-narya-capital:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-jd-vance",
         "supportType": "supports",
         "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
     },
@@ -15230,6 +16174,14 @@
         "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
     },
     {
+        "id": "evidence:rev:relationship:rel-reid-hoffman-employed-by-paypal:1:1",
+        "revisionId": "rev:relationship:rel-reid-hoffman-employed-by-paypal:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-paypal",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
+    },
+    {
         "id": "evidence:rev:entity:person-richard-uihlein:1:1",
         "revisionId": "rev:entity:person-richard-uihlein:1",
         "fieldPath": "/",
@@ -15330,6 +16282,14 @@
         "revisionId": "rev:relationship:rel-rick-scott-governor:1",
         "fieldPath": "/",
         "sourceId": "src-wiki-rick-scott",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:relationship:rel-rick-scott-appointed-keith-sonderling:1:1",
+        "revisionId": "rev:relationship:rel-rick-scott-appointed-keith-sonderling:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-keith-sonderling",
         "supportType": "supports",
         "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
     },
@@ -15495,6 +16455,22 @@
         "explanation": "Auto-approved for testing (sourced); not reviewed by a person."
     },
     {
+        "id": "evidence:rev:relationship:rel-robert-f-kennedy-jr-leads-kennedy-2024:1:1",
+        "revisionId": "rev:relationship:rel-robert-f-kennedy-jr-leads-kennedy-2024:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-robert-f-kennedy-jr",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:topicJunction:rel-robert-f-kennedy-jr-leads-kennedy-2024:topic:elections:1:1",
+        "revisionId": "rev:topicJunction:rel-robert-f-kennedy-jr-leads-kennedy-2024:topic:elections:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-robert-f-kennedy-jr",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
+    },
+    {
         "id": "evidence:rev:entity:person-robert-mauch:1:1",
         "revisionId": "rev:entity:person-robert-mauch:1",
         "fieldPath": "/",
@@ -15651,6 +16627,22 @@
         "revisionId": "rev:relationship:rel-ron-desantis-appointed-jay-bhattacharya:1",
         "fieldPath": "/",
         "sourceId": "src-wiki-jay-bhattacharya",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:relationship:rel-ron-desantis-leads-desantis-2024:1:1",
+        "revisionId": "rev:relationship:rel-ron-desantis-leads-desantis-2024:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-ron-desantis",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:topicJunction:rel-ron-desantis-leads-desantis-2024:topic:elections:1:1",
+        "revisionId": "rev:topicJunction:rel-ron-desantis-leads-desantis-2024:topic:elections:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-ron-desantis",
         "supportType": "supports",
         "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
     },
@@ -15959,6 +16951,22 @@
         "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
     },
     {
+        "id": "evidence:rev:relationship:rel-russ-vought-board-member-america-first-legal:1:1",
+        "revisionId": "rev:relationship:rel-russ-vought-board-member-america-first-legal:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-russell-vought",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:relationship:rel-russ-vought-employed-by-heritage-foundation:1:1",
+        "revisionId": "rev:relationship:rel-russ-vought-employed-by-heritage-foundation:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-russell-vought",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
+    },
+    {
         "id": "evidence:rev:entity:person-sam-altman:1:1",
         "revisionId": "rev:entity:person-sam-altman:1",
         "fieldPath": "/",
@@ -16191,6 +17199,22 @@
         "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
     },
     {
+        "id": "evidence:rev:relationship:rel-scott-bessent-founded-key-square:1:1",
+        "revisionId": "rev:relationship:rel-scott-bessent-founded-key-square:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-scott-bessent",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:relationship:rel-scott-bessent-leads-key-square:1:1",
+        "revisionId": "rev:relationship:rel-scott-bessent-leads-key-square:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-scott-bessent",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
+    },
+    {
         "id": "evidence:rev:entity:person-scott-turner:1:1",
         "revisionId": "rev:entity:person-scott-turner:1",
         "fieldPath": "/",
@@ -16247,6 +17271,14 @@
         "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
     },
     {
+        "id": "evidence:rev:relationship:rel-scott-turner-employed-by-denver-broncos:1:1",
+        "revisionId": "rev:relationship:rel-scott-turner-employed-by-denver-broncos:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-scott-turner-politician",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
+    },
+    {
         "id": "evidence:rev:entity:person-sean-duffy:1:1",
         "revisionId": "rev:entity:person-sean-duffy:1",
         "fieldPath": "/",
@@ -16297,6 +17329,30 @@
     {
         "id": "evidence:rev:relationship:rel-sean-duffy-member-of-republican-party:1:1",
         "revisionId": "rev:relationship:rel-sean-duffy-member-of-republican-party:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-sean-duffy",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:relationship:rel-sean-duffy-us-house-member:1:1",
+        "revisionId": "rev:relationship:rel-sean-duffy-us-house-member:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-sean-duffy",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:relationship:rel-sean-duffy-employed-by-fox-corp:1:1",
+        "revisionId": "rev:relationship:rel-sean-duffy-employed-by-fox-corp:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-sean-duffy",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:topicJunction:rel-sean-duffy-employed-by-fox-corp:topic:media:1:1",
+        "revisionId": "rev:topicJunction:rel-sean-duffy-employed-by-fox-corp:topic:media:1",
         "fieldPath": "/",
         "sourceId": "src-wiki-sean-duffy",
         "supportType": "supports",
@@ -16672,6 +17728,14 @@
         "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
     },
     {
+        "id": "evidence:rev:relationship:rel-stephen-miller-founded-america-first-legal:1:1",
+        "revisionId": "rev:relationship:rel-stephen-miller-founded-america-first-legal:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-stephen-miller-political-advisor",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
+    },
+    {
         "id": "evidence:rev:entity:person-stephen-schwarzman:1:1",
         "revisionId": "rev:entity:person-stephen-schwarzman:1",
         "fieldPath": "/",
@@ -16889,6 +17953,22 @@
         "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
     },
     {
+        "id": "evidence:rev:relationship:rel-steve-witkoff-leads-trump-vance-inaugural:1:1",
+        "revisionId": "rev:relationship:rel-steve-witkoff-leads-trump-vance-inaugural:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-steve-witkoff",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:relationship:rel-steve-witkoff-associate-len-blavatnik:1:1",
+        "revisionId": "rev:relationship:rel-steve-witkoff-associate-len-blavatnik:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-steve-witkoff",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
+    },
+    {
         "id": "evidence:rev:entity:person-sundar-pichai:1:1",
         "revisionId": "rev:entity:person-sundar-pichai:1",
         "fieldPath": "/",
@@ -17003,6 +18083,46 @@
     {
         "id": "evidence:rev:relationship:rel-susie-wiles-member-of-republican-party:1:1",
         "revisionId": "rev:relationship:rel-susie-wiles-member-of-republican-party:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-susie-wiles",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:relationship:rel-susie-wiles-worked-for-rick-scott:1:1",
+        "revisionId": "rev:relationship:rel-susie-wiles-worked-for-rick-scott:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-susie-wiles",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:topicJunction:rel-susie-wiles-worked-for-rick-scott:topic:elections:1:1",
+        "revisionId": "rev:topicJunction:rel-susie-wiles-worked-for-rick-scott:topic:elections:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-susie-wiles",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:relationship:rel-susie-wiles-worked-for-ron-desantis:1:1",
+        "revisionId": "rev:relationship:rel-susie-wiles-worked-for-ron-desantis:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-susie-wiles",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:topicJunction:rel-susie-wiles-worked-for-ron-desantis:topic:elections:1:1",
+        "revisionId": "rev:topicJunction:rel-susie-wiles-worked-for-ron-desantis:topic:elections:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-susie-wiles",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:relationship:rel-susie-wiles-employed-by-ballard-partners:1:1",
+        "revisionId": "rev:relationship:rel-susie-wiles-employed-by-ballard-partners:1",
         "fieldPath": "/",
         "sourceId": "src-wiki-susie-wiles",
         "supportType": "supports",
@@ -17513,6 +18633,22 @@
         "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
     },
     {
+        "id": "evidence:rev:relationship:rel-timothy-mellon-donated-to-kennedy-2024:1:1",
+        "revisionId": "rev:relationship:rel-timothy-mellon-donated-to-kennedy-2024:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-robert-f-kennedy-jr",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:topicJunction:rel-timothy-mellon-donated-to-kennedy-2024:topic:elections:1:1",
+        "revisionId": "rev:topicJunction:rel-timothy-mellon-donated-to-kennedy-2024:topic:elections:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-robert-f-kennedy-jr",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
+    },
+    {
         "id": "evidence:rev:entity:person-todd-blanche:1:1",
         "revisionId": "rev:entity:person-todd-blanche:1",
         "fieldPath": "/",
@@ -17737,6 +18873,22 @@
         "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
     },
     {
+        "id": "evidence:rev:relationship:rel-tom-homan-employed-by-fox-corp:1:1",
+        "revisionId": "rev:relationship:rel-tom-homan-employed-by-fox-corp:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-tom-homan",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:topicJunction:rel-tom-homan-employed-by-fox-corp:topic:media:1:1",
+        "revisionId": "rev:topicJunction:rel-tom-homan-employed-by-fox-corp:topic:media:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-tom-homan",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
+    },
+    {
         "id": "evidence:rev:entity:person-tom-steyer:1:1",
         "revisionId": "rev:entity:person-tom-steyer:1",
         "fieldPath": "/",
@@ -17955,6 +19107,14 @@
     {
         "id": "evidence:rev:relationship:rel-tulsi-gabbard-member-of-republican-party:1:1",
         "revisionId": "rev:relationship:rel-tulsi-gabbard-member-of-republican-party:1",
+        "fieldPath": "/",
+        "sourceId": "src-wiki-tulsi-gabbard",
+        "supportType": "supports",
+        "explanation": "Auto-approved for testing (recalled); not reviewed by a person."
+    },
+    {
+        "id": "evidence:rev:relationship:rel-tulsi-gabbard-us-house-member:1:1",
+        "revisionId": "rev:relationship:rel-tulsi-gabbard-us-house-member:1",
         "fieldPath": "/",
         "sourceId": "src-wiki-tulsi-gabbard",
         "supportType": "supports",

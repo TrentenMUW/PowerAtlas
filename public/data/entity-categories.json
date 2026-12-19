@@ -1,5 +1,11 @@
 [
     {
+        "id": "org-1789-capital:category:organization",
+        "entityId": "org-1789-capital",
+        "categoryId": "organization",
+        "basis": "Entity kind."
+    },
+    {
         "id": "org-access-industries:category:organization",
         "entityId": "org-access-industries",
         "categoryId": "organization",
@@ -14,6 +20,12 @@
     {
         "id": "org-afl-cio:category:organization",
         "entityId": "org-afl-cio",
+        "categoryId": "organization",
+        "basis": "Entity kind."
+    },
+    {
+        "id": "org-afpi:category:organization",
+        "entityId": "org-afpi",
         "categoryId": "organization",
         "basis": "Entity kind."
     },
@@ -36,8 +48,20 @@
         "basis": "Entity kind."
     },
     {
+        "id": "org-america-first-legal:category:organization",
+        "entityId": "org-america-first-legal",
+        "categoryId": "organization",
+        "basis": "Entity kind."
+    },
+    {
         "id": "org-america-pac:category:organization",
         "entityId": "org-america-pac",
+        "categoryId": "organization",
+        "basis": "Entity kind."
+    },
+    {
+        "id": "org-american-bitcoin:category:organization",
+        "entityId": "org-american-bitcoin",
         "categoryId": "organization",
         "basis": "Entity kind."
     },
@@ -80,6 +104,12 @@
     {
         "id": "org-apple:category:organization",
         "entityId": "org-apple",
+        "categoryId": "organization",
+        "basis": "Entity kind."
+    },
+    {
+        "id": "org-ballard-partners:category:organization",
+        "entityId": "org-ballard-partners",
         "categoryId": "organization",
         "basis": "Entity kind."
     },
@@ -134,6 +164,12 @@
     {
         "id": "org-bridgewater:category:organization",
         "entityId": "org-bridgewater",
+        "categoryId": "organization",
+        "basis": "Entity kind."
+    },
+    {
+        "id": "org-cadre:category:organization",
+        "entityId": "org-cadre",
         "categoryId": "organization",
         "basis": "Entity kind."
     },
@@ -360,6 +396,12 @@
         "basis": "Entity kind."
     },
     {
+        "id": "org-desantis-2024:category:organization",
+        "entityId": "org-desantis-2024",
+        "categoryId": "organization",
+        "basis": "Entity kind."
+    },
+    {
         "id": "org-disney:category:organization",
         "entityId": "org-disney",
         "categoryId": "organization",
@@ -386,6 +428,12 @@
     {
         "id": "org-epa:category:organization",
         "entityId": "org-epa",
+        "categoryId": "organization",
+        "basis": "Entity kind."
+    },
+    {
+        "id": "org-executive-branch-club:category:organization",
+        "entityId": "org-executive-branch-club",
         "categoryId": "organization",
         "basis": "Entity kind."
     },
@@ -516,8 +564,20 @@
         "basis": "Entity kind."
     },
     {
+        "id": "org-kennedy-2024:category:organization",
+        "entityId": "org-kennedy-2024",
+        "categoryId": "organization",
+        "basis": "Entity kind."
+    },
+    {
         "id": "org-kennedy-center:category:organization",
         "entityId": "org-kennedy-center",
+        "categoryId": "organization",
+        "basis": "Entity kind."
+    },
+    {
+        "id": "org-key-square:category:organization",
+        "entityId": "org-key-square",
         "categoryId": "organization",
         "basis": "Entity kind."
     },
@@ -588,8 +648,20 @@
         "basis": "Entity kind."
     },
     {
+        "id": "org-mithril-capital:category:organization",
+        "entityId": "org-mithril-capital",
+        "categoryId": "organization",
+        "basis": "Entity kind."
+    },
+    {
         "id": "org-morgan-stanley:category:organization",
         "entityId": "org-morgan-stanley",
+        "categoryId": "organization",
+        "basis": "Entity kind."
+    },
+    {
+        "id": "org-narya-capital:category:organization",
+        "entityId": "org-narya-capital",
         "categoryId": "organization",
         "basis": "Entity kind."
     },
@@ -678,8 +750,20 @@
         "basis": "Entity kind."
     },
     {
+        "id": "org-paypal:category:organization",
+        "entityId": "org-paypal",
+        "categoryId": "organization",
+        "basis": "Entity kind."
+    },
+    {
         "id": "org-pershing-square:category:organization",
         "entityId": "org-pershing-square",
+        "categoryId": "organization",
+        "basis": "Entity kind."
+    },
+    {
+        "id": "org-publicsquare:category:organization",
+        "entityId": "org-publicsquare",
         "categoryId": "organization",
         "basis": "Entity kind."
     },
@@ -1016,6 +1100,12 @@
     {
         "id": "org-world-liberty-financial:category:organization",
         "entityId": "org-world-liberty-financial",
+        "categoryId": "organization",
+        "basis": "Entity kind."
+    },
+    {
+        "id": "org-wwe:category:organization",
+        "entityId": "org-wwe",
         "categoryId": "organization",
         "basis": "Entity kind."
     },

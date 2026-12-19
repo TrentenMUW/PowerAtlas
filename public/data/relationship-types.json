@@ -218,5 +218,18 @@
             ]
         ],
         "definition": "Served on the other person's personal staff (law clerk, counsel, aide). Evidence: official biography."
+    },
+    {
+        "id": "associate",
+        "label": "associate of",
+        "inverseLabel": "associate of",
+        "directed": false,
+        "allowedEndpointKinds": [
+            [
+                "person",
+                "person"
+            ]
+        ],
+        "definition": "Documented personal or professional tie not covered by another type: schoolmates, co-authors, partners in a named venture. Evidence: biography or news report naming both."
     }
 ]

@@ -1,5 +1,11 @@
 [
     {
+        "id": "org-1789-capital",
+        "kind": "organization",
+        "displayName": "1789 Capital",
+        "aliases": []
+    },
+    {
         "id": "org-access-industries",
         "kind": "organization",
         "displayName": "Access Industries",
@@ -15,6 +21,12 @@
         "id": "org-afl-cio",
         "kind": "organization",
         "displayName": "AFL-CIO",
+        "aliases": []
+    },
+    {
+        "id": "org-afpi",
+        "kind": "organization",
+        "displayName": "America First Policy Institute",
         "aliases": []
     },
     {
@@ -41,9 +53,21 @@
         "aliases": []
     },
     {
+        "id": "org-america-first-legal",
+        "kind": "organization",
+        "displayName": "America First Legal",
+        "aliases": []
+    },
+    {
         "id": "org-america-pac",
         "kind": "organization",
         "displayName": "America PAC",
+        "aliases": []
+    },
+    {
+        "id": "org-american-bitcoin",
+        "kind": "organization",
+        "displayName": "American Bitcoin",
         "aliases": []
     },
     {
@@ -86,6 +110,12 @@
         "id": "org-apple",
         "kind": "organization",
         "displayName": "Apple",
+        "aliases": []
+    },
+    {
+        "id": "org-ballard-partners",
+        "kind": "organization",
+        "displayName": "Ballard Partners",
         "aliases": []
     },
     {
@@ -140,6 +170,12 @@
         "id": "org-bridgewater",
         "kind": "organization",
         "displayName": "Bridgewater Associates",
+        "aliases": []
+    },
+    {
+        "id": "org-cadre",
+        "kind": "organization",
+        "displayName": "Cadre",
         "aliases": []
     },
     {
@@ -369,6 +405,12 @@
         "aliases": []
     },
     {
+        "id": "org-desantis-2024",
+        "kind": "organization",
+        "displayName": "Ron DeSantis 2024 presidential campaign",
+        "aliases": []
+    },
+    {
         "id": "org-disney",
         "kind": "organization",
         "displayName": "The Walt Disney Company",
@@ -398,6 +440,12 @@
         "id": "org-epa",
         "kind": "organization",
         "displayName": "Environmental Protection Agency",
+        "aliases": []
+    },
+    {
+        "id": "org-executive-branch-club",
+        "kind": "organization",
+        "displayName": "Executive Branch (club)",
         "aliases": []
     },
     {
@@ -527,9 +575,21 @@
         "aliases": []
     },
     {
+        "id": "org-kennedy-2024",
+        "kind": "organization",
+        "displayName": "Robert F. Kennedy Jr. 2024 presidential campaign",
+        "aliases": []
+    },
+    {
         "id": "org-kennedy-center",
         "kind": "organization",
         "displayName": "John F. Kennedy Center for the Performing Arts",
+        "aliases": []
+    },
+    {
+        "id": "org-key-square",
+        "kind": "organization",
+        "displayName": "Key Square Group",
         "aliases": []
     },
     {
@@ -604,9 +664,21 @@
         "aliases": []
     },
     {
+        "id": "org-mithril-capital",
+        "kind": "organization",
+        "displayName": "Mithril Capital",
+        "aliases": []
+    },
+    {
         "id": "org-morgan-stanley",
         "kind": "organization",
         "displayName": "Morgan Stanley",
+        "aliases": []
+    },
+    {
+        "id": "org-narya-capital",
+        "kind": "organization",
+        "displayName": "Narya Capital",
         "aliases": []
     },
     {
@@ -696,9 +768,21 @@
         "aliases": []
     },
     {
+        "id": "org-paypal",
+        "kind": "organization",
+        "displayName": "PayPal",
+        "aliases": []
+    },
+    {
         "id": "org-pershing-square",
         "kind": "organization",
         "displayName": "Pershing Square Capital Management",
+        "aliases": []
+    },
+    {
+        "id": "org-publicsquare",
+        "kind": "organization",
+        "displayName": "PublicSquare",
         "aliases": []
     },
     {
@@ -1068,6 +1152,12 @@
         "id": "org-world-liberty-financial",
         "kind": "organization",
         "displayName": "World Liberty Financial",
+        "aliases": []
+    },
+    {
+        "id": "org-wwe",
+        "kind": "organization",
+        "displayName": "WWE",
         "aliases": []
     },
     {
