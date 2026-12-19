@@ -23,6 +23,6 @@ export async function callAnthropic({ apiKey, model, context, messages, browser 
     }
     const text = (body.content ?? []).filter((block) => block.type === "text").map((block) => block.text ?? "").join("").trim();
     if (body.stop_reason === "refusal") throw new ChatError("Claude declined to answer that question as asked. Try asking about one person's connections instead.");
-    if (!text) throw new ChatError(`Claude returned an empty answer${body.stop_reason ? ` (stop reason: ${body.stop_reason})` : ""}.`);
-    return text;
+    if (!text) throw new ChatError(body.stop_reason === "max_tokens" ? "That question needs a longer answer than the assistant allows. Try narrowing it, for example to one person or one organization." : `Claude returned an empty answer${body.stop_reason ? ` (stop reason: ${body.stop_reason})` : ""}.`);
+    return body.stop_reason === "max_tokens" ? `${text}\n\n*(Answer cut short at the length limit. Ask a narrower follow-up for the rest.)*` : text;
 }

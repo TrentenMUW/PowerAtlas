@@ -4,7 +4,7 @@ export const MODEL_OPTIONS = [
     { id: "claude-haiku-5-5", label: "Claude Haiku 5.5 (fast, low cost)" },
     { id: "claude-sonnet-5-5", label: "Claude Sonnet 5.5 (stronger reasoning)" }
 ] as const;
-export const LIMITS = { maxMessages: 20, maxMessageChars: 4000, maxOutputTokens: 1024 } as const;
+export const LIMITS = { maxMessages: 20, maxMessageChars: 4000, maxOutputTokens: 4096 } as const;
 
 export interface ChatMessage { role: "user" | "assistant"; content: string }
 

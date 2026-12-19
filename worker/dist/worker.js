@@ -90,7 +90,7 @@ function buildChatContext(snapshot) {
 
 // src/chat/prompt.ts
 var DEFAULT_MODEL = "claude-haiku-5-5";
-var LIMITS = { maxMessages: 20, maxMessageChars: 4e3, maxOutputTokens: 1024 };
+var LIMITS = { maxMessages: 20, maxMessageChars: 4e3, maxOutputTokens: 4096 };
 var SYSTEM_PROMPT = `You are the research assistant inside Power Atlas, a graph of documented connections among people in U.S. power: officials, billionaires, executives, donors and media owners.
 
 Answer only from the dataset below. It is the single source of truth for this conversation.
@@ -127,8 +127,10 @@ async function callAnthropic({ apiKey, model, context, messages, browser = false
   }
   const text = (body.content ?? []).filter((block) => block.type === "text").map((block) => block.text ?? "").join("").trim();
   if (body.stop_reason === "refusal") throw new ChatError("Claude declined to answer that question as asked. Try asking about one person's connections instead.");
-  if (!text) throw new ChatError(`Claude returned an empty answer${body.stop_reason ? ` (stop reason: ${body.stop_reason})` : ""}.`);
-  return text;
+  if (!text) throw new ChatError(body.stop_reason === "max_tokens" ? "That question needs a longer answer than the assistant allows. Try narrowing it, for example to one person or one organization." : `Claude returned an empty answer${body.stop_reason ? ` (stop reason: ${body.stop_reason})` : ""}.`);
+  return body.stop_reason === "max_tokens" ? `${text}
+
+*(Answer cut short at the length limit. Ask a narrower follow-up for the rest.)*` : text;
 }
 
 // worker/src/index.ts

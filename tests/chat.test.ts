@@ -91,4 +91,9 @@ describe("Claude replies", () => {
         vi.stubGlobal("fetch", vi.fn(async () => new Response(JSON.stringify({ content: [], stop_reason: "refusal" }), { status: 200 })));
         await expect(callAnthropic({ apiKey: "k", model: "m", context: "c", messages: [{ role: "user", content: "q" }] })).rejects.toThrow(/declined/);
     });
+    it("keeps a reply cut off at the length limit and says so", async () => {
+        vi.stubGlobal("fetch", vi.fn(async () => new Response(JSON.stringify({ content: [{ type: "text", text: "Partial list" }], stop_reason: "max_tokens" }), { status: 200 })));
+        const reply = await callAnthropic({ apiKey: "k", model: "m", context: "c", messages: [{ role: "user", content: "q" }] });
+        expect(reply).toMatch(/^Partial list/); expect(reply).toMatch(/cut short/);
+    });
 });
