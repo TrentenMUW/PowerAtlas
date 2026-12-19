@@ -41,7 +41,7 @@ export function ChatPanel({ snapshot, selectEntity }: Props) {
     const [error, setError] = useState("");
     const abort = useRef<AbortController>(undefined);
     const log = useRef<HTMLDivElement>(null);
-    const entityIds = useMemo(() => new Set(snapshot.entities.map((entity) => entity.id)), [snapshot]);
+    const entityNames = useMemo(() => new Map(snapshot.entities.map((entity) => [entity.id, entity.displayName])), [snapshot]);
 
     useEffect(() => { try { localStorage.setItem(settingsKey, JSON.stringify({ mode, model, rememberKey })); } catch { /* ignore */ } }, [mode, model, rememberKey]);
     useEffect(() => { storeKey(apiKey.trim(), rememberKey); }, [apiKey, rememberKey]);
@@ -100,7 +100,7 @@ export function ChatPanel({ snapshot, selectEntity }: Props) {
                 {suggestions.map((item) => <button key={item} className="chat-suggestion" onClick={() => void ask(item)} disabled={pending}>{item}</button>)}
             </div>}
             {messages.map((message, index) => <div key={index} className={`chat-message ${message.role}`}>
-                {message.role === "assistant" ? <RichText text={message.content} entityIds={entityIds} selectEntity={selectEntity} /> : <p>{message.content}</p>}
+                {message.role === "assistant" ? <RichText text={message.content} entityNames={entityNames} selectEntity={selectEntity} /> : <p>{message.content}</p>}
             </div>)}
             {pending && <div className="chat-message assistant pending"><span className="typing"><i /><i /><i /></span></div>}
             {error && <p className="chat-error" role="alert">{error}</p>}
@@ -115,14 +115,20 @@ export function ChatPanel({ snapshot, selectEntity }: Props) {
     </div>;
 }
 
-/** Minimal rendering for assistant replies: paragraphs, bullet lists, **bold**, and [[entity-id|Name]] links. */
-function RichText({ text, entityIds, selectEntity }: { text: string; entityIds: Set<string>; selectEntity(id: string): void }) {
+/**
+ * Minimal rendering for assistant replies: paragraphs, bullet and numbered lists, **bold**, and [[entity-id|Name]] links.
+ * A bare [[id]] becomes a link with the entity's name, or plain "(record-id)" text for relationship and event ids.
+ */
+function RichText({ text, entityNames, selectEntity }: { text: string; entityNames: Map<string, string>; selectEntity(id: string): void }) {
     const inline = (line: string, keyPrefix: string): ReactNode[] => {
         const parts: ReactNode[] = []; let last = 0; let index = 0;
-        for (const match of line.matchAll(new RegExp(`${ENTITY_LINK.source}|\\*\\*([^*]+)\\*\\*`, "g"))) {
+        for (const match of line.matchAll(new RegExp(`${ENTITY_LINK.source}|\\[\\[([a-z0-9][a-z0-9-]*)\\]\\]|\\*\\*([^*]+)\\*\\*`, "g"))) {
             if (match.index! > last) parts.push(line.slice(last, match.index));
-            if (match[1]) parts.push(entityIds.has(match[1]) ? <button key={`${keyPrefix}-${index++}`} className="entity-link" onClick={() => selectEntity(match[1])}>{match[2]}</button> : match[2]);
-            else parts.push(<strong key={`${keyPrefix}-${index++}`}>{match[3]}</strong>);
+            const id = match[1] ?? match[3];
+            if (id) {
+                const label = match[2] ?? entityNames.get(id);
+                parts.push(entityNames.has(id) ? <button key={`${keyPrefix}-${index++}`} className="entity-link" onClick={() => selectEntity(id)}>{label}</button> : (label ?? `(${id})`));
+            } else parts.push(<strong key={`${keyPrefix}-${index++}`}>{match[4]}</strong>);
             last = match.index! + match[0].length;
         }
         if (last < line.length) parts.push(line.slice(last));
@@ -132,7 +138,8 @@ function RichText({ text, entityIds, selectEntity }: { text: string; entityIds: 
     return <>{blocks.map((block, blockIndex) => {
         const lines = block.split("\n").filter((line) => line.trim());
         if (lines.length && lines.every((line) => /^\s*([-*•]|\d+\.)\s+/.test(line))) {
-            return <ul key={blockIndex}>{lines.map((line, lineIndex) => <li key={lineIndex}>{inline(line.replace(/^\s*([-*•]|\d+\.)\s+/, ""), `${blockIndex}-${lineIndex}`)}</li>)}</ul>;
+            const items = lines.map((line, lineIndex) => <li key={lineIndex}>{inline(line.replace(/^\s*([-*•]|\d+\.)\s+/, ""), `${blockIndex}-${lineIndex}`)}</li>);
+            return /^\s*\d+\./.test(lines[0]) ? <ol key={blockIndex}>{items}</ol> : <ul key={blockIndex}>{items}</ul>;
         }
         return <p key={blockIndex}>{lines.map((line, lineIndex) => <span key={lineIndex}>{lineIndex > 0 && <br />}{inline(line, `${blockIndex}-${lineIndex}`)}</span>)}</p>;
     })}</>;

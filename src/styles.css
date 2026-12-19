@@ -94,7 +94,7 @@ fieldset { border: 0; border-top: 1px solid #2a2e32; padding: 16px 0 8px; margin
 .chat-suggestion:hover { border-color: #4a5158; background: #202428; }
 .chat-message { max-width: 100%; padding: 9px 11px; border-radius: 8px; font-size: 13px; line-height: 1.55; }
 .chat-message p { margin: 0 0 6px; } .chat-message p:last-child { margin-bottom: 0; }
-.chat-message ul { margin: 4px 0 6px; padding-left: 18px; list-style: disc; } .chat-message li { margin: 3px 0; }
+.chat-message ul, .chat-message ol { margin: 4px 0 6px; padding-left: 18px; } .chat-message ul { list-style: disc; } .chat-message ol { list-style: decimal; } .chat-message li { margin: 3px 0; }
 .chat-message.user { align-self: flex-end; max-width: 88%; background: #2b2f34; color: #eef0f2; }
 .chat-message.assistant { align-self: stretch; background: #181b1e; border: 1px solid #2a2e32; color: #dde1e5; }
 .entity-link { padding: 0; border: 0; background: none; color: #8ab4f8; font: inherit; cursor: pointer; text-decoration: underline; text-decoration-color: #8ab4f866; text-underline-offset: 2px; }
