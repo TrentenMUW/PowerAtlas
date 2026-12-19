@@ -159,6 +159,39 @@ export function GraphCanvas({ graph, selectedId, path, scaleByDegree, onSelectNo
     // Redraw for prop-only changes (selection, path, sizing mode).
     useEffect(requestDraw, [selectedId, path, scaleByDegree]);
 
+    // Bring a node chosen elsewhere (search, assistant links, details) into view; clicks on the canvas itself leave the view alone.
+    const pickedOnCanvas = useRef<string>(undefined);
+    useEffect(() => {
+        const picked = pickedOnCanvas.current; pickedOnCanvas.current = undefined;
+        if (!selectedId || selectedId === picked) return;
+        const node = nodes.current.find((item) => item.id === selectedId);
+        const element = canvas.current;
+        if (!node || node.x == null || node.y == null || !element) return;
+        // Centre within the part of the canvas not covered by an overlaid side panel (narrow screens).
+        const rect = element.getBoundingClientRect();
+        let left = rect.left, right = rect.right;
+        for (const panel of document.querySelectorAll<HTMLElement>(".right-panel.panel-open, .left-panel.panel-open")) {
+            const box = panel.getBoundingClientRect();
+            if (getComputedStyle(panel).position !== "absolute" || box.width >= rect.width * 0.9) continue;
+            if (box.left > rect.left + rect.width / 2) right = Math.min(right, box.left); else left = Math.max(left, box.right);
+        }
+        const offsetX = (left + right) / 2 - (rect.left + rect.width / 2);
+        autoFit.current = false;
+        const start = { ...view.current }, k = Math.max(start.k, 0.9);
+        const goal = { k, x: offsetX - node.x * k, y: -node.y * k };
+        if (reducedMotion()) { view.current = goal; requestDraw(); return; }
+        const began = performance.now();
+        let handle = 0;
+        const step = (now: number) => {
+            const t = Math.min(1, (now - began) / 450), ease = 1 - (1 - t) ** 3;
+            view.current = { k: start.k + (goal.k - start.k) * ease, x: start.x + (goal.x - start.x) * ease, y: start.y + (goal.y - start.y) * ease };
+            requestDraw();
+            if (t < 1) handle = requestAnimationFrame(step);
+        };
+        handle = requestAnimationFrame(step);
+        return () => cancelAnimationFrame(handle);
+    }, [selectedId]);
+
     // Pointer interaction: drag nodes, pan the background, wheel to zoom, click to select, hover to highlight.
     useEffect(() => {
         const element = canvas.current; if (!element) return;
@@ -238,7 +271,7 @@ export function GraphCanvas({ graph, selectedId, path, scaleByDegree, onSelectNo
             if (finished.node) { finished.node.fx = null; finished.node.fy = null; simulation.current?.alphaTarget(0); }
             element.style.cursor = "grab";
             if (finished.moved) return;
-            if (finished.node) { latest.current.onSelectNode(finished.node.id); return; }
+            if (finished.node) { pickedOnCanvas.current = finished.node.id; latest.current.onSelectNode(finished.node.id); return; }
             const edge = edgeAt(toWorld(event)); if (edge) latest.current.onSelectEdge(edge);
         };
         const leave = () => { if (!drag) { setHover(undefined); pull(undefined, undefined); } };
