@@ -17,7 +17,8 @@ export function buildChatContext(snapshot: Snapshot): string {
     const label = (id: string) => `${names.get(id) ?? id} (${id})`;
     const categories = new Map(snapshot.categories.map((item) => [item.id, item.label]));
     const groupsOf = new Map<string, string[]>();
-    for (const item of snapshot.entityCategories) groupsOf.set(item.entityId, [...(groupsOf.get(item.entityId) ?? []), categories.get(item.categoryId) ?? item.categoryId]);
+    // Each group carries its basis (e.g. "Convicted in 2021 of…"), which is often the only place such facts live.
+    for (const item of snapshot.entityCategories) groupsOf.set(item.entityId, [...(groupsOf.get(item.entityId) ?? []), `${categories.get(item.categoryId) ?? item.categoryId}${item.basis && item.categoryId !== "organization" ? ` (${clip(item.basis, 170)})` : ""}`]);
     const types = new Map(snapshot.relationshipTypes.map((item) => [item.id, item.label]));
     const factsOf = new Map<string, string[]>();
     for (const fact of snapshot.facts) factsOf.set(fact.entityId, [...(factsOf.get(fact.entityId) ?? []), `${fact.field}: ${[fact.value, fact.unit, fact.currency].filter(Boolean).join(" ")}${fact.asOf ? ` (as of ${fact.asOf})` : ""}`]);
@@ -34,7 +35,7 @@ export function buildChatContext(snapshot: Snapshot): string {
     lines.push("", "## People (id | name | groups | details)");
     for (const entity of snapshot.entities.filter((item) => item.kind === "person").sort((a, b) => a.displayName.localeCompare(b.displayName))) {
         const details = [birth.has(entity.id) ? `born ${birth.get(entity.id)}` : "", ...(factsOf.get(entity.id) ?? [])].filter(Boolean).join("; ");
-        lines.push(`${entity.id} | ${entity.displayName} | ${(groupsOf.get(entity.id) ?? []).filter((group) => group !== "Organization").join(", ")}${details ? ` | ${details}` : ""}`);
+        lines.push(`${entity.id} | ${entity.displayName} | ${(groupsOf.get(entity.id) ?? []).filter((group) => !group.startsWith("Organization")).join("; ")}${details ? ` | ${details}` : ""}`);
     }
     lines.push("", "## Organizations (id | name | type | details)");
     const orgType = new Map(snapshot.organizations.map((item) => [item.entityId, item.organizationType]));

@@ -6,6 +6,7 @@ import type { Snapshot } from "../domain/types";
 import { buildChatContext } from "./context";
 import { DEFAULT_MODEL, LIMITS, type ChatMessage } from "./prompt";
 import { callAnthropic, ChatError } from "./anthropic";
+import { chatTools } from "./tools";
 export { ChatError } from "./anthropic";
 
 /** Set at build time from the GitHub repository variable CHAT_ENDPOINT; empty means no hosted chat. */
@@ -31,6 +32,6 @@ export async function sendChat(messages: ChatMessage[], snapshot: Snapshot, sett
         return body.reply;
     }
     if (!settings.apiKey) throw new ChatError("Enter your Anthropic API key in the assistant settings.");
-    return callAnthropic({ apiKey: settings.apiKey, model: settings.model ?? DEFAULT_MODEL, context: buildChatContext(snapshot), messages: conversation, browser: true, signal });
+    return callAnthropic({ apiKey: settings.apiKey, model: settings.model ?? DEFAULT_MODEL, context: buildChatContext(snapshot), messages: conversation, browser: true, signal, tools: chatTools(snapshot) });
 }
 

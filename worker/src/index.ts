@@ -10,6 +10,7 @@
 import { readSnapshot } from "../../src/data/collections";
 import { buildChatContext } from "../../src/chat/context";
 import { callAnthropic, ChatError } from "../../src/chat/anthropic";
+import { chatTools, type ChatTools } from "../../src/chat/tools";
 import { DEFAULT_MODEL, LIMITS, type ChatMessage } from "../../src/chat/prompt";
 
 export interface Env {
@@ -26,21 +27,21 @@ export interface Env {
 const DEFAULT_DATA_URL = "https://trentenmuw.github.io/PowerAtlas/data/";
 const DEFAULT_ORIGINS = "https://trentenmuw.github.io,app://power-atlas,http://localhost:5173,http://localhost:4173";
 const CONTEXT_TTL_MS = 10 * 60 * 1000;
-let cached: { context: string; loadedAt: number; source: string } | undefined;
+let cached: { context: string; tools: ChatTools; loadedAt: number; source: string } | undefined;
 // Best-effort per-instance limiter, used when no rate-limiting binding is configured.
 const recent = new Map<string, number[]>();
 
-async function datasetContext(env: Env): Promise<string> {
+async function datasetContext(env: Env): Promise<{ context: string; tools: ChatTools }> {
     const base = env.DATA_URL ?? DEFAULT_DATA_URL;
-    if (cached && cached.source === base && Date.now() - cached.loadedAt < CONTEXT_TTL_MS) return cached.context;
+    if (cached && cached.source === base && Date.now() - cached.loadedAt < CONTEXT_TTL_MS) return cached;
     const snapshot = await readSnapshot(async (file) => {
         const response = await fetch(`${base}${file}`, { cf: { cacheTtl: 300 } } as RequestInit);
         if (!response.ok) throw new Error(`Could not load ${file} (${response.status})`);
         return response.json();
     });
     if (snapshot.manifest.preview) throw new Error("Refusing to serve a draft preview dataset.");
-    cached = { context: buildChatContext(snapshot), loadedAt: Date.now(), source: base };
-    return cached.context;
+    cached = { context: buildChatContext(snapshot), tools: chatTools(snapshot), loadedAt: Date.now(), source: base };
+    return cached;
 }
 
 function isValidConversation(value: unknown): value is ChatMessage[] {
@@ -80,8 +81,8 @@ export default {
         if (!isValidConversation(messages)) return json(400, { error: `Send 1–${LIMITS.maxMessages} messages of up to ${LIMITS.maxMessageChars} characters, starting and ending with the user.` });
 
         try {
-            const context = await datasetContext(env);
-            const reply = await callAnthropic({ apiKey: env.ANTHROPIC_API_KEY, model: env.MODEL ?? DEFAULT_MODEL, context, messages });
+            const { context, tools } = await datasetContext(env);
+            const reply = await callAnthropic({ apiKey: env.ANTHROPIC_API_KEY, model: env.MODEL ?? DEFAULT_MODEL, context, messages, tools });
             return json(200, { reply });
         } catch (error) {
             const message = error instanceof ChatError ? error.message : "The assistant could not answer right now.";

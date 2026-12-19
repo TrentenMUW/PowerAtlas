@@ -5,6 +5,7 @@ import { buildChatContext } from "../src/chat/context";
 import { trimConversation } from "../src/chat/client";
 import { ENTITY_LINK, LIMITS } from "../src/chat/prompt";
 import { callAnthropic } from "../src/chat/anthropic";
+import { chatTools } from "../src/chat/tools";
 import { publishedSnapshot } from "../src/domain/publication";
 import worker from "../worker/src/index";
 
@@ -95,5 +96,51 @@ describe("Claude replies", () => {
         vi.stubGlobal("fetch", vi.fn(async () => new Response(JSON.stringify({ content: [{ type: "text", text: "Partial list" }], stop_reason: "max_tokens" }), { status: 200 })));
         const reply = await callAnthropic({ apiKey: "k", model: "m", context: "c", messages: [{ role: "user", content: "q" }] });
         expect(reply).toMatch(/^Partial list/); expect(reply).toMatch(/cut short/);
+    });
+});
+
+describe("chat tools", () => {
+    const tools = chatTools(snapshot);
+    const run = (name: string, input: Record<string, unknown>) => JSON.parse(tools.run(name, input));
+
+    it("finds a shortest path by id or name and can route around an entity", () => {
+        const a = snapshot.entities.find((entity) => entity.id === "person-b")!, b = snapshot.entities.find((entity) => entity.id === "company-c")!;
+        const path = run("find_path", { from: a.id, to: b.displayName });
+        expect(path.found).toBe(true);
+        expect(path.path[0]).toContain(a.id);
+        expect(path.steps).toHaveLength(path.length);
+        expect(path.length).toBe(2);
+        {
+            const middle = path.path[1].match(/\(([^)]+)\)$/)[1];
+            const detour = run("find_path", { from: a.id, to: b.id, avoid: [middle] });
+            expect(JSON.stringify(detour.path ?? [])).not.toContain(`(${middle})`);
+        }
+        expect(run("find_path", { from: "person-nobody", to: a.id }).error).toMatch(/Unknown entity/);
+    });
+    it("ranks by direct connections and counts people exactly", () => {
+        const ranked = run("rank_entities", { kind: "person", limit: 2 }).ranked;
+        expect(ranked).toHaveLength(2);
+        expect(ranked[0].directConnections).toBeGreaterThanOrEqual(ranked[1].directConnections);
+        const counts = run("count_people", { by: "group" });
+        expect(counts.totalPeople).toBe(snapshot.entities.filter((entity) => entity.kind === "person").length);
+        expect(run("rank_entities", { group: "no-such-group" }).error).toMatch(/Unknown group/);
+    });
+    it("runs the tool loop: the model asks for a tool, gets the result, then answers", async () => {
+        const bodies: { messages: { role: string; content: unknown }[]; tools?: unknown[] }[] = [];
+        let turn = 0;
+        vi.stubGlobal("fetch", vi.fn(async (_url: string, init?: RequestInit) => {
+            bodies.push(JSON.parse(String(init?.body)));
+            const reply = turn++ === 0
+                ? { stop_reason: "tool_use", content: [{ type: "tool_use", id: "t1", name: "count_people", input: { by: "group" } }] }
+                : { stop_reason: "end_turn", content: [{ type: "text", text: "Counted exactly." }] };
+            return new Response(JSON.stringify(reply), { status: 200 });
+        }));
+        const reply = await callAnthropic({ apiKey: "k", model: "m", context: "c", messages: [{ role: "user", content: "How many?" }], tools });
+        expect(reply).toBe("Counted exactly.");
+        expect(bodies).toHaveLength(2);
+        expect(bodies[0].tools).toHaveLength(3);
+        const result = bodies[1].messages[2].content as { type: string; tool_use_id: string; content: string }[];
+        expect(result[0]).toMatchObject({ type: "tool_result", tool_use_id: "t1" });
+        expect(JSON.parse(result[0].content).totalPeople).toBeGreaterThan(0);
     });
 });

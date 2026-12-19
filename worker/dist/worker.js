@@ -46,7 +46,7 @@ function buildChatContext(snapshot) {
   const label = (id) => `${names.get(id) ?? id} (${id})`;
   const categories = new Map(snapshot.categories.map((item) => [item.id, item.label]));
   const groupsOf = /* @__PURE__ */ new Map();
-  for (const item of snapshot.entityCategories) groupsOf.set(item.entityId, [...groupsOf.get(item.entityId) ?? [], categories.get(item.categoryId) ?? item.categoryId]);
+  for (const item of snapshot.entityCategories) groupsOf.set(item.entityId, [...groupsOf.get(item.entityId) ?? [], `${categories.get(item.categoryId) ?? item.categoryId}${item.basis && item.categoryId !== "organization" ? ` (${clip(item.basis, 170)})` : ""}`]);
   const types = new Map(snapshot.relationshipTypes.map((item) => [item.id, item.label]));
   const factsOf = /* @__PURE__ */ new Map();
   for (const fact of snapshot.facts) factsOf.set(fact.entityId, [...factsOf.get(fact.entityId) ?? [], `${fact.field}: ${[fact.value, fact.unit, fact.currency].filter(Boolean).join(" ")}${fact.asOf ? ` (as of ${fact.asOf})` : ""}`]);
@@ -61,7 +61,7 @@ function buildChatContext(snapshot) {
   lines.push("", "## People (id | name | groups | details)");
   for (const entity of snapshot.entities.filter((item) => item.kind === "person").sort((a, b) => a.displayName.localeCompare(b.displayName))) {
     const details = [birth.has(entity.id) ? `born ${birth.get(entity.id)}` : "", ...factsOf.get(entity.id) ?? []].filter(Boolean).join("; ");
-    lines.push(`${entity.id} | ${entity.displayName} | ${(groupsOf.get(entity.id) ?? []).filter((group) => group !== "Organization").join(", ")}${details ? ` | ${details}` : ""}`);
+    lines.push(`${entity.id} | ${entity.displayName} | ${(groupsOf.get(entity.id) ?? []).filter((group) => !group.startsWith("Organization")).join("; ")}${details ? ` | ${details}` : ""}`);
   }
   lines.push("", "## Organizations (id | name | type | details)");
   const orgType = new Map(snapshot.organizations.map((item) => [item.entityId, item.organizationType]));
@@ -95,7 +95,9 @@ var SYSTEM_PROMPT = `You are the research assistant inside Power Atlas, a graph 
 
 Answer only from the dataset below. It is the single source of truth for this conversation.
 - If the dataset does not contain something, say so plainly ("The dataset doesn't record\u2026") rather than using outside knowledge. You may name what kind of record would answer it.
-- When you mention a person or organization that is in the dataset, write it as [[entity-id|Display Name]], for example [[person-elon-musk|Elon Musk]]. The app turns these into links that select the node on the graph. Use only ids that appear in the dataset.
+- When you mention a person or organization that is in the dataset, write it as [[entity-id|Display Name]], for example [[person-elon-musk|Elon Musk]]. The link text must be the entity's own name, never a role or office. The app turns these into links that select the node on the graph. Use only ids that appear in the dataset.
+- Use the tools for anything you would otherwise have to work out across many records: find_path for indirect connections (with avoid to route around someone), rank_entities for "most connected" questions, count_people for any count of people. Report their results exactly; do not estimate counts yourself.
+- Facts about a person's legal history or status (convictions, indictments, bans) may appear in the description beside their group, not only in relationships. Check both.
 - When a claim rests on a specific relationship, event or statement, you may add its record id in parentheses, e.g. (rel-musk-leads-tesla).
 - A connection is not evidence of influence, coordination, friendship or wrongdoing. Do not speculate about motives or hidden ties, and do not draw conclusions the records do not state.
 - Dates matter: distinguish current roles from past ones, and note roles that change in January 2027 when relevant.
@@ -104,33 +106,290 @@ Answer only from the dataset below. It is the single source of truth for this co
 
 // src/chat/anthropic.ts
 var ANTHROPIC_URL = "https://api.anthropic.com/v1/messages";
+var MAX_TOOL_ROUNDS = 5;
 var ChatError = class extends Error {
 };
-async function callAnthropic({ apiKey, model, context, messages, browser = false, signal }) {
+async function callAnthropic({ apiKey, model, context, messages, browser = false, signal, tools }) {
   const headers = { "content-type": "application/json", "x-api-key": apiKey, "anthropic-version": "2023-06-01" };
   if (browser) headers["anthropic-dangerous-direct-browser-access"] = "true";
-  const response = await fetch(ANTHROPIC_URL, {
-    method: "POST",
-    headers,
-    signal,
-    body: JSON.stringify({
-      model,
-      max_tokens: LIMITS.maxOutputTokens,
-      system: [{ type: "text", text: SYSTEM_PROMPT }, { type: "text", text: context, cache_control: { type: "ephemeral" } }],
-      messages
-    })
-  });
-  const body = await response.json().catch(() => ({}));
-  if (!response.ok) {
-    const reason = body.error?.message ?? `HTTP ${response.status}`;
-    throw new ChatError(response.status === 401 ? "The API key was rejected. Check it in the assistant settings." : response.status === 429 ? "Rate limit reached. Wait a moment and try again." : `Claude returned an error: ${reason}`);
-  }
-  const text = (body.content ?? []).filter((block) => block.type === "text").map((block) => block.text ?? "").join("").trim();
-  if (body.stop_reason === "refusal") throw new ChatError("Claude declined to answer that question as asked. Try asking about one person's connections instead.");
-  if (!text) throw new ChatError(body.stop_reason === "max_tokens" ? "That question needs a longer answer than the assistant allows. Try narrowing it, for example to one person or one organization." : `Claude returned an empty answer${body.stop_reason ? ` (stop reason: ${body.stop_reason})` : ""}.`);
-  return body.stop_reason === "max_tokens" ? `${text}
+  const conversation = messages.map((message) => ({ role: message.role, content: message.content }));
+  for (let round = 0; ; round++) {
+    const useTools = Boolean(tools) && round < MAX_TOOL_ROUNDS;
+    const response = await fetch(ANTHROPIC_URL, {
+      method: "POST",
+      headers,
+      signal,
+      body: JSON.stringify({
+        model,
+        max_tokens: LIMITS.maxOutputTokens,
+        system: [{ type: "text", text: SYSTEM_PROMPT }, { type: "text", text: context, cache_control: { type: "ephemeral" } }],
+        ...tools ? { tools: tools.definitions, ...useTools ? {} : { tool_choice: { type: "none" } } } : {},
+        messages: conversation
+      })
+    });
+    const body = await response.json().catch(() => ({}));
+    if (!response.ok) {
+      const reason = body.error?.message ?? `HTTP ${response.status}`;
+      throw new ChatError(response.status === 401 ? "The API key was rejected. Check it in the assistant settings." : response.status === 429 ? "Rate limit reached. Wait a moment and try again." : `Claude returned an error: ${reason}`);
+    }
+    const content = body.content ?? [];
+    const calls = content.filter((block) => block.type === "tool_use");
+    if (body.stop_reason === "tool_use" && calls.length && useTools) {
+      conversation.push({ role: "assistant", content });
+      conversation.push({ role: "user", content: calls.map((call) => ({ type: "tool_result", tool_use_id: call.id, content: tools.run(call.name, call.input ?? {}) })) });
+      continue;
+    }
+    const text = content.filter((block) => block.type === "text").map((block) => block.text ?? "").join("").trim();
+    if (body.stop_reason === "refusal") throw new ChatError("Claude declined to answer that question as asked. Try asking about one person's connections instead.");
+    if (!text) throw new ChatError(body.stop_reason === "max_tokens" ? "That question needs a longer answer than the assistant allows. Try narrowing it, for example to one person or one organization." : `Claude returned an empty answer${body.stop_reason ? ` (stop reason: ${body.stop_reason})` : ""}.`);
+    return body.stop_reason === "max_tokens" ? `${text}
 
 *(Answer cut short at the length limit. Ask a narrower follow-up for the rest.)*` : text;
+  }
+}
+
+// src/domain/dates.ts
+function dateBounds(value) {
+  if (value.length === 4) return [`${value}-01-01`, `${value}-12-31`];
+  if (value.length === 7) {
+    const [year, month] = value.split("-").map(Number);
+    const last = new Date(Date.UTC(year, month, 0)).getUTCDate();
+    return [`${value}-01`, `${value}-${String(last).padStart(2, "0")}`];
+  }
+  return [value, value];
+}
+function overlaps(start, end, from, to, openEnded = false) {
+  if (!from && !to) return true;
+  if (!start && !end) return false;
+  const intervalStart = dateBounds(start ?? end)[0];
+  const intervalEnd = !end && openEnded ? "9999-12-31" : dateBounds(end ?? start)[1];
+  return (!from || intervalEnd >= dateBounds(from)[0]) && (!to || intervalStart <= dateBounds(to)[1]);
+}
+
+// src/domain/graph.ts
+var pairKey = (a, b) => [a, b].sort().join("::");
+var indexes = /* @__PURE__ */ new WeakMap();
+var push = (map, key, value) => {
+  const list = map.get(key);
+  if (list) list.push(value);
+  else map.set(key, [value]);
+};
+function indexFor(snapshot) {
+  const cached2 = indexes.get(snapshot);
+  if (cached2) return cached2;
+  const verified = /* @__PURE__ */ new Map();
+  for (const revision of snapshot.revisions) if (revision.status === "verified") verified.set(revision.id, `${revision.recordKind}:${revision.recordId}`);
+  const evidence = /* @__PURE__ */ new Map();
+  for (const item of snapshot.evidence) {
+    const key = verified.get(item.revisionId);
+    if (key && item.supportType === "supports") push(evidence, key, item);
+  }
+  const topics = /* @__PURE__ */ new Map();
+  for (const item of snapshot.topicJunctions) {
+    if (item.eventId) push(topics, `event:${item.eventId}`, item.topicId);
+    if (item.relationshipId) push(topics, `relationship:${item.relationshipId}`, item.topicId);
+  }
+  const categories = /* @__PURE__ */ new Map();
+  for (const item of snapshot.entityCategories) push(categories, item.entityId, item.categoryId);
+  const { parties, partyOf } = partyAffiliations(snapshot);
+  const index = { evidence, events: new Map(snapshot.events.map((item) => [item.id, item])), topics, categories, parties, partyOf };
+  indexes.set(snapshot, index);
+  return index;
+}
+var isPartyType = (type) => /political party/i.test(type);
+function partyAffiliations(snapshot) {
+  const parties = new Set(snapshot.organizations.filter((item) => isPartyType(item.organizationType)).map((item) => item.entityId));
+  const names = new Map(snapshot.entities.map((item) => [item.id, item.displayName]));
+  const partyOf = /* @__PURE__ */ new Map();
+  const current = snapshot.relationships.filter((item) => parties.has(item.targetEntityId) && item.typeId === "member_of" && !item.validTo).sort((a, b) => (a.validFrom ?? "").localeCompare(b.validFrom ?? ""));
+  for (const item of current) partyOf.set(item.sourceEntityId, { id: item.targetEntityId, name: names.get(item.targetEntityId) ?? item.targetEntityId });
+  return { parties, partyOf };
+}
+function projectGraph(snapshot, filters) {
+  const index = indexFor(snapshot);
+  const wantedCategories = new Set(filters.categoryIds), wantedTypes = new Set(filters.contributionTypes), wantedTopics = new Set(filters.topicIds);
+  const hasTopic = (key) => (index.topics.get(key) ?? []).some((id) => wantedTopics.has(id));
+  const visibleEntities = snapshot.entities.filter((entity) => {
+    if (entity.kind === "organization" && (!filters.includeOrganizations || index.parties.has(entity.id))) return false;
+    if (!wantedCategories.size) return true;
+    return (index.categories.get(entity.id) ?? []).some((id) => wantedCategories.has(id));
+  });
+  const visibleIds = new Set(visibleEntities.map((item) => item.id));
+  const contributions = [];
+  for (const relationship of snapshot.relationships) {
+    if (!visibleIds.has(relationship.sourceEntityId) || !visibleIds.has(relationship.targetEntityId)) continue;
+    if (wantedTypes.size && !wantedTypes.has(relationship.typeId)) continue;
+    if (wantedTopics.size && !hasTopic(`relationship:${relationship.id}`)) continue;
+    if (!overlaps(relationship.validFrom, relationship.validTo, filters.dateFrom, filters.dateTo, relationship.endState === "ongoing")) continue;
+    const type = snapshot.relationshipTypes.find((item) => item.id === relationship.typeId);
+    contributions.push({ id: relationship.id, kind: "relationship", type: relationship.typeId, sourceEntityId: relationship.sourceEntityId, targetEntityId: relationship.targetEntityId, directed: type?.directed ?? true, description: relationship.description, start: relationship.validFrom, end: relationship.validTo, evidence: index.evidence.get(`relationship:${relationship.id}`) ?? [] });
+  }
+  for (const interaction of snapshot.interactions) {
+    const event = index.events.get(interaction.eventId);
+    if (!event || !visibleIds.has(interaction.sourceEntityId) || !visibleIds.has(interaction.targetEntityId)) continue;
+    if (wantedTypes.size && !wantedTypes.has(interaction.type)) continue;
+    if (wantedTopics.size && !hasTopic(`event:${event.id}`)) continue;
+    if (!overlaps(event.start, event.end, filters.dateFrom, filters.dateTo)) continue;
+    contributions.push({ id: interaction.id, kind: "interaction", type: interaction.type, sourceEntityId: interaction.sourceEntityId, targetEntityId: interaction.targetEntityId, directed: interaction.directed, description: interaction.description, start: event.start, end: event.end, eventId: event.id, evidence: index.evidence.get(`interaction:${interaction.id}`) ?? [] });
+  }
+  const grouped = /* @__PURE__ */ new Map();
+  for (const item of contributions) push(grouped, pairKey(item.sourceEntityId, item.targetEntityId), item);
+  const edges = [...grouped.entries()].sort(([a], [b]) => a.localeCompare(b)).map(([id, items]) => ({
+    id,
+    source: id.split("::")[0],
+    target: id.split("::")[1],
+    contributions: items.sort((a, b) => (a.start ?? "9999").localeCompare(b.start ?? "9999") || a.id.localeCompare(b.id)),
+    relationshipCount: items.filter((item) => item.kind === "relationship").length,
+    eventCount: new Set(items.filter((item) => item.eventId).map((item) => item.eventId)).size
+  }));
+  const degree = /* @__PURE__ */ new Map();
+  for (const edge of edges) {
+    if (!degree.has(edge.source)) degree.set(edge.source, /* @__PURE__ */ new Set());
+    if (!degree.has(edge.target)) degree.set(edge.target, /* @__PURE__ */ new Set());
+    degree.get(edge.source).add(edge.target);
+    degree.get(edge.target).add(edge.source);
+  }
+  const nodes = visibleEntities.filter((entity) => !filters.hideIsolated || degree.has(entity.id)).map((entity) => ({ entity, id: entity.id, categories: index.categories.get(entity.id) ?? [], neighborCount: degree.get(entity.id)?.size ?? 0, ...index.partyOf.has(entity.id) ? { party: index.partyOf.get(entity.id) } : {} }));
+  return { nodes, edges };
+}
+function shortestPath(graph, start, goal) {
+  if (start === goal) return graph.nodes.some((node) => node.id === start) ? [start] : null;
+  const adjacency = /* @__PURE__ */ new Map();
+  for (const edge of graph.edges) {
+    push(adjacency, edge.source, edge.target);
+    push(adjacency, edge.target, edge.source);
+  }
+  for (const values of adjacency.values()) values.sort();
+  const queue = [start];
+  const previous = /* @__PURE__ */ new Map([[start, null]]);
+  for (let head = 0; head < queue.length; head++) {
+    const current = queue[head];
+    for (const next of adjacency.get(current) ?? []) {
+      if (previous.has(next)) continue;
+      previous.set(next, current);
+      if (next === goal) {
+        const path = [goal];
+        let cursor = current;
+        while (cursor) {
+          path.push(cursor);
+          cursor = previous.get(cursor) ?? null;
+        }
+        return path.reverse();
+      }
+      queue.push(next);
+    }
+  }
+  return null;
+}
+
+// src/chat/tools.ts
+var everything = { includeOrganizations: true, categoryIds: [], contributionTypes: [], topicIds: [], hideIsolated: false };
+var MAX_LIMIT = 30;
+var TOOL_DEFINITIONS = [
+  {
+    name: "find_path",
+    description: "Find the shortest chain of recorded links between two entities in the dataset (political parties are never used as steps). Use this for any 'how is X connected to Y' question where the link is not direct, instead of searching the relationship list yourself. Returns every step with its record ids.",
+    input_schema: {
+      type: "object",
+      properties: {
+        from: { type: "string", description: "Entity id (preferred) or exact display name." },
+        to: { type: "string", description: "Entity id (preferred) or exact display name." },
+        avoid: { type: "array", items: { type: "string" }, description: "Entity ids or names the path must not pass through, e.g. ['person-donald-trump']." },
+        people_only: { type: "boolean", description: "If true, only people may be steps (no organizations)." }
+      },
+      required: ["from", "to"]
+    }
+  },
+  {
+    name: "rank_entities",
+    description: "Rank entities by how many distinct other entities they are directly linked to (parties excluded). Use this for 'who/which is most connected' questions instead of counting by hand.",
+    input_schema: {
+      type: "object",
+      properties: {
+        kind: { type: "string", enum: ["person", "organization"], description: "Limit to people or to organizations." },
+        group: { type: "string", description: "Limit to one display group, by id or label (e.g. 'senator', 'Billionaire')." },
+        organization_type: { type: "string", description: "Limit organizations to a type, e.g. 'federal agency', 'company'." },
+        exclude: { type: "array", items: { type: "string" }, description: "Entity ids or names to leave out of the ranking." },
+        limit: { type: "integer", description: `How many to return (1\u2013${MAX_LIMIT}, default 10).` }
+      }
+    }
+  },
+  {
+    name: "count_people",
+    description: "Exact counts of people by current political party or by display group, with the names in each bucket. Use this for any 'how many' question about people instead of counting by hand.",
+    input_schema: {
+      type: "object",
+      properties: {
+        by: { type: "string", enum: ["party", "group"], description: "Count by current party membership or by display group." },
+        group: { type: "string", description: "With by='party', count only people in this display group (id or label)." }
+      },
+      required: ["by"]
+    }
+  }
+];
+function chatTools(snapshot) {
+  let graph;
+  const full = () => graph ??= projectGraph(snapshot, everything);
+  const byId = new Map(snapshot.entities.map((entity) => [entity.id, entity]));
+  const byName = new Map(snapshot.entities.map((entity) => [entity.displayName.toLowerCase(), entity]));
+  const categoryLabel = new Map(snapshot.categories.map((item) => [item.id, item.label]));
+  const categoryId = (value) => snapshot.categories.find((item) => item.id === value.toLowerCase() || item.label.toLowerCase() === value.toLowerCase())?.id;
+  const resolve = (value) => typeof value === "string" ? byId.get(value) ?? byName.get(value.trim().toLowerCase()) : void 0;
+  const name = (id) => byId.get(id)?.displayName ?? id;
+  const findPath = (input) => {
+    const from = resolve(input.from), to = resolve(input.to);
+    if (!from || !to) return { error: `Unknown entity: ${!from ? input.from : input.to}. Use an id from the dataset.` };
+    const avoid = new Set((Array.isArray(input.avoid) ? input.avoid : []).map((value) => resolve(value)?.id).filter((id) => Boolean(id)));
+    const base = input.people_only ? projectGraph(snapshot, { ...everything, includeOrganizations: false }) : full();
+    const filtered = avoid.size ? { nodes: base.nodes.filter((node) => !avoid.has(node.id)), edges: base.edges.filter((edge) => !avoid.has(edge.source) && !avoid.has(edge.target)) } : base;
+    const ids = shortestPath(filtered, from.id, to.id);
+    if (!ids) return { found: false, note: "No chain of recorded links connects them under these conditions." };
+    const steps = ids.slice(1).map((id, index) => {
+      const previous = ids[index];
+      const edge = filtered.edges.find((item) => item.source === previous && item.target === id || item.source === id && item.target === previous);
+      return { from: `${name(previous)} (${previous})`, to: `${name(id)} (${id})`, records: edge.contributions.slice(0, 3).map((item) => `${item.id}: ${name(item.sourceEntityId)} \u2014${item.type}\u2192 ${name(item.targetEntityId)}: ${item.description}`) };
+    });
+    return { found: true, length: steps.length, path: ids.map((id) => `${name(id)} (${id})`), steps, note: "This is one shortest chain; others of the same length may exist." };
+  };
+  const rank = (input) => {
+    const group = typeof input.group === "string" ? categoryId(input.group) : void 0;
+    if (input.group && !group) return { error: `Unknown group: ${input.group}. Groups: ${snapshot.categories.map((item) => item.label).join(", ")}.` };
+    const orgType = typeof input.organization_type === "string" ? input.organization_type.toLowerCase() : void 0;
+    const types = new Map(snapshot.organizations.map((item) => [item.entityId, item.organizationType.toLowerCase()]));
+    const exclude = new Set((Array.isArray(input.exclude) ? input.exclude : []).map((value) => resolve(value)?.id).filter(Boolean));
+    const limit = Math.min(MAX_LIMIT, Math.max(1, Number(input.limit) || 10));
+    const ranked = full().nodes.filter((node) => !input.kind || node.entity.kind === input.kind).filter((node) => !group || node.categories.includes(group)).filter((node) => !orgType || types.get(node.id)?.includes(orgType)).filter((node) => !exclude.has(node.id)).sort((a, b) => b.neighborCount - a.neighborCount || a.entity.displayName.localeCompare(b.entity.displayName)).slice(0, limit).map((node, index) => ({ rank: index + 1, entity: `${node.entity.displayName} (${node.id})`, directConnections: node.neighborCount }));
+    return { ranked, note: "Counts distinct directly linked entities; political parties are not counted." };
+  };
+  const count = (input) => {
+    const people = snapshot.entities.filter((entity) => entity.kind === "person");
+    const groupsOf = /* @__PURE__ */ new Map();
+    for (const item of snapshot.entityCategories) groupsOf.set(item.entityId, [...groupsOf.get(item.entityId) ?? [], item.categoryId]);
+    const buckets = /* @__PURE__ */ new Map();
+    const add = (key, id) => buckets.set(key, [...buckets.get(key) ?? [], name(id)]);
+    if (input.by === "party") {
+      const group = typeof input.group === "string" ? categoryId(input.group) : void 0;
+      if (input.group && !group) return { error: `Unknown group: ${input.group}.` };
+      const { partyOf } = partyAffiliations(snapshot);
+      for (const person of people) if (!group || (groupsOf.get(person.id) ?? []).includes(group)) add(partyOf.get(person.id)?.name ?? "No party recorded", person.id);
+    } else {
+      for (const person of people) for (const id of groupsOf.get(person.id) ?? []) if (id !== "organization" && categoryLabel.has(id)) add(categoryLabel.get(id), person.id);
+    }
+    return {
+      totalPeople: people.length,
+      counts: Object.fromEntries([...buckets.entries()].sort((a, b) => b[1].length - a[1].length).map(([key, names]) => [key, { count: names.length, names: names.sort() }])),
+      note: input.by === "party" ? "Party is the current recorded membership; people without one are listed separately." : "A person can be in more than one group."
+    };
+  };
+  const run = (toolName, input) => {
+    try {
+      const result = toolName === "find_path" ? findPath(input) : toolName === "rank_entities" ? rank(input) : toolName === "count_people" ? count(input) : { error: `Unknown tool ${toolName}.` };
+      return JSON.stringify(result);
+    } catch (error) {
+      return JSON.stringify({ error: `Tool failed: ${error instanceof Error ? error.message : String(error)}` });
+    }
+  };
+  return { definitions: TOOL_DEFINITIONS, run };
 }
 
 // worker/src/index.ts
@@ -141,15 +400,15 @@ var cached;
 var recent = /* @__PURE__ */ new Map();
 async function datasetContext(env) {
   const base = env.DATA_URL ?? DEFAULT_DATA_URL;
-  if (cached && cached.source === base && Date.now() - cached.loadedAt < CONTEXT_TTL_MS) return cached.context;
+  if (cached && cached.source === base && Date.now() - cached.loadedAt < CONTEXT_TTL_MS) return cached;
   const snapshot = await readSnapshot(async (file) => {
     const response = await fetch(`${base}${file}`, { cf: { cacheTtl: 300 } });
     if (!response.ok) throw new Error(`Could not load ${file} (${response.status})`);
     return response.json();
   });
   if (snapshot.manifest.preview) throw new Error("Refusing to serve a draft preview dataset.");
-  cached = { context: buildChatContext(snapshot), loadedAt: Date.now(), source: base };
-  return cached.context;
+  cached = { context: buildChatContext(snapshot), tools: chatTools(snapshot), loadedAt: Date.now(), source: base };
+  return cached;
 }
 function isValidConversation(value) {
   return Array.isArray(value) && value.length > 0 && value.length <= LIMITS.maxMessages && value.every((message) => message && (message.role === "user" || message.role === "assistant") && typeof message.content === "string" && message.content.length > 0 && message.content.length <= LIMITS.maxMessageChars) && value[0].role === "user" && value[value.length - 1].role === "user";
@@ -184,8 +443,8 @@ var index_default = {
     }
     if (!isValidConversation(messages)) return json(400, { error: `Send 1\u2013${LIMITS.maxMessages} messages of up to ${LIMITS.maxMessageChars} characters, starting and ending with the user.` });
     try {
-      const context = await datasetContext(env);
-      const reply = await callAnthropic({ apiKey: env.ANTHROPIC_API_KEY, model: env.MODEL ?? DEFAULT_MODEL, context, messages });
+      const { context, tools } = await datasetContext(env);
+      const reply = await callAnthropic({ apiKey: env.ANTHROPIC_API_KEY, model: env.MODEL ?? DEFAULT_MODEL, context, messages, tools });
       return json(200, { reply });
     } catch (error) {
       const message = error instanceof ChatError ? error.message : "The assistant could not answer right now.";
