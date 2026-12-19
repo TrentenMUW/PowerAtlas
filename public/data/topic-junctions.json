@@ -25,6 +25,26 @@
         "eventId": "event-2026-10-23-trump-donalds-rally"
     },
     {
+        "id": "rel-access-industries-owns-warner-music-group:topic:media",
+        "topicId": "media",
+        "relationshipId": "rel-access-industries-owns-warner-music-group"
+    },
+    {
+        "id": "rel-alexandr-wang-employed-by-meta:topic:ai",
+        "topicId": "ai",
+        "relationshipId": "rel-alexandr-wang-employed-by-meta"
+    },
+    {
+        "id": "rel-alexandr-wang-founded-scale-ai:topic:ai",
+        "topicId": "ai",
+        "relationshipId": "rel-alexandr-wang-founded-scale-ai"
+    },
+    {
+        "id": "rel-alexandr-wang-leads-scale-ai:topic:ai",
+        "topicId": "ai",
+        "relationshipId": "rel-alexandr-wang-leads-scale-ai"
+    },
+    {
         "id": "rel-alphabet-owns-deepmind:topic:ai",
         "topicId": "ai",
         "relationshipId": "rel-alphabet-owns-deepmind"
@@ -40,6 +60,11 @@
         "relationshipId": "rel-amazon-stake-anthropic"
     },
     {
+        "id": "rel-andreessen-horowitz-owns-thinking-machines-lab:topic:ai",
+        "topicId": "ai",
+        "relationshipId": "rel-andreessen-horowitz-owns-thinking-machines-lab"
+    },
+    {
         "id": "rel-ben-horowitz-donated-to-fairshake:topic:elections",
         "topicId": "elections",
         "relationshipId": "rel-ben-horowitz-donated-to-fairshake"
@@ -53,6 +78,11 @@
         "id": "rel-bezos-owns-wapo:topic:media",
         "topicId": "media",
         "relationshipId": "rel-bezos-owns-wapo"
+    },
+    {
+        "id": "rel-brian-armstrong-donated-to-fairshake:topic:elections",
+        "topicId": "elections",
+        "relationshipId": "rel-brian-armstrong-donated-to-fairshake"
     },
     {
         "id": "rel-brin-board-alphabet:topic:ai",
@@ -85,6 +115,16 @@
         "relationshipId": "rel-demis-hassabis-leads-google-deepmind"
     },
     {
+        "id": "rel-donald-trump-endorsed-josh-hawley:topic:elections",
+        "topicId": "elections",
+        "relationshipId": "rel-donald-trump-endorsed-josh-hawley"
+    },
+    {
+        "id": "rel-donald-trump-endorsed-mike-braun:topic:elections",
+        "topicId": "elections",
+        "relationshipId": "rel-donald-trump-endorsed-mike-braun"
+    },
+    {
         "id": "rel-dustin-moskovitz-donated-to-future-forward:topic:elections",
         "topicId": "elections",
         "relationshipId": "rel-dustin-moskovitz-donated-to-future-forward"
@@ -105,6 +145,16 @@
         "relationshipId": "rel-jensen-huang-leads-nvidia"
     },
     {
+        "id": "rel-joe-rogan-endorsed-donald-trump:topic:elections",
+        "topicId": "elections",
+        "relationshipId": "rel-joe-rogan-endorsed-donald-trump"
+    },
+    {
+        "id": "rel-joe-rogan-endorsed-donald-trump:topic:media",
+        "topicId": "media",
+        "relationshipId": "rel-joe-rogan-endorsed-donald-trump"
+    },
+    {
         "id": "rel-ken-griffin-donated-to-congressional-leadership-fund:topic:elections",
         "topicId": "elections",
         "relationshipId": "rel-ken-griffin-donated-to-congressional-leadership-fund"
@@ -115,9 +165,19 @@
         "relationshipId": "rel-ken-griffin-donated-to-senate-leadership-fund"
     },
     {
+        "id": "rel-kimberly-guilfoyle-employed-by-fox-corp:topic:media",
+        "topicId": "media",
+        "relationshipId": "rel-kimberly-guilfoyle-employed-by-fox-corp"
+    },
+    {
         "id": "rel-koch-funds-afp:topic:elections",
         "topicId": "elections",
         "relationshipId": "rel-koch-funds-afp"
+    },
+    {
+        "id": "rel-len-blavatnik-donated-to-senate-leadership-fund:topic:elections",
+        "topicId": "elections",
+        "relationshipId": "rel-len-blavatnik-donated-to-senate-leadership-fund"
     },
     {
         "id": "rel-lisa-su-leads-amd:topic:ai",
@@ -140,6 +200,11 @@
         "relationshipId": "rel-meta-donated-inaugural"
     },
     {
+        "id": "rel-meta-owns-scale-ai:topic:ai",
+        "topicId": "ai",
+        "relationshipId": "rel-meta-owns-scale-ai"
+    },
+    {
         "id": "rel-michael-bloomberg-donated-to-future-forward:topic:elections",
         "topicId": "elections",
         "relationshipId": "rel-michael-bloomberg-donated-to-future-forward"
@@ -148,6 +213,21 @@
         "id": "rel-microsoft-stake-openai:topic:ai",
         "topicId": "ai",
         "relationshipId": "rel-microsoft-stake-openai"
+    },
+    {
+        "id": "rel-mira-murati-employed-by-openai:topic:ai",
+        "topicId": "ai",
+        "relationshipId": "rel-mira-murati-employed-by-openai"
+    },
+    {
+        "id": "rel-mira-murati-founded-thinking-machines-lab:topic:ai",
+        "topicId": "ai",
+        "relationshipId": "rel-mira-murati-founded-thinking-machines-lab"
+    },
+    {
+        "id": "rel-mira-murati-leads-thinking-machines-lab:topic:ai",
+        "topicId": "ai",
+        "relationshipId": "rel-mira-murati-leads-thinking-machines-lab"
     },
     {
         "id": "rel-miriam-adelson-donated-to-maga-inc:topic:elections",
@@ -245,6 +325,11 @@
         "relationshipId": "rel-sam-altman-leads-openai"
     },
     {
+        "id": "rel-sean-hannity-employed-by-fox-corp:topic:media",
+        "topicId": "media",
+        "relationshipId": "rel-sean-hannity-employed-by-fox-corp"
+    },
+    {
         "id": "rel-softbank-owns-stargate:topic:ai",
         "topicId": "ai",
         "relationshipId": "rel-softbank-owns-stargate"
@@ -265,9 +350,49 @@
         "relationshipId": "rel-timothy-mellon-donated-to-maga-inc"
     },
     {
+        "id": "rel-tom-steyer-endorsed-xavier-becerra:topic:elections",
+        "topicId": "elections",
+        "relationshipId": "rel-tom-steyer-endorsed-xavier-becerra"
+    },
+    {
+        "id": "rel-tom-steyer-founded-nextgen-america:topic:elections",
+        "topicId": "elections",
+        "relationshipId": "rel-tom-steyer-founded-nextgen-america"
+    },
+    {
         "id": "rel-trump-owns-tmtg:topic:media",
         "topicId": "media",
         "relationshipId": "rel-trump-owns-tmtg"
+    },
+    {
+        "id": "rel-tucker-carlson-employed-by-fox-corp:topic:media",
+        "topicId": "media",
+        "relationshipId": "rel-tucker-carlson-employed-by-fox-corp"
+    },
+    {
+        "id": "rel-tucker-carlson-endorsed-jd-vance:topic:elections",
+        "topicId": "elections",
+        "relationshipId": "rel-tucker-carlson-endorsed-jd-vance"
+    },
+    {
+        "id": "rel-tucker-carlson-founded-daily-caller:topic:media",
+        "topicId": "media",
+        "relationshipId": "rel-tucker-carlson-founded-daily-caller"
+    },
+    {
+        "id": "rel-tucker-carlson-founded-tucker-carlson-network:topic:media",
+        "topicId": "media",
+        "relationshipId": "rel-tucker-carlson-founded-tucker-carlson-network"
+    },
+    {
+        "id": "rel-warren-stephens-donated-to-maga-inc:topic:elections",
+        "topicId": "elections",
+        "relationshipId": "rel-warren-stephens-donated-to-maga-inc"
+    },
+    {
+        "id": "rel-warren-stephens-donated-to-trump-vance-inaugural:topic:elections",
+        "topicId": "elections",
+        "relationshipId": "rel-warren-stephens-donated-to-trump-vance-inaugural"
     },
     {
         "id": "rel-xai-owns-x:topic:ai",

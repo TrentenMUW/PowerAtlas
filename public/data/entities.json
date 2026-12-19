@@ -1,5 +1,11 @@
 [
     {
+        "id": "org-access-industries",
+        "kind": "organization",
+        "displayName": "Access Industries",
+        "aliases": []
+    },
+    {
         "id": "org-affinity-partners",
         "kind": "organization",
         "displayName": "Affinity Partners",
@@ -47,6 +53,12 @@
         "aliases": []
     },
     {
+        "id": "org-americans-for-tax-reform",
+        "kind": "organization",
+        "displayName": "Americans for Tax Reform",
+        "aliases": []
+    },
+    {
         "id": "org-andreessen-horowitz",
         "kind": "organization",
         "displayName": "Andreessen Horowitz",
@@ -59,9 +71,27 @@
         "aliases": []
     },
     {
+        "id": "org-apollo",
+        "kind": "organization",
+        "displayName": "Apollo Global Management",
+        "aliases": []
+    },
+    {
+        "id": "org-appaloosa",
+        "kind": "organization",
+        "displayName": "Appaloosa Management",
+        "aliases": []
+    },
+    {
         "id": "org-apple",
         "kind": "organization",
         "displayName": "Apple",
+        "aliases": []
+    },
+    {
+        "id": "org-baltimore-orioles",
+        "kind": "organization",
+        "displayName": "Baltimore Orioles",
         "aliases": []
     },
     {
@@ -101,6 +131,12 @@
         "aliases": []
     },
     {
+        "id": "org-board-of-peace",
+        "kind": "organization",
+        "displayName": "Board of Peace",
+        "aliases": []
+    },
+    {
         "id": "org-bridgewater",
         "kind": "organization",
         "displayName": "Bridgewater Associates",
@@ -119,15 +155,39 @@
         "aliases": []
     },
     {
+        "id": "org-carlyle",
+        "kind": "organization",
+        "displayName": "The Carlyle Group",
+        "aliases": []
+    },
+    {
+        "id": "org-carolina-panthers",
+        "kind": "organization",
+        "displayName": "Carolina Panthers",
+        "aliases": []
+    },
+    {
         "id": "org-cbs-news",
         "kind": "organization",
         "displayName": "CBS News",
         "aliases": []
     },
     {
+        "id": "org-cdc",
+        "kind": "organization",
+        "displayName": "Centers for Disease Control and Prevention",
+        "aliases": []
+    },
+    {
         "id": "org-cencora",
         "kind": "organization",
         "displayName": "Cencora",
+        "aliases": []
+    },
+    {
+        "id": "org-cfr",
+        "kind": "organization",
+        "displayName": "Council on Foreign Relations",
         "aliases": []
     },
     {
@@ -161,6 +221,12 @@
         "aliases": []
     },
     {
+        "id": "org-coinbase",
+        "kind": "organization",
+        "displayName": "Coinbase",
+        "aliases": []
+    },
+    {
         "id": "org-comcast",
         "kind": "organization",
         "displayName": "Comcast",
@@ -182,6 +248,12 @@
         "id": "org-cvs-health",
         "kind": "organization",
         "displayName": "CVS Health",
+        "aliases": []
+    },
+    {
+        "id": "org-daily-caller",
+        "kind": "organization",
+        "displayName": "The Daily Caller",
         "aliases": []
     },
     {
@@ -311,6 +383,12 @@
         ]
     },
     {
+        "id": "org-elevance-health",
+        "kind": "organization",
+        "displayName": "Elevance Health",
+        "aliases": []
+    },
+    {
         "id": "org-elliott",
         "kind": "organization",
         "displayName": "Elliott Management",
@@ -335,6 +413,12 @@
         "aliases": []
     },
     {
+        "id": "org-farallon-capital",
+        "kind": "organization",
+        "displayName": "Farallon Capital",
+        "aliases": []
+    },
+    {
         "id": "org-fbi",
         "kind": "organization",
         "displayName": "Federal Bureau of Investigation",
@@ -347,9 +431,27 @@
         "aliases": []
     },
     {
+        "id": "org-fda",
+        "kind": "organization",
+        "displayName": "Food and Drug Administration",
+        "aliases": []
+    },
+    {
         "id": "org-federal-reserve",
         "kind": "organization",
         "displayName": "Federal Reserve",
+        "aliases": []
+    },
+    {
+        "id": "org-fisher-investments",
+        "kind": "organization",
+        "displayName": "Fisher Investments",
+        "aliases": []
+    },
+    {
+        "id": "org-ford",
+        "kind": "organization",
+        "displayName": "Ford Motor Company",
         "aliases": []
     },
     {
@@ -362,6 +464,12 @@
         "id": "org-fox-corp",
         "kind": "organization",
         "displayName": "Fox Corporation",
+        "aliases": []
+    },
+    {
+        "id": "org-ftc",
+        "kind": "organization",
+        "displayName": "Federal Trade Commission",
         "aliases": []
     },
     {
@@ -395,6 +503,12 @@
         "aliases": []
     },
     {
+        "id": "org-hilton",
+        "kind": "organization",
+        "displayName": "Hilton Worldwide",
+        "aliases": []
+    },
+    {
         "id": "org-intel",
         "kind": "organization",
         "displayName": "Intel",
@@ -410,6 +524,12 @@
         "id": "org-jpmorgan",
         "kind": "organization",
         "displayName": "JPMorgan Chase",
+        "aliases": []
+    },
+    {
+        "id": "org-kennedy-center",
+        "kind": "organization",
+        "displayName": "John F. Kennedy Center for the Performing Arts",
         "aliases": []
     },
     {
@@ -439,6 +559,12 @@
         "aliases": []
     },
     {
+        "id": "org-lockheed-martin",
+        "kind": "organization",
+        "displayName": "Lockheed Martin",
+        "aliases": []
+    },
+    {
         "id": "org-maga-inc",
         "kind": "organization",
         "displayName": "MAGA Inc.",
@@ -448,6 +574,12 @@
         "id": "org-mars-inc",
         "kind": "organization",
         "displayName": "Mars Inc.",
+        "aliases": []
+    },
+    {
+        "id": "org-mcdonalds",
+        "kind": "organization",
+        "displayName": "McDonald's",
         "aliases": []
     },
     {
@@ -484,9 +616,27 @@
         "aliases": []
     },
     {
+        "id": "org-nextgen-america",
+        "kind": "organization",
+        "displayName": "NextGen America",
+        "aliases": []
+    },
+    {
+        "id": "org-nih",
+        "kind": "organization",
+        "displayName": "National Institutes of Health",
+        "aliases": []
+    },
+    {
         "id": "org-nike",
         "kind": "organization",
         "displayName": "Nike",
+        "aliases": []
+    },
+    {
+        "id": "org-nra",
+        "kind": "organization",
+        "displayName": "National Rifle Association",
         "aliases": []
     },
     {
@@ -566,9 +716,27 @@
         "aliases": []
     },
     {
+        "id": "org-robin-hood",
+        "kind": "organization",
+        "displayName": "Robin Hood Foundation",
+        "aliases": []
+    },
+    {
         "id": "org-sba",
         "kind": "organization",
         "displayName": "Small Business Administration",
+        "aliases": []
+    },
+    {
+        "id": "org-scale-ai",
+        "kind": "organization",
+        "displayName": "Scale AI",
+        "aliases": []
+    },
+    {
+        "id": "org-sec",
+        "kind": "organization",
+        "displayName": "Securities and Exchange Commission",
         "aliases": []
     },
     {
@@ -607,6 +775,12 @@
         ]
     },
     {
+        "id": "org-state-ar",
+        "kind": "organization",
+        "displayName": "State of Arkansas",
+        "aliases": []
+    },
+    {
         "id": "org-state-az",
         "kind": "organization",
         "displayName": "State of Arizona",
@@ -619,6 +793,18 @@
         "aliases": [
             "California state government"
         ]
+    },
+    {
+        "id": "org-state-co",
+        "kind": "organization",
+        "displayName": "State of Colorado",
+        "aliases": []
+    },
+    {
+        "id": "org-state-ct",
+        "kind": "organization",
+        "displayName": "State of Connecticut",
+        "aliases": []
     },
     {
         "id": "org-state-fl",
@@ -643,9 +829,33 @@
         ]
     },
     {
+        "id": "org-state-in",
+        "kind": "organization",
+        "displayName": "State of Indiana",
+        "aliases": []
+    },
+    {
+        "id": "org-state-md",
+        "kind": "organization",
+        "displayName": "State of Maryland",
+        "aliases": []
+    },
+    {
         "id": "org-state-mi",
         "kind": "organization",
         "displayName": "State of Michigan",
+        "aliases": []
+    },
+    {
+        "id": "org-state-mn",
+        "kind": "organization",
+        "displayName": "State of Minnesota",
+        "aliases": []
+    },
+    {
+        "id": "org-state-mo",
+        "kind": "organization",
+        "displayName": "State of Missouri",
         "aliases": []
     },
     {
@@ -711,6 +921,12 @@
         "aliases": []
     },
     {
+        "id": "org-stephens-inc",
+        "kind": "organization",
+        "displayName": "Stephens Inc.",
+        "aliases": []
+    },
+    {
         "id": "org-supreme-court",
         "kind": "organization",
         "displayName": "Supreme Court of the United States",
@@ -723,12 +939,24 @@
         "aliases": []
     },
     {
+        "id": "org-teamsters",
+        "kind": "organization",
+        "displayName": "International Brotherhood of Teamsters",
+        "aliases": []
+    },
+    {
         "id": "org-tesla",
         "kind": "organization",
         "displayName": "Tesla",
         "aliases": [
             "Tesla, Inc."
         ]
+    },
+    {
+        "id": "org-thinking-machines-lab",
+        "kind": "organization",
+        "displayName": "Thinking Machines Lab",
+        "aliases": []
     },
     {
         "id": "org-thrive-capital",
@@ -755,6 +983,18 @@
         "id": "org-trump-vance-inaugural",
         "kind": "organization",
         "displayName": "Trump Vance Inaugural Committee",
+        "aliases": []
+    },
+    {
+        "id": "org-tucker-carlson-network",
+        "kind": "organization",
+        "displayName": "Tucker Carlson Network",
+        "aliases": []
+    },
+    {
+        "id": "org-turning-point-usa",
+        "kind": "organization",
+        "displayName": "Turning Point USA",
         "aliases": []
     },
     {
@@ -811,12 +1051,24 @@
         "aliases": []
     },
     {
+        "id": "org-warner-music-group",
+        "kind": "organization",
+        "displayName": "Warner Music Group",
+        "aliases": []
+    },
+    {
         "id": "org-washington-post",
         "kind": "organization",
         "displayName": "The Washington Post",
         "aliases": [
             "WaPo"
         ]
+    },
+    {
+        "id": "org-world-liberty-financial",
+        "kind": "organization",
+        "displayName": "World Liberty Financial",
+        "aliases": []
     },
     {
         "id": "org-x-corp",
@@ -876,6 +1128,12 @@
         "aliases": []
     },
     {
+        "id": "person-alexandr-wang",
+        "kind": "person",
+        "displayName": "Alexandr Wang",
+        "aliases": []
+    },
+    {
         "id": "person-alice-walton",
         "kind": "person",
         "displayName": "Alice Walton",
@@ -891,6 +1149,12 @@
         "id": "person-amy-coney-barrett",
         "kind": "person",
         "displayName": "Amy Coney Barrett",
+        "aliases": []
+    },
+    {
+        "id": "person-andrew-ferguson",
+        "kind": "person",
+        "displayName": "Andrew Ferguson",
         "aliases": []
     },
     {
@@ -915,6 +1179,12 @@
         "id": "person-bari-weiss",
         "kind": "person",
         "displayName": "Bari Weiss",
+        "aliases": []
+    },
+    {
+        "id": "person-barron-trump",
+        "kind": "person",
+        "displayName": "Barron Trump",
         "aliases": []
     },
     {
@@ -957,6 +1227,12 @@
         "id": "person-brett-kavanaugh",
         "kind": "person",
         "displayName": "Brett Kavanaugh",
+        "aliases": []
+    },
+    {
+        "id": "person-brian-armstrong",
+        "kind": "person",
+        "displayName": "Brian Armstrong",
         "aliases": []
     },
     {
@@ -1014,9 +1290,21 @@
         "aliases": []
     },
     {
+        "id": "person-chris-murphy",
+        "kind": "person",
+        "displayName": "Chris Murphy",
+        "aliases": []
+    },
+    {
         "id": "person-chris-wright",
         "kind": "person",
         "displayName": "Chris Wright",
+        "aliases": []
+    },
+    {
+        "id": "person-christopher-waller",
+        "kind": "person",
+        "displayName": "Christopher Waller",
         "aliases": []
     },
     {
@@ -1080,6 +1368,12 @@
         "aliases": []
     },
     {
+        "id": "person-david-rubenstein",
+        "kind": "person",
+        "displayName": "David Rubenstein",
+        "aliases": []
+    },
+    {
         "id": "person-david-sacks",
         "kind": "person",
         "displayName": "David Sacks",
@@ -1089,6 +1383,12 @@
         "id": "person-david-solomon",
         "kind": "person",
         "displayName": "David Solomon",
+        "aliases": []
+    },
+    {
+        "id": "person-david-tepper",
+        "kind": "person",
+        "displayName": "David Tepper",
         "aliases": []
     },
     {
@@ -1140,6 +1440,12 @@
         "aliases": []
     },
     {
+        "id": "person-elise-stefanik",
+        "kind": "person",
+        "displayName": "Elise Stefanik",
+        "aliases": []
+    },
+    {
         "id": "person-elissa-slotkin",
         "kind": "person",
         "displayName": "Elissa Slotkin",
@@ -1161,6 +1467,18 @@
         "id": "person-eric-trump",
         "kind": "person",
         "displayName": "Eric Trump",
+        "aliases": []
+    },
+    {
+        "id": "person-erika-kirk",
+        "kind": "person",
+        "displayName": "Erika Kirk",
+        "aliases": []
+    },
+    {
+        "id": "person-gail-boudreaux",
+        "kind": "person",
+        "displayName": "Gail Boudreaux",
         "aliases": []
     },
     {
@@ -1206,6 +1524,12 @@
         "aliases": []
     },
     {
+        "id": "person-grover-norquist",
+        "kind": "person",
+        "displayName": "Grover Norquist",
+        "aliases": []
+    },
+    {
         "id": "person-hakeem-jeffries",
         "kind": "person",
         "displayName": "Hakeem Jeffries",
@@ -1215,6 +1539,12 @@
         "id": "person-howard-lutnick",
         "kind": "person",
         "displayName": "Howard Lutnick",
+        "aliases": []
+    },
+    {
+        "id": "person-ike-perlmutter",
+        "kind": "person",
+        "displayName": "Ike Perlmutter",
         "aliases": []
     },
     {
@@ -1260,9 +1590,21 @@
         "aliases": []
     },
     {
+        "id": "person-jared-polis",
+        "kind": "person",
+        "displayName": "Jared Polis",
+        "aliases": []
+    },
+    {
         "id": "person-jason-hollar",
         "kind": "person",
         "displayName": "Jason Hollar",
+        "aliases": []
+    },
+    {
+        "id": "person-jay-bhattacharya",
+        "kind": "person",
+        "displayName": "Jay Bhattacharya",
         "aliases": []
     },
     {
@@ -1310,9 +1652,21 @@
         "aliases": []
     },
     {
+        "id": "person-jim-farley",
+        "kind": "person",
+        "displayName": "Jim Farley",
+        "aliases": []
+    },
+    {
         "id": "person-jim-jordan",
         "kind": "person",
         "displayName": "Jim Jordan",
+        "aliases": []
+    },
+    {
+        "id": "person-jim-taiclet",
+        "kind": "person",
+        "displayName": "Jim Taiclet",
         "aliases": []
     },
     {
@@ -1325,6 +1679,12 @@
         "id": "person-jocelyn-benson",
         "kind": "person",
         "displayName": "Jocelyn Benson",
+        "aliases": []
+    },
+    {
+        "id": "person-joe-rogan",
+        "kind": "person",
+        "displayName": "Joe Rogan",
         "aliases": []
     },
     {
@@ -1376,6 +1736,12 @@
         "aliases": []
     },
     {
+        "id": "person-jon-gray",
+        "kind": "person",
+        "displayName": "Jon Gray",
+        "aliases": []
+    },
+    {
         "id": "person-jon-husted",
         "kind": "person",
         "displayName": "Jon Husted",
@@ -1391,6 +1757,12 @@
         "id": "person-josh-d-amaro",
         "kind": "person",
         "displayName": "Josh D'Amaro",
+        "aliases": []
+    },
+    {
+        "id": "person-josh-hawley",
+        "kind": "person",
+        "displayName": "Josh Hawley",
         "aliases": []
     },
     {
@@ -1466,6 +1838,12 @@
         "aliases": []
     },
     {
+        "id": "person-ken-fisher",
+        "kind": "person",
+        "displayName": "Ken Fisher",
+        "aliases": []
+    },
+    {
         "id": "person-ken-griffin",
         "kind": "person",
         "displayName": "Ken Griffin",
@@ -1478,6 +1856,12 @@
         "aliases": []
     },
     {
+        "id": "person-kevin-hassett",
+        "kind": "person",
+        "displayName": "Kevin Hassett",
+        "aliases": []
+    },
+    {
         "id": "person-kevin-roberts",
         "kind": "person",
         "displayName": "Kevin Roberts",
@@ -1487,6 +1871,12 @@
         "id": "person-kevin-warsh",
         "kind": "person",
         "displayName": "Kevin Warsh",
+        "aliases": []
+    },
+    {
+        "id": "person-kimberly-guilfoyle",
+        "kind": "person",
+        "displayName": "Kimberly Guilfoyle",
         "aliases": []
     },
     {
@@ -1532,6 +1922,12 @@
         "aliases": []
     },
     {
+        "id": "person-len-blavatnik",
+        "kind": "person",
+        "displayName": "Len Blavatnik",
+        "aliases": []
+    },
+    {
         "id": "person-linda-mcmahon",
         "kind": "person",
         "displayName": "Linda McMahon",
@@ -1574,6 +1970,12 @@
         "aliases": []
     },
     {
+        "id": "person-marc-rowan",
+        "kind": "person",
+        "displayName": "Marc Rowan",
+        "aliases": []
+    },
+    {
         "id": "person-marco-rubio",
         "kind": "person",
         "displayName": "Marco Rubio",
@@ -1610,9 +2012,21 @@
         "aliases": []
     },
     {
+        "id": "person-marty-makary",
+        "kind": "person",
+        "displayName": "Marty Makary",
+        "aliases": []
+    },
+    {
         "id": "person-masayoshi-son",
         "kind": "person",
         "displayName": "Masayoshi Son",
+        "aliases": []
+    },
+    {
+        "id": "person-massad-boulos",
+        "kind": "person",
+        "displayName": "Massad Boulos",
         "aliases": []
     },
     {
@@ -1640,6 +2054,12 @@
         "aliases": []
     },
     {
+        "id": "person-mike-braun",
+        "kind": "person",
+        "displayName": "Mike Braun",
+        "aliases": []
+    },
+    {
         "id": "person-mike-dewine",
         "kind": "person",
         "displayName": "Mike DeWine",
@@ -1661,6 +2081,12 @@
         "id": "person-mikie-sherrill",
         "kind": "person",
         "displayName": "Mikie Sherrill",
+        "aliases": []
+    },
+    {
+        "id": "person-mira-murati",
+        "kind": "person",
+        "displayName": "Mira Murati",
         "aliases": []
     },
     {
@@ -1709,6 +2135,12 @@
         "id": "person-patty-murray",
         "kind": "person",
         "displayName": "Patty Murray",
+        "aliases": []
+    },
+    {
+        "id": "person-paul-atkins",
+        "kind": "person",
+        "displayName": "Paul Atkins",
         "aliases": []
     },
     {
@@ -1769,6 +2201,12 @@
         "id": "person-rick-scott",
         "kind": "person",
         "displayName": "Rick Scott",
+        "aliases": []
+    },
+    {
+        "id": "person-ro-khanna",
+        "kind": "person",
+        "displayName": "Ro Khanna",
         "aliases": []
     },
     {
@@ -1859,6 +2297,18 @@
         "id": "person-sean-duffy",
         "kind": "person",
         "displayName": "Sean Duffy",
+        "aliases": []
+    },
+    {
+        "id": "person-sean-hannity",
+        "kind": "person",
+        "displayName": "Sean Hannity",
+        "aliases": []
+    },
+    {
+        "id": "person-sean-o-brien",
+        "kind": "person",
+        "displayName": "Sean O'Brien",
         "aliases": []
     },
     {
@@ -1970,6 +2420,12 @@
         "aliases": []
     },
     {
+        "id": "person-tiffany-trump",
+        "kind": "person",
+        "displayName": "Tiffany Trump",
+        "aliases": []
+    },
+    {
         "id": "person-tim-cook",
         "kind": "person",
         "displayName": "Tim Cook",
@@ -1994,9 +2450,33 @@
         "aliases": []
     },
     {
+        "id": "person-tom-cotton",
+        "kind": "person",
+        "displayName": "Tom Cotton",
+        "aliases": []
+    },
+    {
+        "id": "person-tom-emmer",
+        "kind": "person",
+        "displayName": "Tom Emmer",
+        "aliases": []
+    },
+    {
         "id": "person-tom-homan",
         "kind": "person",
         "displayName": "Tom Homan",
+        "aliases": []
+    },
+    {
+        "id": "person-tom-steyer",
+        "kind": "person",
+        "displayName": "Tom Steyer",
+        "aliases": []
+    },
+    {
+        "id": "person-tucker-carlson",
+        "kind": "person",
+        "displayName": "Tucker Carlson",
         "aliases": []
     },
     {
@@ -2009,6 +2489,18 @@
         "id": "person-warren-buffett",
         "kind": "person",
         "displayName": "Warren Buffett",
+        "aliases": []
+    },
+    {
+        "id": "person-warren-stephens",
+        "kind": "person",
+        "displayName": "Warren Stephens",
+        "aliases": []
+    },
+    {
+        "id": "person-wes-moore",
+        "kind": "person",
+        "displayName": "Wes Moore",
         "aliases": []
     },
     {

@@ -1,12 +1,12 @@
 {
     "schemaVersion": "1.0.0",
     "snapshotDate": "2026-12-18",
-    "builtAt": "2026-12-18T23:27:04.442Z",
+    "builtAt": "2026-12-19T01:50:18.998Z",
     "coveragePeriod": {
         "from": "1965-01-01",
         "to": "2026-12-18"
     },
-    "selectionMethod": "The U.S. president and vice president; the Cabinet and senior White House staff; congressional leadership; the Supreme Court and Federal Reserve; the 10 richest Americans (Forbes, Dec 1, 2026) plus other Forbes-listed billionaires; the CEOs of the 15 largest Fortune 500 companies (2026); governors and U.S. senators (sitting and elected in 2026) for the 7 most populous states and 7 more large states; and selected donors, media, AI, finance and advocacy leaders.",
+    "selectionMethod": "The U.S. president and vice president; the Cabinet and senior White House staff; congressional leadership; the Supreme Court and Federal Reserve; the 10 richest Americans (Forbes, Dec 1, 2026) plus other Forbes-listed billionaires; the CEOs of the 15 largest Fortune 500 companies (2026); governors and U.S. senators (sitting and elected in 2026) for the 7 most populous states and 7 more large states; and selected donors, media, AI, finance and advocacy leaders; and 40 more figures picked at random in December 2026, cycling through these groups.",
     "rosterSourceIds": [
         "src-bgov-schatz-whip-2026",
         "src-cbs-senate-2026",
@@ -21,11 +21,11 @@
         "src-fortune500-2026-list"
     ],
     "approvedRecordCounts": {
-        "people": 197,
-        "organizations": 130,
+        "people": 237,
+        "organizations": 172,
         "events": 7,
-        "relationships": 454,
-        "citations": 1865
+        "relationships": 603,
+        "citations": 2311
     },
     "knownGaps": [
         "Test release: every claim was approved automatically and still needs human review against a primary source.",

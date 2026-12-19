@@ -1,5 +1,11 @@
 [
     {
+        "id": "org-access-industries:category:organization",
+        "entityId": "org-access-industries",
+        "categoryId": "organization",
+        "basis": "Entity kind."
+    },
+    {
         "id": "org-affinity-partners:category:organization",
         "entityId": "org-affinity-partners",
         "categoryId": "organization",
@@ -42,6 +48,12 @@
         "basis": "Entity kind."
     },
     {
+        "id": "org-americans-for-tax-reform:category:organization",
+        "entityId": "org-americans-for-tax-reform",
+        "categoryId": "organization",
+        "basis": "Entity kind."
+    },
+    {
         "id": "org-andreessen-horowitz:category:organization",
         "entityId": "org-andreessen-horowitz",
         "categoryId": "organization",
@@ -54,8 +66,26 @@
         "basis": "Entity kind."
     },
     {
+        "id": "org-apollo:category:organization",
+        "entityId": "org-apollo",
+        "categoryId": "organization",
+        "basis": "Entity kind."
+    },
+    {
+        "id": "org-appaloosa:category:organization",
+        "entityId": "org-appaloosa",
+        "categoryId": "organization",
+        "basis": "Entity kind."
+    },
+    {
         "id": "org-apple:category:organization",
         "entityId": "org-apple",
+        "categoryId": "organization",
+        "basis": "Entity kind."
+    },
+    {
+        "id": "org-baltimore-orioles:category:organization",
+        "entityId": "org-baltimore-orioles",
         "categoryId": "organization",
         "basis": "Entity kind."
     },
@@ -96,6 +126,12 @@
         "basis": "Entity kind."
     },
     {
+        "id": "org-board-of-peace:category:organization",
+        "entityId": "org-board-of-peace",
+        "categoryId": "organization",
+        "basis": "Entity kind."
+    },
+    {
         "id": "org-bridgewater:category:organization",
         "entityId": "org-bridgewater",
         "categoryId": "organization",
@@ -114,14 +150,38 @@
         "basis": "Entity kind."
     },
     {
+        "id": "org-carlyle:category:organization",
+        "entityId": "org-carlyle",
+        "categoryId": "organization",
+        "basis": "Entity kind."
+    },
+    {
+        "id": "org-carolina-panthers:category:organization",
+        "entityId": "org-carolina-panthers",
+        "categoryId": "organization",
+        "basis": "Entity kind."
+    },
+    {
         "id": "org-cbs-news:category:organization",
         "entityId": "org-cbs-news",
         "categoryId": "organization",
         "basis": "Entity kind."
     },
     {
+        "id": "org-cdc:category:organization",
+        "entityId": "org-cdc",
+        "categoryId": "organization",
+        "basis": "Entity kind."
+    },
+    {
         "id": "org-cencora:category:organization",
         "entityId": "org-cencora",
+        "categoryId": "organization",
+        "basis": "Entity kind."
+    },
+    {
+        "id": "org-cfr:category:organization",
+        "entityId": "org-cfr",
         "categoryId": "organization",
         "basis": "Entity kind."
     },
@@ -156,6 +216,12 @@
         "basis": "Entity kind."
     },
     {
+        "id": "org-coinbase:category:organization",
+        "entityId": "org-coinbase",
+        "categoryId": "organization",
+        "basis": "Entity kind."
+    },
+    {
         "id": "org-comcast:category:organization",
         "entityId": "org-comcast",
         "categoryId": "organization",
@@ -176,6 +242,12 @@
     {
         "id": "org-cvs-health:category:organization",
         "entityId": "org-cvs-health",
+        "categoryId": "organization",
+        "basis": "Entity kind."
+    },
+    {
+        "id": "org-daily-caller:category:organization",
+        "entityId": "org-daily-caller",
         "categoryId": "organization",
         "basis": "Entity kind."
     },
@@ -300,6 +372,12 @@
         "basis": "Entity kind."
     },
     {
+        "id": "org-elevance-health:category:organization",
+        "entityId": "org-elevance-health",
+        "categoryId": "organization",
+        "basis": "Entity kind."
+    },
+    {
         "id": "org-elliott:category:organization",
         "entityId": "org-elliott",
         "categoryId": "organization",
@@ -324,6 +402,12 @@
         "basis": "Entity kind."
     },
     {
+        "id": "org-farallon-capital:category:organization",
+        "entityId": "org-farallon-capital",
+        "categoryId": "organization",
+        "basis": "Entity kind."
+    },
+    {
         "id": "org-fbi:category:organization",
         "entityId": "org-fbi",
         "categoryId": "organization",
@@ -336,8 +420,26 @@
         "basis": "Entity kind."
     },
     {
+        "id": "org-fda:category:organization",
+        "entityId": "org-fda",
+        "categoryId": "organization",
+        "basis": "Entity kind."
+    },
+    {
         "id": "org-federal-reserve:category:organization",
         "entityId": "org-federal-reserve",
+        "categoryId": "organization",
+        "basis": "Entity kind."
+    },
+    {
+        "id": "org-fisher-investments:category:organization",
+        "entityId": "org-fisher-investments",
+        "categoryId": "organization",
+        "basis": "Entity kind."
+    },
+    {
+        "id": "org-ford:category:organization",
+        "entityId": "org-ford",
         "categoryId": "organization",
         "basis": "Entity kind."
     },
@@ -350,6 +452,12 @@
     {
         "id": "org-fox-corp:category:organization",
         "entityId": "org-fox-corp",
+        "categoryId": "organization",
+        "basis": "Entity kind."
+    },
+    {
+        "id": "org-ftc:category:organization",
+        "entityId": "org-ftc",
         "categoryId": "organization",
         "basis": "Entity kind."
     },
@@ -384,6 +492,12 @@
         "basis": "Entity kind."
     },
     {
+        "id": "org-hilton:category:organization",
+        "entityId": "org-hilton",
+        "categoryId": "organization",
+        "basis": "Entity kind."
+    },
+    {
         "id": "org-intel:category:organization",
         "entityId": "org-intel",
         "categoryId": "organization",
@@ -398,6 +512,12 @@
     {
         "id": "org-jpmorgan:category:organization",
         "entityId": "org-jpmorgan",
+        "categoryId": "organization",
+        "basis": "Entity kind."
+    },
+    {
+        "id": "org-kennedy-center:category:organization",
+        "entityId": "org-kennedy-center",
         "categoryId": "organization",
         "basis": "Entity kind."
     },
@@ -426,6 +546,12 @@
         "basis": "Entity kind."
     },
     {
+        "id": "org-lockheed-martin:category:organization",
+        "entityId": "org-lockheed-martin",
+        "categoryId": "organization",
+        "basis": "Entity kind."
+    },
+    {
         "id": "org-maga-inc:category:organization",
         "entityId": "org-maga-inc",
         "categoryId": "organization",
@@ -434,6 +560,12 @@
     {
         "id": "org-mars-inc:category:organization",
         "entityId": "org-mars-inc",
+        "categoryId": "organization",
+        "basis": "Entity kind."
+    },
+    {
+        "id": "org-mcdonalds:category:organization",
+        "entityId": "org-mcdonalds",
         "categoryId": "organization",
         "basis": "Entity kind."
     },
@@ -468,8 +600,26 @@
         "basis": "Entity kind."
     },
     {
+        "id": "org-nextgen-america:category:organization",
+        "entityId": "org-nextgen-america",
+        "categoryId": "organization",
+        "basis": "Entity kind."
+    },
+    {
+        "id": "org-nih:category:organization",
+        "entityId": "org-nih",
+        "categoryId": "organization",
+        "basis": "Entity kind."
+    },
+    {
         "id": "org-nike:category:organization",
         "entityId": "org-nike",
+        "categoryId": "organization",
+        "basis": "Entity kind."
+    },
+    {
+        "id": "org-nra:category:organization",
+        "entityId": "org-nra",
         "categoryId": "organization",
         "basis": "Entity kind."
     },
@@ -546,8 +696,26 @@
         "basis": "Entity kind."
     },
     {
+        "id": "org-robin-hood:category:organization",
+        "entityId": "org-robin-hood",
+        "categoryId": "organization",
+        "basis": "Entity kind."
+    },
+    {
         "id": "org-sba:category:organization",
         "entityId": "org-sba",
+        "categoryId": "organization",
+        "basis": "Entity kind."
+    },
+    {
+        "id": "org-scale-ai:category:organization",
+        "entityId": "org-scale-ai",
+        "categoryId": "organization",
+        "basis": "Entity kind."
+    },
+    {
+        "id": "org-sec:category:organization",
+        "entityId": "org-sec",
         "categoryId": "organization",
         "basis": "Entity kind."
     },
@@ -582,6 +750,12 @@
         "basis": "Entity kind."
     },
     {
+        "id": "org-state-ar:category:organization",
+        "entityId": "org-state-ar",
+        "categoryId": "organization",
+        "basis": "Entity kind."
+    },
+    {
         "id": "org-state-az:category:organization",
         "entityId": "org-state-az",
         "categoryId": "organization",
@@ -590,6 +764,18 @@
     {
         "id": "org-state-ca:category:organization",
         "entityId": "org-state-ca",
+        "categoryId": "organization",
+        "basis": "Entity kind."
+    },
+    {
+        "id": "org-state-co:category:organization",
+        "entityId": "org-state-co",
+        "categoryId": "organization",
+        "basis": "Entity kind."
+    },
+    {
+        "id": "org-state-ct:category:organization",
+        "entityId": "org-state-ct",
         "categoryId": "organization",
         "basis": "Entity kind."
     },
@@ -612,8 +798,32 @@
         "basis": "Entity kind."
     },
     {
+        "id": "org-state-in:category:organization",
+        "entityId": "org-state-in",
+        "categoryId": "organization",
+        "basis": "Entity kind."
+    },
+    {
+        "id": "org-state-md:category:organization",
+        "entityId": "org-state-md",
+        "categoryId": "organization",
+        "basis": "Entity kind."
+    },
+    {
         "id": "org-state-mi:category:organization",
         "entityId": "org-state-mi",
+        "categoryId": "organization",
+        "basis": "Entity kind."
+    },
+    {
+        "id": "org-state-mn:category:organization",
+        "entityId": "org-state-mn",
+        "categoryId": "organization",
+        "basis": "Entity kind."
+    },
+    {
+        "id": "org-state-mo:category:organization",
+        "entityId": "org-state-mo",
         "categoryId": "organization",
         "basis": "Entity kind."
     },
@@ -672,6 +882,12 @@
         "basis": "Entity kind."
     },
     {
+        "id": "org-stephens-inc:category:organization",
+        "entityId": "org-stephens-inc",
+        "categoryId": "organization",
+        "basis": "Entity kind."
+    },
+    {
         "id": "org-supreme-court:category:organization",
         "entityId": "org-supreme-court",
         "categoryId": "organization",
@@ -684,8 +900,20 @@
         "basis": "Entity kind."
     },
     {
+        "id": "org-teamsters:category:organization",
+        "entityId": "org-teamsters",
+        "categoryId": "organization",
+        "basis": "Entity kind."
+    },
+    {
         "id": "org-tesla:category:organization",
         "entityId": "org-tesla",
+        "categoryId": "organization",
+        "basis": "Entity kind."
+    },
+    {
+        "id": "org-thinking-machines-lab:category:organization",
+        "entityId": "org-thinking-machines-lab",
         "categoryId": "organization",
         "basis": "Entity kind."
     },
@@ -710,6 +938,18 @@
     {
         "id": "org-trump-vance-inaugural:category:organization",
         "entityId": "org-trump-vance-inaugural",
+        "categoryId": "organization",
+        "basis": "Entity kind."
+    },
+    {
+        "id": "org-tucker-carlson-network:category:organization",
+        "entityId": "org-tucker-carlson-network",
+        "categoryId": "organization",
+        "basis": "Entity kind."
+    },
+    {
+        "id": "org-turning-point-usa:category:organization",
+        "entityId": "org-turning-point-usa",
         "categoryId": "organization",
         "basis": "Entity kind."
     },
@@ -762,8 +1002,20 @@
         "basis": "Entity kind."
     },
     {
+        "id": "org-warner-music-group:category:organization",
+        "entityId": "org-warner-music-group",
+        "categoryId": "organization",
+        "basis": "Entity kind."
+    },
+    {
         "id": "org-washington-post:category:organization",
         "entityId": "org-washington-post",
+        "categoryId": "organization",
+        "basis": "Entity kind."
+    },
+    {
+        "id": "org-world-liberty-financial:category:organization",
+        "entityId": "org-world-liberty-financial",
         "categoryId": "organization",
         "basis": "Entity kind."
     },
@@ -848,6 +1100,12 @@
         "basis": "Chairs his father's philanthropic and political network."
     },
     {
+        "id": "person-alexandr-wang:category:tech",
+        "entityId": "person-alexandr-wang",
+        "categoryId": "tech",
+        "basis": "Chief AI Officer at Meta; co-founder of Scale AI."
+    },
+    {
         "id": "person-alice-walton:category:billionaire",
         "entityId": "person-alice-walton",
         "categoryId": "billionaire",
@@ -877,6 +1135,18 @@
         "entityId": "person-amy-coney-barrett",
         "categoryId": "positional",
         "basis": "Federal judiciary."
+    },
+    {
+        "id": "person-andrew-ferguson:category:positional",
+        "entityId": "person-andrew-ferguson",
+        "categoryId": "positional",
+        "basis": "Federal regulator."
+    },
+    {
+        "id": "person-andrew-ferguson:category:regulator",
+        "entityId": "person-andrew-ferguson",
+        "categoryId": "regulator",
+        "basis": "Chairman of the Federal Trade Commission."
     },
     {
         "id": "person-andy-jassy:category:ceo",
@@ -921,6 +1191,12 @@
         "entityId": "person-bari-weiss",
         "categoryId": "media",
         "basis": "Editor-in-chief of CBS News."
+    },
+    {
+        "id": "person-barron-trump:category:family",
+        "entityId": "person-barron-trump",
+        "categoryId": "family",
+        "basis": "Son of Donald and Melania Trump."
     },
     {
         "id": "person-ben-horowitz:category:donor",
@@ -1000,6 +1276,18 @@
         "entityId": "person-brett-kavanaugh",
         "categoryId": "positional",
         "basis": "Federal judiciary."
+    },
+    {
+        "id": "person-brian-armstrong:category:billionaire",
+        "entityId": "person-brian-armstrong",
+        "categoryId": "billionaire",
+        "basis": "Forbes-listed billionaire."
+    },
+    {
+        "id": "person-brian-armstrong:category:tech",
+        "entityId": "person-brian-armstrong",
+        "categoryId": "tech",
+        "basis": "Co-founder and CEO of Coinbase."
     },
     {
         "id": "person-brian-kemp:category:governor",
@@ -1094,6 +1382,18 @@
         "basis": "Father of Jared Kushner."
     },
     {
+        "id": "person-chris-murphy:category:positional",
+        "entityId": "person-chris-murphy",
+        "categoryId": "positional",
+        "basis": "Federal legislator."
+    },
+    {
+        "id": "person-chris-murphy:category:senator",
+        "entityId": "person-chris-murphy",
+        "categoryId": "senator",
+        "basis": "U.S. senator from Connecticut."
+    },
+    {
         "id": "person-chris-wright:category:cabinet",
         "entityId": "person-chris-wright",
         "categoryId": "cabinet",
@@ -1104,6 +1404,18 @@
         "entityId": "person-chris-wright",
         "categoryId": "positional",
         "basis": "Senior federal official."
+    },
+    {
+        "id": "person-christopher-waller:category:positional",
+        "entityId": "person-christopher-waller",
+        "categoryId": "positional",
+        "basis": "Central bank official."
+    },
+    {
+        "id": "person-christopher-waller:category:regulator",
+        "entityId": "person-christopher-waller",
+        "categoryId": "regulator",
+        "basis": "Member of the Federal Reserve Board of Governors."
     },
     {
         "id": "person-chuck-schumer:category:positional",
@@ -1213,6 +1525,18 @@
         "basis": "Runs one of the largest U.S. companies by revenue."
     },
     {
+        "id": "person-david-rubenstein:category:billionaire",
+        "entityId": "person-david-rubenstein",
+        "categoryId": "billionaire",
+        "basis": "Forbes-listed billionaire."
+    },
+    {
+        "id": "person-david-rubenstein:category:finance",
+        "entityId": "person-david-rubenstein",
+        "categoryId": "finance",
+        "basis": "Co-founder and co-chairman of the Carlyle Group."
+    },
+    {
         "id": "person-david-sacks:category:positional",
         "entityId": "person-david-sacks",
         "categoryId": "positional",
@@ -1229,6 +1553,12 @@
         "entityId": "person-david-solomon",
         "categoryId": "finance",
         "basis": "CEO of Goldman Sachs."
+    },
+    {
+        "id": "person-david-tepper:category:billionaire",
+        "entityId": "person-david-tepper",
+        "categoryId": "billionaire",
+        "basis": "Forbes-listed billionaire; founder of Appaloosa Management."
     },
     {
         "id": "person-demis-hassabis:category:tech",
@@ -1324,6 +1654,18 @@
         "basis": "Federal judiciary."
     },
     {
+        "id": "person-elise-stefanik:category:positional",
+        "entityId": "person-elise-stefanik",
+        "categoryId": "positional",
+        "basis": "Federal legislator."
+    },
+    {
+        "id": "person-elise-stefanik:category:representative",
+        "entityId": "person-elise-stefanik",
+        "categoryId": "representative",
+        "basis": "U.S. representative from New York; leaving Congress in January 2027."
+    },
+    {
         "id": "person-elissa-slotkin:category:positional",
         "entityId": "person-elissa-slotkin",
         "categoryId": "positional",
@@ -1370,6 +1712,18 @@
         "entityId": "person-eric-trump",
         "categoryId": "financial",
         "basis": "Executive at The Trump Organization."
+    },
+    {
+        "id": "person-erika-kirk:category:advocacy",
+        "entityId": "person-erika-kirk",
+        "categoryId": "advocacy",
+        "basis": "Chair and CEO of Turning Point USA."
+    },
+    {
+        "id": "person-gail-boudreaux:category:ceo",
+        "entityId": "person-gail-boudreaux",
+        "categoryId": "ceo",
+        "basis": "President and CEO of Elevance Health."
     },
     {
         "id": "person-gary-peters:category:positional",
@@ -1468,6 +1822,12 @@
         "basis": "State chief executive."
     },
     {
+        "id": "person-grover-norquist:category:advocacy",
+        "entityId": "person-grover-norquist",
+        "categoryId": "advocacy",
+        "basis": "Founder and president of Americans for Tax Reform."
+    },
+    {
         "id": "person-hakeem-jeffries:category:positional",
         "entityId": "person-hakeem-jeffries",
         "categoryId": "positional",
@@ -1490,6 +1850,18 @@
         "entityId": "person-howard-lutnick",
         "categoryId": "positional",
         "basis": "Senior federal official."
+    },
+    {
+        "id": "person-ike-perlmutter:category:billionaire",
+        "entityId": "person-ike-perlmutter",
+        "categoryId": "billionaire",
+        "basis": "Forbes-listed billionaire; former Marvel chairman."
+    },
+    {
+        "id": "person-ike-perlmutter:category:donor",
+        "entityId": "person-ike-perlmutter",
+        "categoryId": "donor",
+        "basis": "Major Trump donor."
     },
     {
         "id": "person-ivanka-trump:category:family",
@@ -1560,6 +1932,18 @@
         "basis": "Founder of Affinity Partners."
     },
     {
+        "id": "person-jared-polis:category:governor",
+        "entityId": "person-jared-polis",
+        "categoryId": "governor",
+        "basis": "Governor of Colorado."
+    },
+    {
+        "id": "person-jared-polis:category:positional",
+        "entityId": "person-jared-polis",
+        "categoryId": "positional",
+        "basis": "State chief executive."
+    },
+    {
         "id": "person-jason-hollar:category:ceo",
         "entityId": "person-jason-hollar",
         "categoryId": "ceo",
@@ -1571,6 +1955,18 @@
         "entityId": "person-jason-hollar",
         "categoryId": "financial",
         "basis": "Runs one of the largest U.S. companies by revenue."
+    },
+    {
+        "id": "person-jay-bhattacharya:category:positional",
+        "entityId": "person-jay-bhattacharya",
+        "categoryId": "positional",
+        "basis": "Senior federal official."
+    },
+    {
+        "id": "person-jay-bhattacharya:category:staff",
+        "entityId": "person-jay-bhattacharya",
+        "categoryId": "staff",
+        "basis": "Director of the National Institutes of Health and acting CDC director."
     },
     {
         "id": "person-jay-clayton:category:cabinet",
@@ -1664,6 +2060,12 @@
         "basis": "Fed governor; chair 2018–2026."
     },
     {
+        "id": "person-jim-farley:category:ceo",
+        "entityId": "person-jim-farley",
+        "categoryId": "ceo",
+        "basis": "President and CEO of Ford Motor Company."
+    },
+    {
         "id": "person-jim-jordan:category:positional",
         "entityId": "person-jim-jordan",
         "categoryId": "positional",
@@ -1674,6 +2076,12 @@
         "entityId": "person-jim-jordan",
         "categoryId": "representative",
         "basis": "Elected House Republican leader for the 120th Congress."
+    },
+    {
+        "id": "person-jim-taiclet:category:ceo",
+        "entityId": "person-jim-taiclet",
+        "categoryId": "ceo",
+        "basis": "Chairman, president and CEO of Lockheed Martin."
     },
     {
         "id": "person-jim-walton:category:billionaire",
@@ -1692,6 +2100,12 @@
         "entityId": "person-jocelyn-benson",
         "categoryId": "positional",
         "basis": "State chief executive."
+    },
+    {
+        "id": "person-joe-rogan:category:media",
+        "entityId": "person-joe-rogan",
+        "categoryId": "media",
+        "basis": "Host of The Joe Rogan Experience."
     },
     {
         "id": "person-john-barrasso:category:positional",
@@ -1795,6 +2209,18 @@
         "basis": "Senate Republican leader; Majority Leader until January 2027, then minority leader."
     },
     {
+        "id": "person-jon-gray:category:billionaire",
+        "entityId": "person-jon-gray",
+        "categoryId": "billionaire",
+        "basis": "Forbes-listed billionaire."
+    },
+    {
+        "id": "person-jon-gray:category:finance",
+        "entityId": "person-jon-gray",
+        "categoryId": "finance",
+        "basis": "President and COO of Blackstone."
+    },
+    {
         "id": "person-jon-husted:category:positional",
         "entityId": "person-jon-husted",
         "categoryId": "positional",
@@ -1825,6 +2251,18 @@
         "entityId": "person-josh-d-amaro",
         "categoryId": "media",
         "basis": "CEO of The Walt Disney Company since March 2026."
+    },
+    {
+        "id": "person-josh-hawley:category:positional",
+        "entityId": "person-josh-hawley",
+        "categoryId": "positional",
+        "basis": "Federal legislator."
+    },
+    {
+        "id": "person-josh-hawley:category:senator",
+        "entityId": "person-josh-hawley",
+        "categoryId": "senator",
+        "basis": "U.S. senator from Missouri."
     },
     {
         "id": "person-josh-kushner:category:family",
@@ -1968,6 +2406,12 @@
         "basis": "Senior federal official."
     },
     {
+        "id": "person-ken-fisher:category:billionaire",
+        "entityId": "person-ken-fisher",
+        "categoryId": "billionaire",
+        "basis": "Forbes-listed billionaire; founder of Fisher Investments."
+    },
+    {
         "id": "person-ken-griffin:category:billionaire",
         "entityId": "person-ken-griffin",
         "categoryId": "billionaire",
@@ -1998,6 +2442,18 @@
         "basis": "Federal judiciary."
     },
     {
+        "id": "person-kevin-hassett:category:positional",
+        "entityId": "person-kevin-hassett",
+        "categoryId": "positional",
+        "basis": "Senior White House official."
+    },
+    {
+        "id": "person-kevin-hassett:category:staff",
+        "entityId": "person-kevin-hassett",
+        "categoryId": "staff",
+        "basis": "Director of the National Economic Council."
+    },
+    {
         "id": "person-kevin-roberts:category:advocacy",
         "entityId": "person-kevin-roberts",
         "categoryId": "advocacy",
@@ -2014,6 +2470,18 @@
         "entityId": "person-kevin-warsh",
         "categoryId": "regulator",
         "basis": "Chair of the Federal Reserve since May 2026."
+    },
+    {
+        "id": "person-kimberly-guilfoyle:category:family",
+        "entityId": "person-kimberly-guilfoyle",
+        "categoryId": "family",
+        "basis": "Former fiancée of Donald Trump Jr."
+    },
+    {
+        "id": "person-kimberly-guilfoyle:category:positional",
+        "entityId": "person-kimberly-guilfoyle",
+        "categoryId": "positional",
+        "basis": "U.S. Ambassador to Greece."
     },
     {
         "id": "person-kirsten-gillibrand:category:positional",
@@ -2083,6 +2551,18 @@
         "basis": "Senior federal official."
     },
     {
+        "id": "person-len-blavatnik:category:billionaire",
+        "entityId": "person-len-blavatnik",
+        "categoryId": "billionaire",
+        "basis": "Forbes-listed billionaire; owner of Access Industries."
+    },
+    {
+        "id": "person-len-blavatnik:category:donor",
+        "entityId": "person-len-blavatnik",
+        "categoryId": "donor",
+        "basis": "Donor to both parties."
+    },
+    {
         "id": "person-linda-mcmahon:category:cabinet",
         "entityId": "person-linda-mcmahon",
         "categoryId": "cabinet",
@@ -2141,6 +2621,18 @@
         "entityId": "person-marc-andreessen",
         "categoryId": "tech",
         "basis": "Co-founder of Andreessen Horowitz."
+    },
+    {
+        "id": "person-marc-rowan:category:donor",
+        "entityId": "person-marc-rowan",
+        "categoryId": "donor",
+        "basis": "Republican donor."
+    },
+    {
+        "id": "person-marc-rowan:category:finance",
+        "entityId": "person-marc-rowan",
+        "categoryId": "finance",
+        "basis": "Chairman and CEO of Apollo Global Management."
     },
     {
         "id": "person-marco-rubio:category:cabinet",
@@ -2215,10 +2707,34 @@
         "basis": "Senior federal official."
     },
     {
+        "id": "person-marty-makary:category:positional",
+        "entityId": "person-marty-makary",
+        "categoryId": "positional",
+        "basis": "Former senior federal official."
+    },
+    {
+        "id": "person-marty-makary:category:staff",
+        "entityId": "person-marty-makary",
+        "categoryId": "staff",
+        "basis": "Former FDA commissioner."
+    },
+    {
         "id": "person-masayoshi-son:category:tech",
         "entityId": "person-masayoshi-son",
         "categoryId": "tech",
         "basis": "Founder and CEO of SoftBank; Stargate chairman."
+    },
+    {
+        "id": "person-massad-boulos:category:family",
+        "entityId": "person-massad-boulos",
+        "categoryId": "family",
+        "basis": "Father-in-law of Tiffany Trump."
+    },
+    {
+        "id": "person-massad-boulos:category:staff",
+        "entityId": "person-massad-boulos",
+        "categoryId": "staff",
+        "basis": "Senior Advisor to the President for Arab and African Affairs."
     },
     {
         "id": "person-melania-trump:category:family",
@@ -2269,6 +2785,18 @@
         "basis": "Federal Reserve vice chair for supervision."
     },
     {
+        "id": "person-mike-braun:category:governor",
+        "entityId": "person-mike-braun",
+        "categoryId": "governor",
+        "basis": "Governor of Indiana."
+    },
+    {
+        "id": "person-mike-braun:category:positional",
+        "entityId": "person-mike-braun",
+        "categoryId": "positional",
+        "basis": "State chief executive."
+    },
+    {
         "id": "person-mike-dewine:category:governor",
         "entityId": "person-mike-dewine",
         "categoryId": "governor",
@@ -2317,6 +2845,12 @@
         "entityId": "person-mikie-sherrill",
         "categoryId": "positional",
         "basis": "State chief executive."
+    },
+    {
+        "id": "person-mira-murati:category:tech",
+        "entityId": "person-mira-murati",
+        "categoryId": "tech",
+        "basis": "Co-founder and CEO of Thinking Machines Lab; former OpenAI CTO."
     },
     {
         "id": "person-miriam-adelson:category:billionaire",
@@ -2407,6 +2941,18 @@
         "entityId": "person-patty-murray",
         "categoryId": "senator",
         "basis": "U.S. senator from Washington."
+    },
+    {
+        "id": "person-paul-atkins:category:positional",
+        "entityId": "person-paul-atkins",
+        "categoryId": "positional",
+        "basis": "Federal regulator."
+    },
+    {
+        "id": "person-paul-atkins:category:regulator",
+        "entityId": "person-paul-atkins",
+        "categoryId": "regulator",
+        "basis": "Chairman of the Securities and Exchange Commission."
     },
     {
         "id": "person-paul-singer:category:donor",
@@ -2522,6 +3068,18 @@
         "categoryId": "senator",
         "validFrom": "2019-01-08",
         "basis": "U.S. senator from Florida."
+    },
+    {
+        "id": "person-ro-khanna:category:positional",
+        "entityId": "person-ro-khanna",
+        "categoryId": "positional",
+        "basis": "Federal legislator."
+    },
+    {
+        "id": "person-ro-khanna:category:representative",
+        "entityId": "person-ro-khanna",
+        "categoryId": "representative",
+        "basis": "U.S. representative from California's 17th district."
     },
     {
         "id": "person-rob-walton:category:billionaire",
@@ -2707,6 +3265,18 @@
         "entityId": "person-sean-duffy",
         "categoryId": "positional",
         "basis": "Senior federal official."
+    },
+    {
+        "id": "person-sean-hannity:category:media",
+        "entityId": "person-sean-hannity",
+        "categoryId": "media",
+        "basis": "Host of Hannity on Fox News."
+    },
+    {
+        "id": "person-sean-o-brien:category:advocacy",
+        "entityId": "person-sean-o-brien",
+        "categoryId": "advocacy",
+        "basis": "General President of the Teamsters."
     },
     {
         "id": "person-sergey-brin:category:billionaire",
@@ -2924,6 +3494,12 @@
         "basis": "Republican donor."
     },
     {
+        "id": "person-tiffany-trump:category:family",
+        "entityId": "person-tiffany-trump",
+        "categoryId": "family",
+        "basis": "Daughter of Donald Trump."
+    },
+    {
         "id": "person-tim-cook:category:tech",
         "entityId": "person-tim-cook",
         "categoryId": "tech",
@@ -2960,6 +3536,30 @@
         "basis": "Senior federal official."
     },
     {
+        "id": "person-tom-cotton:category:positional",
+        "entityId": "person-tom-cotton",
+        "categoryId": "positional",
+        "basis": "Congressional leader."
+    },
+    {
+        "id": "person-tom-cotton:category:senator",
+        "entityId": "person-tom-cotton",
+        "categoryId": "senator",
+        "basis": "U.S. senator from Arkansas; chair of the Senate Republican Conference."
+    },
+    {
+        "id": "person-tom-emmer:category:positional",
+        "entityId": "person-tom-emmer",
+        "categoryId": "positional",
+        "basis": "Congressional leader."
+    },
+    {
+        "id": "person-tom-emmer:category:representative",
+        "entityId": "person-tom-emmer",
+        "categoryId": "representative",
+        "basis": "House Majority Whip until January 2027."
+    },
+    {
         "id": "person-tom-homan:category:positional",
         "entityId": "person-tom-homan",
         "categoryId": "positional",
@@ -2970,6 +3570,24 @@
         "entityId": "person-tom-homan",
         "categoryId": "staff",
         "basis": "White House border czar in the Trump administration."
+    },
+    {
+        "id": "person-tom-steyer:category:billionaire",
+        "entityId": "person-tom-steyer",
+        "categoryId": "billionaire",
+        "basis": "Forbes-listed billionaire."
+    },
+    {
+        "id": "person-tom-steyer:category:donor",
+        "entityId": "person-tom-steyer",
+        "categoryId": "donor",
+        "basis": "Major Democratic donor; founder of NextGen America."
+    },
+    {
+        "id": "person-tucker-carlson:category:media",
+        "entityId": "person-tucker-carlson",
+        "categoryId": "media",
+        "basis": "Host of The Tucker Carlson Show; founder of the Tucker Carlson Network."
     },
     {
         "id": "person-tulsi-gabbard:category:cabinet",
@@ -2994,6 +3612,36 @@
         "entityId": "person-warren-buffett",
         "categoryId": "financial",
         "basis": "Net worth."
+    },
+    {
+        "id": "person-warren-stephens:category:donor",
+        "entityId": "person-warren-stephens",
+        "categoryId": "donor",
+        "basis": "Major Republican donor; largest single donor to the 2025 inauguration, per Wikipedia."
+    },
+    {
+        "id": "person-warren-stephens:category:finance",
+        "entityId": "person-warren-stephens",
+        "categoryId": "finance",
+        "basis": "Former CEO of Stephens Inc."
+    },
+    {
+        "id": "person-warren-stephens:category:positional",
+        "entityId": "person-warren-stephens",
+        "categoryId": "positional",
+        "basis": "U.S. Ambassador to the United Kingdom."
+    },
+    {
+        "id": "person-wes-moore:category:governor",
+        "entityId": "person-wes-moore",
+        "categoryId": "governor",
+        "basis": "Governor of Maryland."
+    },
+    {
+        "id": "person-wes-moore:category:positional",
+        "entityId": "person-wes-moore",
+        "categoryId": "positional",
+        "basis": "State chief executive."
     },
     {
         "id": "person-xavier-becerra:category:governor",

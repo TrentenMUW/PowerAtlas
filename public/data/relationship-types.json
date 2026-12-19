@@ -192,5 +192,31 @@
             ]
         ],
         "definition": "Held a job below the top role. Evidence: official biography or filing."
+    },
+    {
+        "id": "endorsed",
+        "label": "endorsed",
+        "inverseLabel": "endorsed by",
+        "directed": true,
+        "allowedEndpointKinds": [
+            [
+                "person",
+                "person"
+            ]
+        ],
+        "definition": "Publicly endorsed the other person for an election or nomination. Evidence: dated statement or news report."
+    },
+    {
+        "id": "worked_for",
+        "label": "worked for",
+        "inverseLabel": "employed",
+        "directed": true,
+        "allowedEndpointKinds": [
+            [
+                "person",
+                "person"
+            ]
+        ],
+        "definition": "Served on the other person's personal staff (law clerk, counsel, aide). Evidence: official biography."
     }
 ]

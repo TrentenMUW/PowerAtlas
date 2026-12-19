@@ -1,5 +1,9 @@
 [
     {
+        "entityId": "org-access-industries",
+        "organizationType": "holding company"
+    },
+    {
         "entityId": "org-affinity-partners",
         "organizationType": "investment firm"
     },
@@ -30,6 +34,10 @@
         "organizationType": "advocacy group"
     },
     {
+        "entityId": "org-americans-for-tax-reform",
+        "organizationType": "advocacy group"
+    },
+    {
         "entityId": "org-andreessen-horowitz",
         "organizationType": "investment firm"
     },
@@ -38,8 +46,20 @@
         "organizationType": "company"
     },
     {
+        "entityId": "org-apollo",
+        "organizationType": "investment firm"
+    },
+    {
+        "entityId": "org-appaloosa",
+        "organizationType": "investment firm"
+    },
+    {
         "entityId": "org-apple",
         "organizationType": "company"
+    },
+    {
+        "entityId": "org-baltimore-orioles",
+        "organizationType": "sports team"
     },
     {
         "entityId": "org-bank-of-america",
@@ -67,6 +87,10 @@
         "foundedOn": "2000"
     },
     {
+        "entityId": "org-board-of-peace",
+        "organizationType": "international body"
+    },
+    {
         "entityId": "org-bridgewater",
         "organizationType": "investment firm"
     },
@@ -79,12 +103,28 @@
         "organizationType": "company"
     },
     {
+        "entityId": "org-carlyle",
+        "organizationType": "investment firm"
+    },
+    {
+        "entityId": "org-carolina-panthers",
+        "organizationType": "sports team"
+    },
+    {
         "entityId": "org-cbs-news",
         "organizationType": "news organization"
     },
     {
+        "entityId": "org-cdc",
+        "organizationType": "federal agency"
+    },
+    {
         "entityId": "org-cencora",
         "organizationType": "company"
+    },
+    {
+        "entityId": "org-cfr",
+        "organizationType": "think tank"
     },
     {
         "entityId": "org-cia",
@@ -107,6 +147,10 @@
         "organizationType": "advocacy group"
     },
     {
+        "entityId": "org-coinbase",
+        "organizationType": "company"
+    },
+    {
         "entityId": "org-comcast",
         "organizationType": "media company"
     },
@@ -121,6 +165,10 @@
     {
         "entityId": "org-cvs-health",
         "organizationType": "company"
+    },
+    {
+        "entityId": "org-daily-caller",
+        "organizationType": "news organization"
     },
     {
         "entityId": "org-dell",
@@ -205,6 +253,10 @@
         "foundedOn": "2025-01-20"
     },
     {
+        "entityId": "org-elevance-health",
+        "organizationType": "company"
+    },
+    {
         "entityId": "org-elliott",
         "organizationType": "investment firm"
     },
@@ -221,6 +273,10 @@
         "organizationType": "political action committee"
     },
     {
+        "entityId": "org-farallon-capital",
+        "organizationType": "investment firm"
+    },
+    {
         "entityId": "org-fbi",
         "organizationType": "federal agency"
     },
@@ -229,8 +285,20 @@
         "organizationType": "federal agency"
     },
     {
+        "entityId": "org-fda",
+        "organizationType": "federal agency"
+    },
+    {
         "entityId": "org-federal-reserve",
         "organizationType": "central bank"
+    },
+    {
+        "entityId": "org-fisher-investments",
+        "organizationType": "investment firm"
+    },
+    {
+        "entityId": "org-ford",
+        "organizationType": "company"
     },
     {
         "entityId": "org-founders-fund",
@@ -239,6 +307,10 @@
     {
         "entityId": "org-fox-corp",
         "organizationType": "media company"
+    },
+    {
+        "entityId": "org-ftc",
+        "organizationType": "federal agency"
     },
     {
         "entityId": "org-future-forward",
@@ -261,6 +333,10 @@
         "organizationType": "think tank"
     },
     {
+        "entityId": "org-hilton",
+        "organizationType": "company"
+    },
+    {
         "entityId": "org-intel",
         "organizationType": "company"
     },
@@ -271,6 +347,10 @@
     {
         "entityId": "org-jpmorgan",
         "organizationType": "company"
+    },
+    {
+        "entityId": "org-kennedy-center",
+        "organizationType": "cultural institution"
     },
     {
         "entityId": "org-koch-inc",
@@ -289,11 +369,19 @@
         "organizationType": "company"
     },
     {
+        "entityId": "org-lockheed-martin",
+        "organizationType": "company"
+    },
+    {
         "entityId": "org-maga-inc",
         "organizationType": "political action committee"
     },
     {
         "entityId": "org-mars-inc",
+        "organizationType": "company"
+    },
+    {
+        "entityId": "org-mcdonalds",
         "organizationType": "company"
     },
     {
@@ -319,8 +407,20 @@
         "organizationType": "media company"
     },
     {
+        "entityId": "org-nextgen-america",
+        "organizationType": "advocacy group"
+    },
+    {
+        "entityId": "org-nih",
+        "organizationType": "federal agency"
+    },
+    {
         "entityId": "org-nike",
         "organizationType": "company"
+    },
+    {
+        "entityId": "org-nra",
+        "organizationType": "advocacy group"
     },
     {
         "entityId": "org-nvidia",
@@ -372,7 +472,19 @@
         "organizationType": "political action committee"
     },
     {
+        "entityId": "org-robin-hood",
+        "organizationType": "foundation"
+    },
+    {
         "entityId": "org-sba",
+        "organizationType": "federal agency"
+    },
+    {
+        "entityId": "org-scale-ai",
+        "organizationType": "company"
+    },
+    {
+        "entityId": "org-sec",
         "organizationType": "federal agency"
     },
     {
@@ -398,11 +510,23 @@
         "foundedOn": "2025-01"
     },
     {
+        "entityId": "org-state-ar",
+        "organizationType": "state government"
+    },
+    {
         "entityId": "org-state-az",
         "organizationType": "state government"
     },
     {
         "entityId": "org-state-ca",
+        "organizationType": "state government"
+    },
+    {
+        "entityId": "org-state-co",
+        "organizationType": "state government"
+    },
+    {
+        "entityId": "org-state-ct",
         "organizationType": "state government"
     },
     {
@@ -418,7 +542,23 @@
         "organizationType": "state government"
     },
     {
+        "entityId": "org-state-in",
+        "organizationType": "state government"
+    },
+    {
+        "entityId": "org-state-md",
+        "organizationType": "state government"
+    },
+    {
         "entityId": "org-state-mi",
+        "organizationType": "state government"
+    },
+    {
+        "entityId": "org-state-mn",
+        "organizationType": "state government"
+    },
+    {
+        "entityId": "org-state-mo",
         "organizationType": "state government"
     },
     {
@@ -458,6 +598,10 @@
         "organizationType": "state government"
     },
     {
+        "entityId": "org-stephens-inc",
+        "organizationType": "investment firm"
+    },
+    {
         "entityId": "org-supreme-court",
         "organizationType": "federal court"
     },
@@ -466,7 +610,15 @@
         "organizationType": "investment firm"
     },
     {
+        "entityId": "org-teamsters",
+        "organizationType": "labor union"
+    },
+    {
         "entityId": "org-tesla",
+        "organizationType": "company"
+    },
+    {
+        "entityId": "org-thinking-machines-lab",
         "organizationType": "company"
     },
     {
@@ -486,6 +638,14 @@
         "entityId": "org-trump-vance-inaugural",
         "organizationType": "inaugural committee",
         "foundedOn": "2024"
+    },
+    {
+        "entityId": "org-tucker-carlson-network",
+        "organizationType": "media company"
+    },
+    {
+        "entityId": "org-turning-point-usa",
+        "organizationType": "advocacy group"
     },
     {
         "entityId": "org-unitedhealth",
@@ -522,8 +682,16 @@
         "foundedOn": "1962"
     },
     {
+        "entityId": "org-warner-music-group",
+        "organizationType": "media company"
+    },
+    {
         "entityId": "org-washington-post",
         "organizationType": "news organization"
+    },
+    {
+        "entityId": "org-world-liberty-financial",
+        "organizationType": "company"
     },
     {
         "entityId": "org-x-corp",

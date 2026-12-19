@@ -56,6 +56,15 @@
         "endState": "ongoing"
     },
     {
+        "id": "rel-access-industries-owns-warner-music-group",
+        "typeId": "owns",
+        "sourceEntityId": "org-access-industries",
+        "targetEntityId": "org-warner-music-group",
+        "description": "Access Industries bought Warner Music Group in 2011 and holds most of it.",
+        "validFrom": "2011-07",
+        "endState": "ongoing"
+    },
+    {
         "id": "rel-acton-health-director",
         "typeId": "advises",
         "sourceEntityId": "person-amy-acton",
@@ -151,6 +160,36 @@
         "endState": "ongoing"
     },
     {
+        "id": "rel-alexandr-wang-employed-by-meta",
+        "typeId": "employed_by",
+        "sourceEntityId": "person-alexandr-wang",
+        "targetEntityId": "org-meta",
+        "roleTitle": "Chief AI Officer",
+        "description": "Chief AI Officer at Meta, leading Meta Superintelligence Labs.",
+        "validFrom": "2025-06",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-alexandr-wang-founded-scale-ai",
+        "typeId": "founded",
+        "sourceEntityId": "person-alexandr-wang",
+        "targetEntityId": "org-scale-ai",
+        "description": "Co-founded Scale AI with Lucy Guo.",
+        "validFrom": "2016",
+        "endState": "unknown"
+    },
+    {
+        "id": "rel-alexandr-wang-leads-scale-ai",
+        "typeId": "leads",
+        "sourceEntityId": "person-alexandr-wang",
+        "targetEntityId": "org-scale-ai",
+        "roleTitle": "CEO",
+        "description": "CEO of Scale AI.",
+        "validFrom": "2016",
+        "validTo": "2025-06",
+        "endState": "ended"
+    },
+    {
         "id": "rel-alice-walton-family-rob-walton",
         "typeId": "family",
         "sourceEntityId": "person-alice-walton",
@@ -221,6 +260,53 @@
         "description": "Associate Justice.",
         "validFrom": "2020-10-27",
         "endState": "ongoing"
+    },
+    {
+        "id": "rel-andreessen-horowitz-owns-thinking-machines-lab",
+        "typeId": "owns",
+        "sourceEntityId": "org-andreessen-horowitz",
+        "targetEntityId": "org-thinking-machines-lab",
+        "description": "Led Thinking Machines Lab's seed round.",
+        "validFrom": "2025",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-andrew-ferguson-leads-ftc",
+        "typeId": "leads",
+        "sourceEntityId": "person-andrew-ferguson",
+        "targetEntityId": "org-ftc",
+        "roleTitle": "Chairman",
+        "description": "Chairman of the FTC.",
+        "validFrom": "2025-01-20",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-andrew-ferguson-member-of-republican-party",
+        "typeId": "member_of",
+        "sourceEntityId": "person-andrew-ferguson",
+        "targetEntityId": "org-republican-party",
+        "description": "Republican Party member.",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-andrew-ferguson-worked-for-clarence-thomas",
+        "typeId": "worked_for",
+        "sourceEntityId": "person-andrew-ferguson",
+        "targetEntityId": "person-clarence-thomas",
+        "description": "Law clerk to Justice Clarence Thomas.",
+        "validFrom": "2016",
+        "validTo": "2017",
+        "endState": "ended"
+    },
+    {
+        "id": "rel-andrew-ferguson-worked-for-mitch-mcconnell",
+        "typeId": "worked_for",
+        "sourceEntityId": "person-andrew-ferguson",
+        "targetEntityId": "person-mitch-mcconnell",
+        "description": "Chief counsel to Sen. Mitch McConnell.",
+        "validFrom": "2019",
+        "validTo": "2021",
+        "endState": "ended"
     },
     {
         "id": "rel-andy-jassy-aws",
@@ -327,6 +413,32 @@
         "roleTitle": "Editor-in-chief",
         "description": "Editor-in-chief of CBS News.",
         "validFrom": "2025-10",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-barron-trump-employed-by-world-liberty-financial",
+        "typeId": "employed_by",
+        "sourceEntityId": "person-barron-trump",
+        "targetEntityId": "org-world-liberty-financial",
+        "roleTitle": "DeFi visionary",
+        "description": "Listed as World Liberty Financial's \"DeFi visionary\".",
+        "validFrom": "2024-09",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-barron-trump-family-donald-trump",
+        "typeId": "family",
+        "sourceEntityId": "person-barron-trump",
+        "targetEntityId": "person-donald-trump",
+        "description": "Son of Donald Trump.",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-barron-trump-family-melania-trump",
+        "typeId": "family",
+        "sourceEntityId": "person-barron-trump",
+        "targetEntityId": "person-melania-trump",
+        "description": "Son of Melania Trump.",
         "endState": "ongoing"
     },
     {
@@ -485,6 +597,34 @@
         "roleTitle": "Associate Justice",
         "description": "Associate Justice.",
         "validFrom": "2018-10-06",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-brian-armstrong-donated-to-fairshake",
+        "typeId": "donated_to",
+        "sourceEntityId": "person-brian-armstrong",
+        "targetEntityId": "org-fairshake",
+        "description": "Backer of the crypto super PAC Fairshake.",
+        "validFrom": "2024",
+        "endState": "unknown"
+    },
+    {
+        "id": "rel-brian-armstrong-founded-coinbase",
+        "typeId": "founded",
+        "sourceEntityId": "person-brian-armstrong",
+        "targetEntityId": "org-coinbase",
+        "description": "Co-founded Coinbase with Fred Ehrsam.",
+        "validFrom": "2012",
+        "endState": "unknown"
+    },
+    {
+        "id": "rel-brian-armstrong-leads-coinbase",
+        "typeId": "leads",
+        "sourceEntityId": "person-brian-armstrong",
+        "targetEntityId": "org-coinbase",
+        "roleTitle": "Chairman and CEO",
+        "description": "Chairman and CEO of Coinbase.",
+        "validFrom": "2012",
         "endState": "ongoing"
     },
     {
@@ -685,6 +825,44 @@
         "endState": "ongoing"
     },
     {
+        "id": "rel-chris-murphy-holds-office-us-house",
+        "typeId": "holds_office",
+        "sourceEntityId": "person-chris-murphy",
+        "targetEntityId": "org-us-house",
+        "roleTitle": "U.S. Representative",
+        "description": "U.S. representative from Connecticut's 5th district.",
+        "validFrom": "2007-01-03",
+        "validTo": "2013-01-03",
+        "endState": "ended"
+    },
+    {
+        "id": "rel-chris-murphy-holds-office-us-senate",
+        "typeId": "holds_office",
+        "sourceEntityId": "person-chris-murphy",
+        "targetEntityId": "org-us-senate",
+        "roleTitle": "U.S. Senator from Connecticut",
+        "description": "U.S. senator from Connecticut.",
+        "validFrom": "2013-01-03",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-chris-murphy-member-of-democratic-party",
+        "typeId": "member_of",
+        "sourceEntityId": "person-chris-murphy",
+        "targetEntityId": "org-democratic-party",
+        "description": "Democratic Party member.",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-chris-murphy-represents-state-ct",
+        "typeId": "represents",
+        "sourceEntityId": "person-chris-murphy",
+        "targetEntityId": "org-state-ct",
+        "description": "Represents Connecticut in the U.S. Senate.",
+        "validFrom": "2013-01-03",
+        "endState": "ongoing"
+    },
+    {
         "id": "rel-chris-wright-holds-office-dept-energy",
         "typeId": "holds_office",
         "sourceEntityId": "person-chris-wright",
@@ -692,6 +870,24 @@
         "roleTitle": "Secretary of Energy",
         "description": "Secretary of Energy.",
         "validFrom": "2025-02-04",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-christopher-waller-holds-office-federal-reserve",
+        "typeId": "holds_office",
+        "sourceEntityId": "person-christopher-waller",
+        "targetEntityId": "org-federal-reserve",
+        "roleTitle": "Governor",
+        "description": "Federal Reserve governor; term ends January 2030.",
+        "validFrom": "2020-12-18",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-christopher-waller-member-of-republican-party",
+        "typeId": "member_of",
+        "sourceEntityId": "person-christopher-waller",
+        "targetEntityId": "org-republican-party",
+        "description": "Republican Party member.",
         "endState": "ongoing"
     },
     {
@@ -866,6 +1062,54 @@
         "endState": "ongoing"
     },
     {
+        "id": "rel-david-rubenstein-founded-carlyle",
+        "typeId": "founded",
+        "sourceEntityId": "person-david-rubenstein",
+        "targetEntityId": "org-carlyle",
+        "description": "Co-founded the Carlyle Group.",
+        "validFrom": "1987",
+        "endState": "unknown"
+    },
+    {
+        "id": "rel-david-rubenstein-leads-carlyle",
+        "typeId": "leads",
+        "sourceEntityId": "person-david-rubenstein",
+        "targetEntityId": "org-carlyle",
+        "roleTitle": "Co-Chairman",
+        "description": "Co-chairman of the Carlyle Group.",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-david-rubenstein-leads-cfr",
+        "typeId": "leads",
+        "sourceEntityId": "person-david-rubenstein",
+        "targetEntityId": "org-cfr",
+        "roleTitle": "Chairman",
+        "description": "Chairman of the Council on Foreign Relations.",
+        "validFrom": "2017-07-01",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-david-rubenstein-leads-kennedy-center",
+        "typeId": "leads",
+        "sourceEntityId": "person-david-rubenstein",
+        "targetEntityId": "org-kennedy-center",
+        "roleTitle": "Chairman",
+        "description": "Chairman of the Kennedy Center board until Trump took over the board.",
+        "validFrom": "2010",
+        "validTo": "2025-02",
+        "endState": "ended"
+    },
+    {
+        "id": "rel-david-rubenstein-owns-baltimore-orioles",
+        "typeId": "owns",
+        "sourceEntityId": "person-david-rubenstein",
+        "targetEntityId": "org-baltimore-orioles",
+        "description": "Chairman and principal owner of the Baltimore Orioles.",
+        "validFrom": "2024-03",
+        "endState": "ongoing"
+    },
+    {
         "id": "rel-david-sacks-holds-office-us-executive-office",
         "typeId": "holds_office",
         "sourceEntityId": "person-david-sacks",
@@ -883,6 +1127,34 @@
         "roleTitle": "Chairman and CEO",
         "description": "Chairman and CEO of Goldman Sachs.",
         "validFrom": "2018-10",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-david-tepper-employed-by-goldman-sachs",
+        "typeId": "employed_by",
+        "sourceEntityId": "person-david-tepper",
+        "targetEntityId": "org-goldman-sachs",
+        "description": "Head trader in Goldman Sachs's high-yield group.",
+        "validFrom": "1985",
+        "validTo": "1992-12",
+        "endState": "ended"
+    },
+    {
+        "id": "rel-david-tepper-founded-appaloosa",
+        "typeId": "founded",
+        "sourceEntityId": "person-david-tepper",
+        "targetEntityId": "org-appaloosa",
+        "description": "Founded Appaloosa Management.",
+        "validFrom": "1993",
+        "endState": "unknown"
+    },
+    {
+        "id": "rel-david-tepper-owns-carolina-panthers",
+        "typeId": "owns",
+        "sourceEntityId": "person-david-tepper",
+        "targetEntityId": "org-carolina-panthers",
+        "description": "Owner of the Carolina Panthers.",
+        "validFrom": "2018-05",
         "endState": "ongoing"
     },
     {
@@ -983,6 +1255,105 @@
         "endState": "ended"
     },
     {
+        "id": "rel-donald-trump-appointed-andrew-ferguson",
+        "typeId": "appointed",
+        "sourceEntityId": "person-donald-trump",
+        "targetEntityId": "person-andrew-ferguson",
+        "description": "Appointed Andrew Ferguson as Chairman of the FTC.",
+        "validFrom": "2025-01-20",
+        "endState": "unknown"
+    },
+    {
+        "id": "rel-donald-trump-appointed-erika-kirk",
+        "typeId": "appointed",
+        "sourceEntityId": "person-donald-trump",
+        "targetEntityId": "person-erika-kirk",
+        "description": "Appointed Erika Kirk as a member of the Air Force Academy Board of Visitors.",
+        "validFrom": "2026-03",
+        "endState": "unknown"
+    },
+    {
+        "id": "rel-donald-trump-appointed-kevin-hassett",
+        "typeId": "appointed",
+        "sourceEntityId": "person-donald-trump",
+        "targetEntityId": "person-kevin-hassett",
+        "description": "Appointed Kevin Hassett as Director of the National Economic Council.",
+        "validFrom": "2025-01-20",
+        "endState": "unknown"
+    },
+    {
+        "id": "rel-donald-trump-appointed-kimberly-guilfoyle",
+        "typeId": "appointed",
+        "sourceEntityId": "person-donald-trump",
+        "targetEntityId": "person-kimberly-guilfoyle",
+        "description": "Appointed Kimberly Guilfoyle as U.S. Ambassador to Greece.",
+        "validFrom": "2025",
+        "endState": "unknown"
+    },
+    {
+        "id": "rel-donald-trump-appointed-marc-rowan",
+        "typeId": "appointed",
+        "sourceEntityId": "person-donald-trump",
+        "targetEntityId": "person-marc-rowan",
+        "description": "Appointed Marc Rowan as a member of the Board of Peace executive board.",
+        "validFrom": "2026-01",
+        "endState": "unknown"
+    },
+    {
+        "id": "rel-donald-trump-appointed-marty-makary",
+        "typeId": "appointed",
+        "sourceEntityId": "person-donald-trump",
+        "targetEntityId": "person-marty-makary",
+        "description": "Appointed Marty Makary as FDA Commissioner.",
+        "validFrom": "2025-04-01",
+        "endState": "unknown"
+    },
+    {
+        "id": "rel-donald-trump-appointed-massad-boulos",
+        "typeId": "appointed",
+        "sourceEntityId": "person-donald-trump",
+        "targetEntityId": "person-massad-boulos",
+        "description": "Appointed Massad Boulos as Senior Advisor for Arab and African Affairs.",
+        "validFrom": "2025-01-20",
+        "endState": "unknown"
+    },
+    {
+        "id": "rel-donald-trump-appointed-paul-atkins",
+        "typeId": "appointed",
+        "sourceEntityId": "person-donald-trump",
+        "targetEntityId": "person-paul-atkins",
+        "description": "Appointed Paul Atkins as Chairman of the SEC.",
+        "validFrom": "2025-04-21",
+        "endState": "unknown"
+    },
+    {
+        "id": "rel-donald-trump-appointed-warren-stephens",
+        "typeId": "appointed",
+        "sourceEntityId": "person-donald-trump",
+        "targetEntityId": "person-warren-stephens",
+        "description": "Appointed Warren Stephens as U.S. Ambassador to the United Kingdom.",
+        "validFrom": "2025-04-30",
+        "endState": "unknown"
+    },
+    {
+        "id": "rel-donald-trump-endorsed-josh-hawley",
+        "typeId": "endorsed",
+        "sourceEntityId": "person-donald-trump",
+        "targetEntityId": "person-josh-hawley",
+        "description": "Endorsed Hawley's 2018 Senate campaign.",
+        "validFrom": "2017-11",
+        "endState": "unknown"
+    },
+    {
+        "id": "rel-donald-trump-endorsed-mike-braun",
+        "typeId": "endorsed",
+        "sourceEntityId": "person-donald-trump",
+        "targetEntityId": "person-mike-braun",
+        "description": "Endorsed Braun's 2024 run for governor.",
+        "validFrom": "2024",
+        "endState": "unknown"
+    },
+    {
         "id": "rel-donald-trump-jr-family-donald-trump",
         "typeId": "family",
         "sourceEntityId": "person-donald-trump-jr",
@@ -999,6 +1370,43 @@
         "description": "Executive vice president of The Trump Organization.",
         "validFrom": "2017",
         "endState": "ongoing"
+    },
+    {
+        "id": "rel-donald-trump-leads-kennedy-center",
+        "typeId": "leads",
+        "sourceEntityId": "person-donald-trump",
+        "targetEntityId": "org-kennedy-center",
+        "roleTitle": "Chairman",
+        "description": "Took over as chairman of the Kennedy Center board.",
+        "validFrom": "2025-02",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-donald-trump-nominated-christopher-waller",
+        "typeId": "nominated",
+        "sourceEntityId": "person-donald-trump",
+        "targetEntityId": "person-christopher-waller",
+        "description": "Nominated Christopher Waller as a Federal Reserve governor.",
+        "validFrom": "2019-07",
+        "endState": "unknown"
+    },
+    {
+        "id": "rel-donald-trump-nominated-elise-stefanik",
+        "typeId": "nominated",
+        "sourceEntityId": "person-donald-trump",
+        "targetEntityId": "person-elise-stefanik",
+        "description": "Nominated her as U.N. ambassador; withdrew the nomination in March 2025.",
+        "validFrom": "2024-11",
+        "endState": "unknown"
+    },
+    {
+        "id": "rel-donald-trump-nominated-jay-bhattacharya",
+        "typeId": "nominated",
+        "sourceEntityId": "person-donald-trump",
+        "targetEntityId": "person-jay-bhattacharya",
+        "description": "Nominated Jay Bhattacharya as Director of the National Institutes of Health.",
+        "validFrom": "2024-11",
+        "endState": "unknown"
     },
     {
         "id": "rel-doug-burgum-holds-office-dept-interior",
@@ -1077,6 +1485,46 @@
         "endState": "ongoing"
     },
     {
+        "id": "rel-elise-stefanik-conference-chair",
+        "typeId": "holds_office",
+        "sourceEntityId": "person-elise-stefanik",
+        "targetEntityId": "org-us-house",
+        "roleTitle": "House Republican Conference Chair",
+        "description": "Chair of the House Republican Conference.",
+        "validFrom": "2021-05-14",
+        "validTo": "2025-01-03",
+        "endState": "ended"
+    },
+    {
+        "id": "rel-elise-stefanik-holds-office-us-house",
+        "typeId": "holds_office",
+        "sourceEntityId": "person-elise-stefanik",
+        "targetEntityId": "org-us-house",
+        "roleTitle": "U.S. Representative",
+        "description": "U.S. representative from New York's 21st district; not seeking reelection.",
+        "validFrom": "2015-01-03",
+        "validTo": "2027-01-03",
+        "endState": "ended"
+    },
+    {
+        "id": "rel-elise-stefanik-member-of-republican-party",
+        "typeId": "member_of",
+        "sourceEntityId": "person-elise-stefanik",
+        "targetEntityId": "org-republican-party",
+        "description": "Republican Party member.",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-elise-stefanik-represents-state-ny",
+        "typeId": "represents",
+        "sourceEntityId": "person-elise-stefanik",
+        "targetEntityId": "org-state-ny",
+        "description": "Represents a New York district in the House.",
+        "validFrom": "2015-01-03",
+        "validTo": "2027-01-03",
+        "endState": "ended"
+    },
+    {
         "id": "rel-elissa-slotkin-holds-office-us-senate",
         "typeId": "holds_office",
         "sourceEntityId": "person-elissa-slotkin",
@@ -1153,6 +1601,37 @@
         "endState": "ongoing"
     },
     {
+        "id": "rel-erika-kirk-leads-turning-point-usa",
+        "typeId": "leads",
+        "sourceEntityId": "person-erika-kirk",
+        "targetEntityId": "org-turning-point-usa",
+        "roleTitle": "Chair and CEO",
+        "description": "Chair and CEO of Turning Point USA after Charlie Kirk's assassination.",
+        "validFrom": "2025-09-18",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-gail-boudreaux-employed-by-unitedhealth",
+        "typeId": "employed_by",
+        "sourceEntityId": "person-gail-boudreaux",
+        "targetEntityId": "org-unitedhealth",
+        "roleTitle": "CEO of UnitedHealthcare",
+        "description": "CEO of UnitedHealthcare, part of UnitedHealth Group.",
+        "validFrom": "2008-05",
+        "validTo": "2014-11",
+        "endState": "ended"
+    },
+    {
+        "id": "rel-gail-boudreaux-leads-elevance-health",
+        "typeId": "leads",
+        "sourceEntityId": "person-gail-boudreaux",
+        "targetEntityId": "org-elevance-health",
+        "roleTitle": "President and CEO",
+        "description": "President and CEO of Elevance Health (formerly Anthem).",
+        "validFrom": "2017-11",
+        "endState": "ongoing"
+    },
+    {
         "id": "rel-gary-peters-holds-office-us-senate",
         "typeId": "holds_office",
         "sourceEntityId": "person-gary-peters",
@@ -1181,6 +1660,15 @@
         "validFrom": "2015-01-03",
         "validTo": "2027-01-03",
         "endState": "ended"
+    },
+    {
+        "id": "rel-gavin-newsom-appointed-tom-steyer",
+        "typeId": "appointed",
+        "sourceEntityId": "person-gavin-newsom",
+        "targetEntityId": "person-tom-steyer",
+        "description": "Named him chair of California's economic recovery task force.",
+        "validFrom": "2020-04",
+        "endState": "unknown"
     },
     {
         "id": "rel-gavin-newsom-governor",
@@ -1286,6 +1774,67 @@
         "endState": "ongoing"
     },
     {
+        "id": "rel-grover-norquist-board-member-nra",
+        "typeId": "board_member",
+        "sourceEntityId": "person-grover-norquist",
+        "targetEntityId": "org-nra",
+        "description": "Member of the NRA board.",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-grover-norquist-employed-by-us-chamber",
+        "typeId": "employed_by",
+        "sourceEntityId": "person-grover-norquist",
+        "targetEntityId": "org-us-chamber",
+        "description": "Economist and chief speechwriter at the U.S. Chamber of Commerce.",
+        "validFrom": "1983",
+        "validTo": "1984",
+        "endState": "ended"
+    },
+    {
+        "id": "rel-grover-norquist-founded-americans-for-tax-reform",
+        "typeId": "founded",
+        "sourceEntityId": "person-grover-norquist",
+        "targetEntityId": "org-americans-for-tax-reform",
+        "description": "Founded Americans for Tax Reform.",
+        "validFrom": "1985",
+        "endState": "unknown"
+    },
+    {
+        "id": "rel-grover-norquist-leads-americans-for-tax-reform",
+        "typeId": "leads",
+        "sourceEntityId": "person-grover-norquist",
+        "targetEntityId": "org-americans-for-tax-reform",
+        "roleTitle": "President",
+        "description": "President of Americans for Tax Reform.",
+        "validFrom": "1985",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-grover-norquist-member-of-cfr",
+        "typeId": "member_of",
+        "sourceEntityId": "person-grover-norquist",
+        "targetEntityId": "org-cfr",
+        "description": "Member of the Council on Foreign Relations.",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-grover-norquist-member-of-republican-party",
+        "typeId": "member_of",
+        "sourceEntityId": "person-grover-norquist",
+        "targetEntityId": "org-republican-party",
+        "description": "Republican Party member.",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-hakeem-jeffries-appointed-ro-khanna",
+        "typeId": "appointed",
+        "sourceEntityId": "person-hakeem-jeffries",
+        "targetEntityId": "person-ro-khanna",
+        "description": "Appointed him to the House select committee on China.",
+        "endState": "unknown"
+    },
+    {
         "id": "rel-hakeem-jeffries-holds-office-us-house",
         "typeId": "holds_office",
         "sourceEntityId": "person-hakeem-jeffries",
@@ -1331,6 +1880,26 @@
         "description": "Chairman and CEO of Cantor Fitzgerald before joining the Cabinet.",
         "validFrom": "1991",
         "validTo": "2025-02",
+        "endState": "ended"
+    },
+    {
+        "id": "rel-ike-perlmutter-advises-donald-trump",
+        "typeId": "advises",
+        "sourceEntityId": "person-ike-perlmutter",
+        "targetEntityId": "person-donald-trump",
+        "description": "Informal adviser; part of the \"Mar-a-Lago Crowd\" on veterans' policy, per ProPublica.",
+        "validFrom": "2017",
+        "endState": "unknown"
+    },
+    {
+        "id": "rel-ike-perlmutter-employed-by-disney",
+        "typeId": "employed_by",
+        "sourceEntityId": "person-ike-perlmutter",
+        "targetEntityId": "org-disney",
+        "roleTitle": "Chairman of Marvel Entertainment",
+        "description": "Ran Marvel Entertainment as a Disney unit until he was laid off.",
+        "validFrom": "2009-12",
+        "validTo": "2023-03",
         "endState": "ended"
     },
     {
@@ -1447,6 +2016,45 @@
         "endState": "ended"
     },
     {
+        "id": "rel-jared-kushner-member-of-board-of-peace",
+        "typeId": "member_of",
+        "sourceEntityId": "person-jared-kushner",
+        "targetEntityId": "org-board-of-peace",
+        "description": "Executive board member of the Board of Peace.",
+        "validFrom": "2026-01",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-jared-polis-holds-office-state-co",
+        "typeId": "holds_office",
+        "sourceEntityId": "person-jared-polis",
+        "targetEntityId": "org-state-co",
+        "roleTitle": "Governor of Colorado",
+        "description": "Governor of Colorado; term-limited, leaves office January 2027.",
+        "validFrom": "2019-01-08",
+        "validTo": "2027-01",
+        "endState": "ended"
+    },
+    {
+        "id": "rel-jared-polis-holds-office-us-house",
+        "typeId": "holds_office",
+        "sourceEntityId": "person-jared-polis",
+        "targetEntityId": "org-us-house",
+        "roleTitle": "U.S. Representative",
+        "description": "U.S. representative from Colorado's 2nd district.",
+        "validFrom": "2009-01-03",
+        "validTo": "2019-01-03",
+        "endState": "ended"
+    },
+    {
+        "id": "rel-jared-polis-member-of-democratic-party",
+        "typeId": "member_of",
+        "sourceEntityId": "person-jared-polis",
+        "targetEntityId": "org-democratic-party",
+        "description": "Democratic Party member.",
+        "endState": "ongoing"
+    },
+    {
         "id": "rel-jason-hollar-leads",
         "typeId": "leads",
         "sourceEntityId": "person-jason-hollar",
@@ -1454,6 +2062,26 @@
         "roleTitle": "CEO",
         "description": "Chief executive of Cardinal Health.",
         "validFrom": "2022-09-01",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-jay-bhattacharya-holds-office-cdc",
+        "typeId": "holds_office",
+        "sourceEntityId": "person-jay-bhattacharya",
+        "targetEntityId": "org-cdc",
+        "roleTitle": "Acting CDC Director",
+        "description": "Acting director of the CDC.",
+        "validFrom": "2026-02-18",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-jay-bhattacharya-holds-office-nih",
+        "typeId": "holds_office",
+        "sourceEntityId": "person-jay-bhattacharya",
+        "targetEntityId": "org-nih",
+        "roleTitle": "NIH Director",
+        "description": "Director of the National Institutes of Health.",
+        "validFrom": "2025-04-01",
         "endState": "ongoing"
     },
     {
@@ -1583,6 +2211,25 @@
         "endState": "ended"
     },
     {
+        "id": "rel-jim-farley-board-member-mcdonalds",
+        "typeId": "board_member",
+        "sourceEntityId": "person-jim-farley",
+        "targetEntityId": "org-mcdonalds",
+        "description": "Elected to McDonald's board.",
+        "validFrom": "2026-02-04",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-jim-farley-leads-ford",
+        "typeId": "leads",
+        "sourceEntityId": "person-jim-farley",
+        "targetEntityId": "org-ford",
+        "roleTitle": "President and CEO",
+        "description": "President and CEO of Ford.",
+        "validFrom": "2020-10-01",
+        "endState": "ongoing"
+    },
+    {
         "id": "rel-jim-jordan-holds-office-us-house",
         "typeId": "holds_office",
         "sourceEntityId": "person-jim-jordan",
@@ -1607,6 +2254,24 @@
         "targetEntityId": "org-state-oh",
         "description": "Represents an Ohio district in the House.",
         "validFrom": "2007-01-03",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-jim-taiclet-board-member-cfr",
+        "typeId": "board_member",
+        "sourceEntityId": "person-jim-taiclet",
+        "targetEntityId": "org-cfr",
+        "description": "Board member of the Council on Foreign Relations.",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-jim-taiclet-leads-lockheed-martin",
+        "typeId": "leads",
+        "sourceEntityId": "person-jim-taiclet",
+        "targetEntityId": "org-lockheed-martin",
+        "roleTitle": "Chairman, President and CEO",
+        "description": "President and CEO of Lockheed Martin; chairman since March 2021.",
+        "validFrom": "2020-06",
         "endState": "ongoing"
     },
     {
@@ -1642,6 +2307,15 @@
         "targetEntityId": "org-democratic-party",
         "description": "Democratic Party member.",
         "endState": "ongoing"
+    },
+    {
+        "id": "rel-joe-rogan-endorsed-donald-trump",
+        "typeId": "endorsed",
+        "sourceEntityId": "person-joe-rogan",
+        "targetEntityId": "person-donald-trump",
+        "description": "Endorsed Trump the day before the 2024 election.",
+        "validFrom": "2024-11-04",
+        "endState": "unknown"
     },
     {
         "id": "rel-john-barrasso-holds-office-us-senate",
@@ -1786,6 +2460,25 @@
         "endState": "ongoing"
     },
     {
+        "id": "rel-jon-gray-board-member-hilton",
+        "typeId": "board_member",
+        "sourceEntityId": "person-jon-gray",
+        "targetEntityId": "org-hilton",
+        "roleTitle": "Chairman",
+        "description": "Chairman of Hilton Worldwide.",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-jon-gray-leads-blackstone",
+        "typeId": "leads",
+        "sourceEntityId": "person-jon-gray",
+        "targetEntityId": "org-blackstone",
+        "roleTitle": "President and COO",
+        "description": "President and COO of Blackstone.",
+        "validFrom": "2018-02",
+        "endState": "ongoing"
+    },
+    {
         "id": "rel-jon-husted-party",
         "typeId": "member_of",
         "sourceEntityId": "person-jon-husted",
@@ -1852,6 +2545,43 @@
         "description": "Chief executive of Disney, succeeding Bob Iger.",
         "validFrom": "2026-03-18",
         "endState": "ongoing"
+    },
+    {
+        "id": "rel-josh-hawley-holds-office-us-senate",
+        "typeId": "holds_office",
+        "sourceEntityId": "person-josh-hawley",
+        "targetEntityId": "org-us-senate",
+        "roleTitle": "U.S. Senator from Missouri",
+        "description": "U.S. senator from Missouri.",
+        "validFrom": "2019-01-03",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-josh-hawley-member-of-republican-party",
+        "typeId": "member_of",
+        "sourceEntityId": "person-josh-hawley",
+        "targetEntityId": "org-republican-party",
+        "description": "Republican Party member.",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-josh-hawley-represents-state-mo",
+        "typeId": "represents",
+        "sourceEntityId": "person-josh-hawley",
+        "targetEntityId": "org-state-mo",
+        "description": "Represents Missouri in the U.S. Senate.",
+        "validFrom": "2019-01-03",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-josh-hawley-worked-for-john-roberts",
+        "typeId": "worked_for",
+        "sourceEntityId": "person-josh-hawley",
+        "targetEntityId": "person-john-roberts",
+        "description": "Law clerk to Chief Justice John Roberts.",
+        "validFrom": "2007",
+        "validTo": "2008",
+        "endState": "ended"
     },
     {
         "id": "rel-josh-kushner-family-jared-kushner",
@@ -2061,6 +2791,25 @@
         "endState": "ongoing"
     },
     {
+        "id": "rel-ken-fisher-founded-fisher-investments",
+        "typeId": "founded",
+        "sourceEntityId": "person-ken-fisher",
+        "targetEntityId": "org-fisher-investments",
+        "description": "Founded Fisher Investments.",
+        "validFrom": "1979",
+        "endState": "unknown"
+    },
+    {
+        "id": "rel-ken-fisher-leads-fisher-investments",
+        "typeId": "leads",
+        "sourceEntityId": "person-ken-fisher",
+        "targetEntityId": "org-fisher-investments",
+        "roleTitle": "Executive Chairman",
+        "description": "Executive chairman and co-chief investment officer.",
+        "validFrom": "2016-07",
+        "endState": "ongoing"
+    },
+    {
         "id": "rel-ken-griffin-donated-to-congressional-leadership-fund",
         "typeId": "donated_to",
         "sourceEntityId": "person-ken-griffin",
@@ -2110,6 +2859,35 @@
         "endState": "ongoing"
     },
     {
+        "id": "rel-kevin-hassett-cea",
+        "typeId": "holds_office",
+        "sourceEntityId": "person-kevin-hassett",
+        "targetEntityId": "org-us-executive-office",
+        "roleTitle": "CEA Chair",
+        "description": "Chair of the Council of Economic Advisers.",
+        "validFrom": "2017-09-13",
+        "validTo": "2019-06-28",
+        "endState": "ended"
+    },
+    {
+        "id": "rel-kevin-hassett-holds-office-us-executive-office",
+        "typeId": "holds_office",
+        "sourceEntityId": "person-kevin-hassett",
+        "targetEntityId": "org-us-executive-office",
+        "roleTitle": "NEC Director",
+        "description": "Director of the National Economic Council.",
+        "validFrom": "2025-01-20",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-kevin-hassett-member-of-republican-party",
+        "typeId": "member_of",
+        "sourceEntityId": "person-kevin-hassett",
+        "targetEntityId": "org-republican-party",
+        "description": "Republican Party member.",
+        "endState": "ongoing"
+    },
+    {
         "id": "rel-kevin-roberts-leads-heritage-foundation",
         "typeId": "leads",
         "sourceEntityId": "person-kevin-roberts",
@@ -2127,6 +2905,54 @@
         "roleTitle": "Chair",
         "description": "Chair of the Federal Reserve Board of Governors.",
         "validFrom": "2026-05-15",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-kimberly-guilfoyle-employed-by-fox-corp",
+        "typeId": "employed_by",
+        "sourceEntityId": "person-kimberly-guilfoyle",
+        "targetEntityId": "org-fox-corp",
+        "description": "Fox News host, including co-host of The Five.",
+        "validFrom": "2006",
+        "validTo": "2018",
+        "endState": "ended"
+    },
+    {
+        "id": "rel-kimberly-guilfoyle-family-donald-trump-jr",
+        "typeId": "family",
+        "sourceEntityId": "person-kimberly-guilfoyle",
+        "targetEntityId": "person-donald-trump-jr",
+        "description": "Partner and later fiancée of Donald Trump Jr., about 2018–2024.",
+        "validFrom": "2018",
+        "validTo": "2024",
+        "endState": "ended"
+    },
+    {
+        "id": "rel-kimberly-guilfoyle-family-gavin-newsom",
+        "typeId": "family",
+        "sourceEntityId": "person-kimberly-guilfoyle",
+        "targetEntityId": "person-gavin-newsom",
+        "description": "Married to Gavin Newsom, 2001–2006.",
+        "validFrom": "2001",
+        "validTo": "2006",
+        "endState": "ended"
+    },
+    {
+        "id": "rel-kimberly-guilfoyle-holds-office-dept-state",
+        "typeId": "holds_office",
+        "sourceEntityId": "person-kimberly-guilfoyle",
+        "targetEntityId": "org-dept-state",
+        "roleTitle": "U.S. Ambassador to Greece",
+        "description": "U.S. Ambassador to Greece.",
+        "validFrom": "2025-11-04",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-kimberly-guilfoyle-member-of-republican-party",
+        "typeId": "member_of",
+        "sourceEntityId": "person-kimberly-guilfoyle",
+        "targetEntityId": "org-republican-party",
+        "description": "Republican Party member.",
         "endState": "ongoing"
     },
     {
@@ -2250,6 +3076,41 @@
         "endState": "ongoing"
     },
     {
+        "id": "rel-len-blavatnik-donated-to-senate-leadership-fund",
+        "typeId": "donated_to",
+        "sourceEntityId": "person-len-blavatnik",
+        "targetEntityId": "org-senate-leadership-fund",
+        "description": "Gave $3.5 million to Mitch McConnell's super PAC, 2015–2017.",
+        "validFrom": "2015",
+        "validTo": "2017",
+        "endState": "ended"
+    },
+    {
+        "id": "rel-len-blavatnik-founded-access-industries",
+        "typeId": "founded",
+        "sourceEntityId": "person-len-blavatnik",
+        "targetEntityId": "org-access-industries",
+        "description": "Founded Access Industries.",
+        "validFrom": "1986",
+        "endState": "unknown"
+    },
+    {
+        "id": "rel-len-blavatnik-member-of-cfr",
+        "typeId": "member_of",
+        "sourceEntityId": "person-len-blavatnik",
+        "targetEntityId": "org-cfr",
+        "description": "Member of the Council on Foreign Relations.",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-len-blavatnik-owns-access-industries",
+        "typeId": "owns",
+        "sourceEntityId": "person-len-blavatnik",
+        "targetEntityId": "org-access-industries",
+        "description": "Owns Access Industries.",
+        "endState": "ongoing"
+    },
+    {
         "id": "rel-linda-mcmahon-holds-office-dept-education",
         "typeId": "holds_office",
         "sourceEntityId": "person-linda-mcmahon",
@@ -2352,6 +3213,34 @@
         "endState": "unknown"
     },
     {
+        "id": "rel-marc-rowan-founded-apollo",
+        "typeId": "founded",
+        "sourceEntityId": "person-marc-rowan",
+        "targetEntityId": "org-apollo",
+        "description": "Co-founded Apollo.",
+        "validFrom": "1990",
+        "endState": "unknown"
+    },
+    {
+        "id": "rel-marc-rowan-leads-apollo",
+        "typeId": "leads",
+        "sourceEntityId": "person-marc-rowan",
+        "targetEntityId": "org-apollo",
+        "roleTitle": "Chairman and CEO",
+        "description": "CEO of Apollo after Leon Black stepped down.",
+        "validFrom": "2021-03",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-marc-rowan-member-of-board-of-peace",
+        "typeId": "member_of",
+        "sourceEntityId": "person-marc-rowan",
+        "targetEntityId": "org-board-of-peace",
+        "description": "Executive board member of the Board of Peace.",
+        "validFrom": "2026-01",
+        "endState": "ongoing"
+    },
+    {
         "id": "rel-marco-rubio-holds-office-dept-state",
         "typeId": "holds_office",
         "sourceEntityId": "person-marco-rubio",
@@ -2371,6 +3260,15 @@
         "validFrom": "2011-01-03",
         "validTo": "2025-01-20",
         "endState": "ended"
+    },
+    {
+        "id": "rel-marco-rubio-member-of-board-of-peace",
+        "typeId": "member_of",
+        "sourceEntityId": "person-marco-rubio",
+        "targetEntityId": "org-board-of-peace",
+        "description": "Executive board member of the Board of Peace.",
+        "validFrom": "2026-01",
+        "endState": "ongoing"
     },
     {
         "id": "rel-marco-rubio-member-of-republican-party",
@@ -2494,6 +3392,25 @@
         "endState": "ongoing"
     },
     {
+        "id": "rel-marty-makary-holds-office-fda",
+        "typeId": "holds_office",
+        "sourceEntityId": "person-marty-makary",
+        "targetEntityId": "org-fda",
+        "roleTitle": "FDA Commissioner",
+        "description": "Commissioner of Food and Drugs; resigned in May 2026.",
+        "validFrom": "2025-04-01",
+        "validTo": "2026-05-13",
+        "endState": "ended"
+    },
+    {
+        "id": "rel-marty-makary-member-of-republican-party",
+        "typeId": "member_of",
+        "sourceEntityId": "person-marty-makary",
+        "targetEntityId": "org-republican-party",
+        "description": "Republican Party member.",
+        "endState": "ongoing"
+    },
+    {
         "id": "rel-masayoshi-son-leads-softbank",
         "typeId": "leads",
         "sourceEntityId": "person-masayoshi-son",
@@ -2511,6 +3428,34 @@
         "roleTitle": "Chairman",
         "description": "Chairman of Stargate.",
         "validFrom": "2025-01",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-massad-boulos-holds-office-dept-state",
+        "typeId": "holds_office",
+        "sourceEntityId": "person-massad-boulos",
+        "targetEntityId": "org-dept-state",
+        "roleTitle": "Senior Advisor for Africa",
+        "description": "Senior Advisor for Africa at the State Department under Marco Rubio.",
+        "validFrom": "2025-04-01",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-massad-boulos-holds-office-us-executive-office",
+        "typeId": "holds_office",
+        "sourceEntityId": "person-massad-boulos",
+        "targetEntityId": "org-us-executive-office",
+        "roleTitle": "Senior Advisor",
+        "description": "Senior Advisor to the President for Arab and African Affairs.",
+        "validFrom": "2025-01-20",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-massad-boulos-member-of-republican-party",
+        "typeId": "member_of",
+        "sourceEntityId": "person-massad-boulos",
+        "targetEntityId": "org-republican-party",
+        "description": "Republican Party member.",
         "endState": "ongoing"
     },
     {
@@ -2543,6 +3488,15 @@
         "endState": "ended"
     },
     {
+        "id": "rel-meta-owns-scale-ai",
+        "typeId": "owns",
+        "sourceEntityId": "org-meta",
+        "targetEntityId": "org-scale-ai",
+        "description": "Bought 49% of Scale AI for about $14.3 billion.",
+        "validFrom": "2025-06",
+        "endState": "ongoing"
+    },
+    {
         "id": "rel-michael-bloomberg-donated-to-future-forward",
         "typeId": "donated_to",
         "sourceEntityId": "person-michael-bloomberg",
@@ -2562,6 +3516,15 @@
         "endState": "unknown"
     },
     {
+        "id": "rel-michael-bloomberg-owns-baltimore-orioles",
+        "typeId": "owns",
+        "sourceEntityId": "person-michael-bloomberg",
+        "targetEntityId": "org-baltimore-orioles",
+        "description": "Part of David Rubenstein's Orioles ownership group.",
+        "validFrom": "2024-03",
+        "endState": "ongoing"
+    },
+    {
         "id": "rel-michelle-bowman-board-member-federal-reserve",
         "typeId": "board_member",
         "sourceEntityId": "person-michelle-bowman",
@@ -2577,6 +3540,35 @@
         "targetEntityId": "org-openai",
         "description": "Major investor in OpenAI.",
         "validFrom": "2019",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-mike-braun-holds-office-state-in",
+        "typeId": "holds_office",
+        "sourceEntityId": "person-mike-braun",
+        "targetEntityId": "org-state-in",
+        "roleTitle": "Governor of Indiana",
+        "description": "Governor of Indiana.",
+        "validFrom": "2025-01-13",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-mike-braun-holds-office-us-senate",
+        "typeId": "holds_office",
+        "sourceEntityId": "person-mike-braun",
+        "targetEntityId": "org-us-senate",
+        "roleTitle": "U.S. Senator from Indiana",
+        "description": "U.S. senator from Indiana.",
+        "validFrom": "2019-01-03",
+        "validTo": "2025-01-03",
+        "endState": "ended"
+    },
+    {
+        "id": "rel-mike-braun-member-of-republican-party",
+        "typeId": "member_of",
+        "sourceEntityId": "person-mike-braun",
+        "targetEntityId": "org-republican-party",
+        "description": "Republican Party member.",
         "endState": "ongoing"
     },
     {
@@ -2662,6 +3654,36 @@
         "sourceEntityId": "person-mikie-sherrill",
         "targetEntityId": "org-democratic-party",
         "description": "Democratic Party member.",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-mira-murati-employed-by-openai",
+        "typeId": "employed_by",
+        "sourceEntityId": "person-mira-murati",
+        "targetEntityId": "org-openai",
+        "roleTitle": "Chief Technology Officer",
+        "description": "OpenAI CTO; interim CEO for three days after Sam Altman's November 2023 removal.",
+        "validFrom": "2018",
+        "validTo": "2024-09",
+        "endState": "ended"
+    },
+    {
+        "id": "rel-mira-murati-founded-thinking-machines-lab",
+        "typeId": "founded",
+        "sourceEntityId": "person-mira-murati",
+        "targetEntityId": "org-thinking-machines-lab",
+        "description": "Co-founded Thinking Machines Lab.",
+        "validFrom": "2025-02",
+        "endState": "unknown"
+    },
+    {
+        "id": "rel-mira-murati-leads-thinking-machines-lab",
+        "typeId": "leads",
+        "sourceEntityId": "person-mira-murati",
+        "targetEntityId": "org-thinking-machines-lab",
+        "roleTitle": "CEO",
+        "description": "CEO of Thinking Machines Lab.",
+        "validFrom": "2025-02",
         "endState": "ongoing"
     },
     {
@@ -2956,6 +3978,35 @@
         "endState": "ongoing"
     },
     {
+        "id": "rel-paul-atkins-holds-office-sec",
+        "typeId": "holds_office",
+        "sourceEntityId": "person-paul-atkins",
+        "targetEntityId": "org-sec",
+        "roleTitle": "Commissioner",
+        "description": "SEC commissioner under George W. Bush.",
+        "validFrom": "2002-07",
+        "validTo": "2008-08",
+        "endState": "ended"
+    },
+    {
+        "id": "rel-paul-atkins-leads-sec",
+        "typeId": "leads",
+        "sourceEntityId": "person-paul-atkins",
+        "targetEntityId": "org-sec",
+        "roleTitle": "Chairman",
+        "description": "Chairman of the SEC.",
+        "validFrom": "2025-04-21",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-paul-atkins-member-of-republican-party",
+        "typeId": "member_of",
+        "sourceEntityId": "person-paul-atkins",
+        "targetEntityId": "org-republican-party",
+        "description": "Republican Party member.",
+        "endState": "ongoing"
+    },
+    {
         "id": "rel-paul-singer-donated-to-senate-leadership-fund",
         "typeId": "donated_to",
         "sourceEntityId": "person-paul-singer",
@@ -3161,6 +4212,33 @@
         "endState": "ongoing"
     },
     {
+        "id": "rel-ro-khanna-holds-office-us-house",
+        "typeId": "holds_office",
+        "sourceEntityId": "person-ro-khanna",
+        "targetEntityId": "org-us-house",
+        "roleTitle": "U.S. Representative",
+        "description": "U.S. representative from California's 17th district.",
+        "validFrom": "2017-01-03",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-ro-khanna-member-of-democratic-party",
+        "typeId": "member_of",
+        "sourceEntityId": "person-ro-khanna",
+        "targetEntityId": "org-democratic-party",
+        "description": "Democratic Party member.",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-ro-khanna-represents-state-ca",
+        "typeId": "represents",
+        "sourceEntityId": "person-ro-khanna",
+        "targetEntityId": "org-state-ca",
+        "description": "Represents a California district in the House.",
+        "validFrom": "2017-01-03",
+        "endState": "ongoing"
+    },
+    {
         "id": "rel-robert-f-kennedy-jr-holds-office-dept-hhs",
         "typeId": "holds_office",
         "sourceEntityId": "person-robert-f-kennedy-jr",
@@ -3179,6 +4257,15 @@
         "description": "Chief executive of Cencora.",
         "validFrom": "2024-10-01",
         "endState": "ongoing"
+    },
+    {
+        "id": "rel-ron-desantis-appointed-jay-bhattacharya",
+        "typeId": "appointed",
+        "sourceEntityId": "person-ron-desantis",
+        "targetEntityId": "person-jay-bhattacharya",
+        "description": "Appointed him to Florida's Public Health Integrity Committee.",
+        "validFrom": "2022-12",
+        "endState": "unknown"
     },
     {
         "id": "rel-ron-desantis-governor",
@@ -3407,6 +4494,35 @@
         "endState": "ongoing"
     },
     {
+        "id": "rel-sean-hannity-advises-donald-trump",
+        "typeId": "advises",
+        "sourceEntityId": "person-sean-hannity",
+        "targetEntityId": "person-donald-trump",
+        "description": "Informal adviser who spoke with Trump several times a week, per Wikipedia.",
+        "validFrom": "2016",
+        "endState": "unknown"
+    },
+    {
+        "id": "rel-sean-hannity-employed-by-fox-corp",
+        "typeId": "employed_by",
+        "sourceEntityId": "person-sean-hannity",
+        "targetEntityId": "org-fox-corp",
+        "roleTitle": "Host",
+        "description": "Fox News host since the network's 1996 launch; Hannity since 2009.",
+        "validFrom": "1996",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-sean-o-brien-leads-teamsters",
+        "typeId": "leads",
+        "sourceEntityId": "person-sean-o-brien",
+        "targetEntityId": "org-teamsters",
+        "roleTitle": "General President",
+        "description": "General President of the International Brotherhood of Teamsters.",
+        "validFrom": "2022-03-22",
+        "endState": "ongoing"
+    },
+    {
         "id": "rel-sherrod-brown-party",
         "typeId": "member_of",
         "sourceEntityId": "person-sherrod-brown",
@@ -3540,6 +4656,15 @@
         "endState": "ongoing"
     },
     {
+        "id": "rel-steve-witkoff-founded-world-liberty-financial",
+        "typeId": "founded",
+        "sourceEntityId": "person-steve-witkoff",
+        "targetEntityId": "org-world-liberty-financial",
+        "description": "Co-founded World Liberty Financial.",
+        "validFrom": "2024",
+        "endState": "unknown"
+    },
+    {
         "id": "rel-steve-witkoff-holds-office-dept-state",
         "typeId": "holds_office",
         "sourceEntityId": "person-steve-witkoff",
@@ -3547,6 +4672,15 @@
         "roleTitle": "Special Envoy",
         "description": "Special Envoy.",
         "validFrom": "2025-01-20",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-steve-witkoff-member-of-board-of-peace",
+        "typeId": "member_of",
+        "sourceEntityId": "person-steve-witkoff",
+        "targetEntityId": "org-board-of-peace",
+        "description": "Executive board member of the Board of Peace.",
+        "validFrom": "2026-01",
         "endState": "ongoing"
     },
     {
@@ -3742,6 +4876,23 @@
         "endState": "unknown"
     },
     {
+        "id": "rel-tiffany-trump-family-donald-trump",
+        "typeId": "family",
+        "sourceEntityId": "person-tiffany-trump",
+        "targetEntityId": "person-donald-trump",
+        "description": "Daughter of Donald Trump.",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-tiffany-trump-family-massad-boulos",
+        "typeId": "family",
+        "sourceEntityId": "person-tiffany-trump",
+        "targetEntityId": "person-massad-boulos",
+        "description": "Daughter-in-law: married his son Michael Boulos in 2022.",
+        "validFrom": "2022-11",
+        "endState": "ongoing"
+    },
+    {
         "id": "rel-tim-cook-board-member-apple",
         "typeId": "board_member",
         "sourceEntityId": "person-tim-cook",
@@ -3810,6 +4961,90 @@
         "endState": "ongoing"
     },
     {
+        "id": "rel-tom-cotton-conference-chair",
+        "typeId": "holds_office",
+        "sourceEntityId": "person-tom-cotton",
+        "targetEntityId": "org-us-senate",
+        "roleTitle": "Senate Republican Conference Chair",
+        "description": "Chair of the Senate Republican Conference and of the Intelligence Committee.",
+        "validFrom": "2025-01-03",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-tom-cotton-holds-office-us-senate",
+        "typeId": "holds_office",
+        "sourceEntityId": "person-tom-cotton",
+        "targetEntityId": "org-us-senate",
+        "roleTitle": "U.S. Senator from Arkansas",
+        "description": "U.S. senator from Arkansas.",
+        "validFrom": "2015-01-03",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-tom-cotton-member-of-republican-party",
+        "typeId": "member_of",
+        "sourceEntityId": "person-tom-cotton",
+        "targetEntityId": "org-republican-party",
+        "description": "Republican Party member.",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-tom-cotton-represents-state-ar",
+        "typeId": "represents",
+        "sourceEntityId": "person-tom-cotton",
+        "targetEntityId": "org-state-ar",
+        "description": "Represents Arkansas in the U.S. Senate.",
+        "validFrom": "2015-01-03",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-tom-emmer-endorsed-donald-trump",
+        "typeId": "endorsed",
+        "sourceEntityId": "person-tom-emmer",
+        "targetEntityId": "person-donald-trump",
+        "description": "Endorsed Trump in 2024 and chaired his Minnesota campaign.",
+        "validFrom": "2024",
+        "endState": "unknown"
+    },
+    {
+        "id": "rel-tom-emmer-holds-office-us-house",
+        "typeId": "holds_office",
+        "sourceEntityId": "person-tom-emmer",
+        "targetEntityId": "org-us-house",
+        "roleTitle": "U.S. Representative",
+        "description": "U.S. representative from Minnesota's 6th district.",
+        "validFrom": "2015-01-03",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-tom-emmer-majority-whip",
+        "typeId": "holds_office",
+        "sourceEntityId": "person-tom-emmer",
+        "targetEntityId": "org-us-house",
+        "roleTitle": "House Majority Whip",
+        "description": "House Majority Whip.",
+        "validFrom": "2023-01-03",
+        "validTo": "2027-01-03",
+        "endState": "ended"
+    },
+    {
+        "id": "rel-tom-emmer-member-of-republican-party",
+        "typeId": "member_of",
+        "sourceEntityId": "person-tom-emmer",
+        "targetEntityId": "org-republican-party",
+        "description": "Republican Party member.",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-tom-emmer-represents-state-mn",
+        "typeId": "represents",
+        "sourceEntityId": "person-tom-emmer",
+        "targetEntityId": "org-state-mn",
+        "description": "Represents a Minnesota district in the House.",
+        "validFrom": "2015-01-03",
+        "endState": "ongoing"
+    },
+    {
         "id": "rel-tom-homan-holds-office-dept-dhs",
         "typeId": "holds_office",
         "sourceEntityId": "person-tom-homan",
@@ -3817,6 +5052,52 @@
         "roleTitle": "White House border czar",
         "description": "White House border czar.",
         "validFrom": "2025-01-20",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-tom-steyer-endorsed-xavier-becerra",
+        "typeId": "endorsed",
+        "sourceEntityId": "person-tom-steyer",
+        "targetEntityId": "person-xavier-becerra",
+        "description": "Endorsed Becerra for governor after finishing third in the June 2026 primary.",
+        "validFrom": "2026-06-09",
+        "endState": "unknown"
+    },
+    {
+        "id": "rel-tom-steyer-founded-farallon-capital",
+        "typeId": "founded",
+        "sourceEntityId": "person-tom-steyer",
+        "targetEntityId": "org-farallon-capital",
+        "description": "Founded Farallon Capital.",
+        "validFrom": "1986-01",
+        "endState": "unknown"
+    },
+    {
+        "id": "rel-tom-steyer-founded-nextgen-america",
+        "typeId": "founded",
+        "sourceEntityId": "person-tom-steyer",
+        "targetEntityId": "org-nextgen-america",
+        "description": "Founded NextGen America (first NextGen Climate).",
+        "validFrom": "2013",
+        "endState": "unknown"
+    },
+    {
+        "id": "rel-tom-steyer-leads-farallon-capital",
+        "typeId": "leads",
+        "sourceEntityId": "person-tom-steyer",
+        "targetEntityId": "org-farallon-capital",
+        "roleTitle": "Co-senior managing partner",
+        "description": "Ran Farallon Capital.",
+        "validFrom": "1986-01",
+        "validTo": "2012-10",
+        "endState": "ended"
+    },
+    {
+        "id": "rel-tom-steyer-member-of-democratic-party",
+        "typeId": "member_of",
+        "sourceEntityId": "person-tom-steyer",
+        "targetEntityId": "org-democratic-party",
+        "description": "Democratic Party member.",
         "endState": "ongoing"
     },
     {
@@ -4181,6 +5462,43 @@
         "endState": "ongoing"
     },
     {
+        "id": "rel-tucker-carlson-employed-by-fox-corp",
+        "typeId": "employed_by",
+        "sourceEntityId": "person-tucker-carlson",
+        "targetEntityId": "org-fox-corp",
+        "description": "Fox News host, Tucker Carlson Tonight from 2016.",
+        "validFrom": "2009",
+        "validTo": "2023-04",
+        "endState": "ended"
+    },
+    {
+        "id": "rel-tucker-carlson-endorsed-jd-vance",
+        "typeId": "endorsed",
+        "sourceEntityId": "person-tucker-carlson",
+        "targetEntityId": "person-jd-vance",
+        "description": "Backed Vance in the 2022 Ohio Senate primary and urged Trump to endorse him.",
+        "validFrom": "2022",
+        "endState": "unknown"
+    },
+    {
+        "id": "rel-tucker-carlson-founded-daily-caller",
+        "typeId": "founded",
+        "sourceEntityId": "person-tucker-carlson",
+        "targetEntityId": "org-daily-caller",
+        "description": "Co-founded The Daily Caller with Neil Patel; sold his stake in 2020.",
+        "validFrom": "2010",
+        "endState": "unknown"
+    },
+    {
+        "id": "rel-tucker-carlson-founded-tucker-carlson-network",
+        "typeId": "founded",
+        "sourceEntityId": "person-tucker-carlson",
+        "targetEntityId": "org-tucker-carlson-network",
+        "description": "Launched the Tucker Carlson Network.",
+        "validFrom": "2023-12",
+        "endState": "unknown"
+    },
+    {
         "id": "rel-tulsi-gabbard-holds-office-odni",
         "typeId": "holds_office",
         "sourceEntityId": "person-tulsi-gabbard",
@@ -4217,6 +5535,82 @@
         "targetEntityId": "org-denver-broncos",
         "description": "Leads the ownership group that bought the Denver Broncos.",
         "validFrom": "2022-08",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-warren-stephens-donated-to-maga-inc",
+        "typeId": "donated_to",
+        "sourceEntityId": "person-warren-stephens",
+        "targetEntityId": "org-maga-inc",
+        "description": "Gave about $1 million to MAGA Inc. in the first half of 2025.",
+        "validFrom": "2025",
+        "endState": "unknown"
+    },
+    {
+        "id": "rel-warren-stephens-donated-to-trump-vance-inaugural",
+        "typeId": "donated_to",
+        "sourceEntityId": "person-warren-stephens",
+        "targetEntityId": "org-trump-vance-inaugural",
+        "description": "Gave about $4 million to the 2025 inauguration.",
+        "validFrom": "2025",
+        "endState": "unknown"
+    },
+    {
+        "id": "rel-warren-stephens-holds-office-dept-state",
+        "typeId": "holds_office",
+        "sourceEntityId": "person-warren-stephens",
+        "targetEntityId": "org-dept-state",
+        "roleTitle": "U.S. Ambassador to the United Kingdom",
+        "description": "U.S. Ambassador to the United Kingdom.",
+        "validFrom": "2025-04-30",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-warren-stephens-leads-stephens-inc",
+        "typeId": "leads",
+        "sourceEntityId": "person-warren-stephens",
+        "targetEntityId": "org-stephens-inc",
+        "roleTitle": "Chairman and CEO",
+        "description": "Chairman, president and CEO of Stephens Inc.",
+        "validFrom": "1986-02",
+        "validTo": "2025",
+        "endState": "ended"
+    },
+    {
+        "id": "rel-warren-stephens-member-of-republican-party",
+        "typeId": "member_of",
+        "sourceEntityId": "person-warren-stephens",
+        "targetEntityId": "org-republican-party",
+        "description": "Republican Party member.",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-wes-moore-holds-office-state-md",
+        "typeId": "holds_office",
+        "sourceEntityId": "person-wes-moore",
+        "targetEntityId": "org-state-md",
+        "roleTitle": "Governor of Maryland",
+        "description": "Governor of Maryland; chair of the National Governors Association from August 2026.",
+        "validFrom": "2023-01-18",
+        "endState": "ongoing"
+    },
+    {
+        "id": "rel-wes-moore-leads-robin-hood",
+        "typeId": "leads",
+        "sourceEntityId": "person-wes-moore",
+        "targetEntityId": "org-robin-hood",
+        "roleTitle": "CEO",
+        "description": "CEO of the Robin Hood Foundation.",
+        "validFrom": "2017-06",
+        "validTo": "2021-05",
+        "endState": "ended"
+    },
+    {
+        "id": "rel-wes-moore-member-of-democratic-party",
+        "typeId": "member_of",
+        "sourceEntityId": "person-wes-moore",
+        "targetEntityId": "org-democratic-party",
+        "description": "Democratic Party member.",
         "endState": "ongoing"
     },
     {
