@@ -4,6 +4,7 @@ import { collectionFiles, manifestFile } from "../src/data/collections";
 import { buildChatContext } from "../src/chat/context";
 import { trimConversation } from "../src/chat/client";
 import { ENTITY_LINK, LIMITS } from "../src/chat/prompt";
+import { callAnthropic } from "../src/chat/anthropic";
 import { publishedSnapshot } from "../src/domain/publication";
 import worker from "../worker/src/index";
 
@@ -82,5 +83,12 @@ describe("Cloudflare Worker", () => {
         for (let index = 0; index < 12; index++) statuses.push((await request()).status);
         expect(statuses.slice(0, 10).every((status) => status === 200)).toBe(true);
         expect(statuses.at(-1)).toBe(429);
+    });
+});
+
+describe("Claude replies", () => {
+    it("explains a refusal instead of reporting an empty answer", async () => {
+        vi.stubGlobal("fetch", vi.fn(async () => new Response(JSON.stringify({ content: [], stop_reason: "refusal" }), { status: 200 })));
+        await expect(callAnthropic({ apiKey: "k", model: "m", context: "c", messages: [{ role: "user", content: "q" }] })).rejects.toThrow(/declined/);
     });
 });

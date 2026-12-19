@@ -126,7 +126,8 @@ async function callAnthropic({ apiKey, model, context, messages, browser = false
     throw new ChatError(response.status === 401 ? "The API key was rejected. Check it in the assistant settings." : response.status === 429 ? "Rate limit reached. Wait a moment and try again." : `Claude returned an error: ${reason}`);
   }
   const text = (body.content ?? []).filter((block) => block.type === "text").map((block) => block.text ?? "").join("").trim();
-  if (!text) throw new ChatError("Claude returned an empty answer.");
+  if (body.stop_reason === "refusal") throw new ChatError("Claude declined to answer that question as asked. Try asking about one person's connections instead.");
+  if (!text) throw new ChatError(`Claude returned an empty answer${body.stop_reason ? ` (stop reason: ${body.stop_reason})` : ""}.`);
   return text;
 }
 
